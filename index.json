@@ -2018,7 +2018,7 @@
     "description": "./md/rigaya.NVEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/NVEnc",
-    "latest-version": "9.42",
+    "latest-version": "9.43",
     "popularity": 5099,
     "trend": 1042,
     "licenses": [
@@ -2566,6 +2566,16 @@
           {
             "path": "{pluginsDir}/NVEnc.auo2",
             "XXH3_128": "c063d2ff7e5a178a09779fe7cef9e3a2"
+          }
+        ]
+      },
+      {
+        "version": "9.43",
+        "release_date": "2026-11-29",
+        "file": [
+          {
+            "path": "{pluginsDir}/NVEnc.auo2",
+            "XXH3_128": "77558aa30dee2408de9248fde3ead23d"
           }
         ]
       }
