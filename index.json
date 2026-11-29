@@ -3086,7 +3086,7 @@
     "description": "ffmpegOut は、ffmpegを使用してエンコードを行うAviutlの出力プラグインです。",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/ffmpegOut",
-    "latest-version": "2.08",
+    "latest-version": "2.09",
     "popularity": 3176,
     "trend": 151,
     "licenses": [
@@ -3260,6 +3260,16 @@
           {
             "path": "{pluginsDir}/ffmpegOut.auo2",
             "XXH3_128": "63803204177aaad558e72e840c374fee"
+          }
+        ]
+      },
+      {
+        "version": "2.09",
+        "release_date": "2026-11-29",
+        "file": [
+          {
+            "path": "{pluginsDir}/ffmpegOut.auo2",
+            "XXH3_128": "48d18ec67b7a420aab24a865ca76a971"
           }
         ]
       }
