@@ -70072,5 +70072,102 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Amai_28ftb.Utamite",
+    "name": "Utamite",
+    "type": "スクリプト",
+    "summary": "これは調声晒し用の Script です",
+    "description": "https://raw.githubusercontent.com/Amai-28ftb/Utamite/refs/heads/main/README.md",
+    "author": "甘井ふたば",
+    "repoURL": "https://bitl.to/6D4a",
+    "latest-version": "Beta1.0.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "カスタムライセンス",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "### Script を利用した動画について(AviUtl2 で使う方向け)\n- Script を使って動画を公開する際にライセンスの表記やスクリプト作者への連絡は必要ありません。 していただいても構いませんが、任意です。していただければ聴きに行きます。\n- Script使用した動画の親登録は任意です。していただいても構いませんが、任意です。していただければ聴きに行きます。\n- Script を使用した動画は収益化して頂いて構いません。ただし、歌声ライブラリ・楽曲・キャラクター・素材など、その他の権利者のものについては各自で規約をご確認ください。\n- Script の利用によって発生したいかなる損害についても、作者は一切の責任を負いません。\n\n\n### ソースの利用・再配布について(開発者向け)\n- `@Utamite.obj2`・`@Utamite.anm2`・`Utamite.mod2` とそのソースは、全て MIT License です。`LICENSE` と `THIRD_PARTY_NOTICES.txt` の著作権表示とライセンス文を残せば、改変・再配布ができます。\n- `Utamite.mod2` には外部のライブラリ(nlohmann/json・pugixml・miniz・rapidyaml)を組み込んでいます。ライセンスは `THIRD_PARTY_NOTICES.txt` と `third_party/README.md` をご覧ください。\n- Script を配布する時は `LICENSE` と `THIRD_PARTY_NOTICES.txt` も同梱してください。\n- 改変して配布する場合も、`LICENSE`(甘井ふたば)と `THIRD_PARTY_NOTICES.txt`(ryderflyder 氏ほか)にある著作権表示とライセンス文は残してください。MIT License のままなら、`LICENSE` にご自身の著作権表示を1行足すだけで大丈夫です。別のライセンスにする場合は、例えば `LICENSE` の内容を `THIRD_PARTY_NOTICES.txt` の先頭に移して、`LICENSE` にご自身のライセンスを書く形にできます。"
+      }
+    ],
+    "tags": [
+      "MIDI",
+      "UTAU",
+      "カスタムオブジェクト",
+      "ピアノロール",
+      "音楽",
+      "音楽同期"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Amai_28ftb.Utamite_thumbnail.webp"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Amai-28ftb",
+          "repo": "Utamite",
+          "pattern": "^Utamite.au2pkg.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/@Utamite.anm2",
+          "to": "{scriptsDir}/Utamite"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/@Utamite.obj2",
+          "to": "{scriptsDir}/Utamite"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Utamite.mod2",
+          "to": "{scriptsDir}/Utamite"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/License",
+          "to": "{scriptsDir}/Utamite/License"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Utamite"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "Beta1.0.1",
+        "release_date": "2026-11-29",
+        "file": [
+          {
+            "path": "{scriptsDir}/Utamite/@Utamite.anm2",
+            "XXH3_128": "1efad4c1efdf1d7763a82d3a318370ab"
+          },
+          {
+            "path": "{scriptsDir}/Utamite/@Utamite.obj2",
+            "XXH3_128": "09f6d5ba393a80c9c78bebcd5c8148cd"
+          },
+          {
+            "path": "{scriptsDir}/Utamite/Utamite.mod2",
+            "XXH3_128": "de7bbf7b5b0310c572b5455ef1f2cc68"
+          }
+        ]
+      }
+    ]
   }
 ]
