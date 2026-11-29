@@ -69504,7 +69504,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Headline/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Headline/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 8,
     "trend": 8,
     "licenses": [
@@ -69566,6 +69566,16 @@
           {
             "path": "{pluginsDir}/SYNC_Headline/SYNC_Headline.auf2",
             "XXH3_128": "ae8f22a3287be7f1a0e287ee1574dffa"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-11-29",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Headline/SYNC_Headline.auf2",
+            "XXH3_128": "5db42a63d5ff36ee12f25655bf349798"
           }
         ]
       }
