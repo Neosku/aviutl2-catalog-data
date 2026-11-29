@@ -69737,7 +69737,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_SignalLight/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_SignalLight/",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.0",
     "popularity": 6,
     "trend": 6,
     "licenses": [
@@ -69799,16 +69799,6 @@
           {
             "path": "{pluginsDir}/SYNC_SignalLight/SYNC_SignalLight.auf2",
             "XXH3_128": "79aec228f8f62858c6334d12c52f876d"
-          }
-        ]
-      },
-      {
-        "version": "v1.0.1",
-        "release_date": "2026-11-29",
-        "file": [
-          {
-            "path": "{pluginsDir}/SYNC_SignalLight/SYNC_SignalLight.auf2",
-            "XXH3_128": "9d83ec152b759d8a9c2a831327c85ed0"
           }
         ]
       }
@@ -70187,6 +70177,81 @@
           {
             "path": "{scriptsDir}/Dither_S/Dither_S.lua",
             "XXH3_128": "e07c27bb8e5cad119b2182917a8b823f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MTTK03.expression_split",
+    "name": "表情分割",
+    "type": "汎用プラグイン",
+    "summary": "PSDToolKitのパーツ上書きをセリフと立ち絵の頭で分割",
+    "description": "https://raw.githubusercontent.com/MTTK03/aviutl2-expression-split/main/README.md",
+    "author": "まつたけ",
+    "repoURL": "https://github.com/MTTK03/aviutl2-expression-split",
+    "latest-version": "v0.3.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "まつたけ"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "便利ツール",
+      "オブジェクト操作",
+      "PSD"
+    ],
+    "dependencies": [
+      "oov.PSDToolKit2"
+    ],
+    "images": [
+      {
+        "thumbnail": "./image/MTTK03.expression_split_thumbnail.png"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "MTTK03",
+          "repo": "aviutl2-expression-split",
+          "pattern": "^expression_split\\.aux2$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/expression_split.aux2",
+          "to": "{pluginsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/expression_split.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.3.0",
+        "release_date": "2026-11-29",
+        "file": [
+          {
+            "path": "{pluginsDir}/expression_split.aux2",
+            "XXH3_128": "e93dad496d4b3ae2d2a6a828f222c4cd"
           }
         ]
       }
