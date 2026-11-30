@@ -27882,7 +27882,7 @@
     "description": "./md/AviUtl2_Language_kr.md",
     "author": "Victorique Bernkastel",
     "repoURL": "https://github.com/Victorique-Bernkastel/AviUtl2_Language",
-    "latest-version": "v2.1.16",
+    "latest-version": "v2.1.20",
     "popularity": 197,
     "trend": 13,
     "licenses": [
@@ -28121,6 +28121,16 @@
           {
             "path": "{dataDir}/Language/Korean.language.aul2",
             "XXH3_128": "b47a21f9a59ed3fe0433bfceb3358ef1"
+          }
+        ]
+      },
+      {
+        "version": "v2.1.20",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{dataDir}/Language/Korean.language.aul2",
+            "XXH3_128": "57c25af343fae5c985cf0cd9c2879797"
           }
         ]
       }
