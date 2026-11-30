@@ -63802,7 +63802,7 @@
     "description": "https://raw.githubusercontent.com/hebiiro/al2_timeline_object_arranger/refs/heads/master/README.md",
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_timeline_object_arranger",
-    "latest-version": "r3",
+    "latest-version": "r4",
     "popularity": 109,
     "trend": 32,
     "licenses": [
@@ -63884,6 +63884,16 @@
           {
             "path": "{pluginsDir}/al2/al2_timeline_object_arranger.aux2",
             "XXH3_128": "7f2cd6a3861bfd51e8f0c48490bd67dc"
+          }
+        ]
+      },
+      {
+        "version": "r4",
+        "release_date": "2026-11-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/al2/al2_timeline_object_arranger.aux2",
+            "XXH3_128": "7c27fd605f8fc0258f8ecf9a378e6cfb"
           }
         ]
       }
