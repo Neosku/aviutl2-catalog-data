@@ -66229,7 +66229,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_MINE/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_MINE/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 152,
     "trend": 74,
     "licenses": [
@@ -66292,6 +66292,16 @@
           {
             "path": "{pluginsDir}/SYNC_MINE/SYNC_MINE.auf2",
             "XXH3_128": "be885349672f112569f21f09fba83909"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_MINE/SYNC_MINE.auf2",
+            "XXH3_128": "4f9540370104120e305ed9d2ba82a486"
           }
         ]
       }
