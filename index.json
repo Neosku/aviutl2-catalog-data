@@ -68208,27 +68208,7 @@
       "uninstall": [
         {
           "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/SYNC_PhotoShot.auf2"
-        },
-        {
-          "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/README.md"
-        },
-        {
-          "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/LICENSE.md"
-        },
-        {
-          "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/THIRD_PARTY_NOTICES.md"
-        },
-        {
-          "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/Source/Lib/Smartphone/LICENSE.SYNC_Mine.txt"
-        },
-        {
-          "action": "delete",
-          "path": "{pluginsDir}/SYNC_PhotoShot/ThirdParty/LICENSE.AviUtl2-SDK.txt"
+          "path": "{pluginsDir}/SYNC_PhotoShot/"
         }
       ]
     },
