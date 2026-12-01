@@ -68125,7 +68125,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_PhotoShot/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_PhotoShot/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.2",
     "popularity": 0,
     "trend": 1,
     "licenses": [
@@ -68210,6 +68210,16 @@
           {
             "path": "{pluginsDir}/SYNC_PhotoShot/SYNC_PhotoShot.auf2",
             "XXH3_128": "73c91f6dbbb8972c70422d30989e80f1"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_PhotoShot/SYNC_PhotoShot.auf2",
+            "XXH3_128": "8019c6c32f0e1802184a97a84cc8bfbf"
           }
         ]
       }
