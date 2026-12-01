@@ -4406,7 +4406,7 @@
   },
   {
     "id": "VRAMWIZ.SYNC_ScreenLayout",
-    "latest-version": "v1.0.7",
+    "latest-version": "v1.0.8",
     "checkType": {
       "type": "GitHub",
       "repo": "vramwiz/SYNC_ScreenLayout",
@@ -4415,10 +4415,10 @@
         {
           "extract": "zip",
           "paths": [
-            "SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.auf2"
+            "SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.aux2"
           ],
           "recordPaths": [
-            "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.auf2"
+            "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.aux2"
           ]
         }
       ]
