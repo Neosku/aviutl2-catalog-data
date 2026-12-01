@@ -3901,7 +3901,7 @@
     "description": "./md/Mr-Ojii.L-SMASH-Works.md",
     "author": "Mr-Ojii",
     "repoURL": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds",
-    "latest-version": "r1302-20261128-054006",
+    "latest-version": "r1302-20261201-092003",
     "popularity": 45549,
     "trend": 5357,
     "licenses": [
@@ -3925,7 +3925,7 @@
     "images": [],
     "installer": {
       "source": {
-        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261128-054006/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
+        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261201-092003/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
       },
       "install": [
         {
@@ -4915,6 +4915,16 @@
           {
             "path": "{pluginsDir}/lwinput.aui2",
             "XXH3_128": "79726873e9c3ba607e4ce5fea43d48f2"
+          }
+        ]
+      },
+      {
+        "version": "r1302-20261201-092003",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/lwinput.aui2",
+            "XXH3_128": "184581785193f37e37095edb961b8d39"
           }
         ]
       }
@@ -7356,7 +7366,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_Path_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Path_S/",
-    "latest-version": "v2.51",
+    "latest-version": "v2.60",
     "popularity": 5476,
     "trend": 913,
     "licenses": [
@@ -7621,6 +7631,16 @@
           {
             "path": "{scriptsDir}/@Path_S.anm2",
             "XXH3_128": "e5733a995bc8a00f8bb1c1da60c7d968"
+          }
+        ]
+      },
+      {
+        "version": "v2.60",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{scriptsDir}/@Path_S.anm2",
+            "XXH3_128": "3ad40ecd74a9719401006f42a6ce1ebe"
           }
         ]
       }
