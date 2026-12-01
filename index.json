@@ -70037,7 +70037,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_Dither_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Dither_S",
-    "latest-version": "v1.00",
+    "latest-version": "v1.10",
     "popularity": 85,
     "trend": 82,
     "licenses": [
@@ -70162,6 +70162,24 @@
           {
             "path": "{scriptsDir}/Dither_S/Dither_S.lua",
             "XXH3_128": "e07c27bb8e5cad119b2182917a8b823f"
+          }
+        ]
+      },
+      {
+        "version": "v1.10",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{scriptsDir}/Dither_S/@Dither_S.anm2",
+            "XXH3_128": "02edf7794a64d37942d60162db18f553"
+          },
+          {
+            "path": "{scriptsDir}/Dither_S/@Dither_S.scn2",
+            "XXH3_128": "28d5abcd2b1b048a62c2f5460258cc86"
+          },
+          {
+            "path": "{scriptsDir}/Dither_S/Dither_S.lua",
+            "XXH3_128": "ddb1bde9f64ab9d013c760fc13a27324"
           }
         ]
       }
