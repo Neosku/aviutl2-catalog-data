@@ -7311,5 +7311,63 @@
         }
       ]
     }
+  },
+  {
+    "id": "osakanamaki.renban-matome",
+    "latest-version": "v0.3.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "osakanamaki/renban-matome",
+      "regex": "^renban-matome-v\\d+\\.\\d+\\.\\d+\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/連番まとめ/LICENSE.txt",
+            "Script/連番まとめ/テキスト数値スロット.anm2",
+            "Script/連番まとめ/静止画スロット.anm2",
+            "Script/連番まとめ/連番スロット（ゲージ）.anm2",
+            "Script/連番まとめ/連番スロット（計算式）.anm2",
+            "Script/連番まとめ/連番スロット（複製並べ）.anm2",
+            "Script/連番まとめ/連番スロット.anm2",
+            "Script/連番まとめ/連番まとめ（値）.obj2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/連番まとめ/LICENSE.txt",
+            "{scriptsDir}/連番まとめ/テキスト数値スロット.anm2",
+            "{scriptsDir}/連番まとめ/静止画スロット.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（ゲージ）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（計算式）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（複製並べ）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット.anm2",
+            "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "sigma-axis.Dither_S",
+    "latest-version": "v1.00",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "sigma-axis/aviutl2_script_Dither_S",
+      "regex": "^aviutl2_script_Dither_S.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/Dither_S/@Dither_S.anm2",
+            "Script/Dither_S/@Dither_S.scn2",
+            "Script/Dither_S/Dither_S.lua"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/Dither_S/@Dither_S.anm2",
+            "{scriptsDir}/Dither_S/@Dither_S.scn2",
+            "{scriptsDir}/Dither_S/Dither_S.lua"
+          ]
+        }
+      ]
+    }
   }
 ]
