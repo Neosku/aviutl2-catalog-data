@@ -49589,7 +49589,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_ScreenLayout/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_ScreenLayout/",
-    "latest-version": "v1.0.7",
+    "latest-version": "v1.0.8",
     "popularity": 167,
     "trend": 17,
     "licenses": [
@@ -49634,6 +49634,10 @@
           "action": "copy",
           "from": "{tmp}/SYNC_ScreenLayout",
           "to": "{pluginsDir}/SYNC_ScreenLayout"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.auf2"
         }
       ],
       "uninstall": [
@@ -49721,6 +49725,16 @@
           {
             "path": "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.auf2",
             "XXH3_128": "0475049a789bcb8ef7fc425bac655220"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.8",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.aux2",
+            "XXH3_128": "7d96b70e75e46f49189f11bd3473784c"
           }
         ]
       }
