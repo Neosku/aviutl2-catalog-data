@@ -68376,7 +68376,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_TV/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_TV/",
-    "latest-version": "v1.0.2",
+    "latest-version": "v1.0.3",
     "popularity": 17,
     "trend": 17,
     "licenses": [
@@ -68472,6 +68472,16 @@
           {
             "path": "{pluginsDir}/SYNC_TV/SYNC_TV.auf2",
             "XXH3_128": "c92421f4ed016279a0743393995ce4a6"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.3",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_TV/SYNC_TV.auf2",
+            "XXH3_128": "a03bcbc7ce154598b7e7a8886f3e3fc2"
           }
         ]
       }
