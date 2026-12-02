@@ -70444,5 +70444,99 @@
         ]
       }
     ]
+  },
+  {
+    "id": "zeironjj_jogo.Miangamic",
+    "name": "Miangamic",
+    "type": "汎用プラグイン",
+    "summary": ".txtファイルからテキストを一括挿入",
+    "description": "https://raw.githubusercontent.com/zeironjjjogo/Miangamic/main/README.md",
+    "author": "zeironjj_jogo",
+    "repoURL": "https://github.com/zeironjjjogo/Miangamic",
+    "latest-version": "v0.0.0-alpha",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "zeironjj_jogo"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "niconiCommonsId": "nc519415",
+    "tags": [
+      "便利ツール",
+      "テキスト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/zeironjj_jogo.Miangamic_thumbnail.png"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "zeironjjjogo",
+          "repo": "Miangamic",
+          "pattern": "^Miangamic-v.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/Miangamic/i18n/en.Miangamic.ini",
+          "to": "{pluginsDir}/Miangamic/i18n"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/Miangamic/i18n/ja-JP.Miangamic.ini",
+          "to": "{pluginsDir}/Miangamic/i18n"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/Miangamic/Miangamic.aux2",
+          "to": "{pluginsDir}/Miangamic"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/Miangamic/i18n/en.Miangamic.ini"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/Miangamic/i18n/ja-JP.Miangamic.ini"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/Miangamic/Miangamic.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.0.0-alpha",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/Miangamic/Miangamic.aux2",
+            "XXH3_128": "96d19493969de531241dcc1da5e37f7f"
+          }
+        ]
+      }
+    ]
   }
 ]
