@@ -70444,5 +70444,83 @@
         ]
       }
     ]
+  },
+  {
+    "id": "mininium.rainbow_hell_ui",
+    "name": "rainbow_hell_ui",
+    "type": "本体",
+    "summary": "AviUtlExEdit2のUIを虹色にします。ゴミカスです",
+    "description": "https://raw.githubusercontent.com/iamthe000/aviutl2_rainbowUI/refs/heads/main/README.md",
+    "author": "mininium",
+    "repoURL": "https://github.com/iamthe000/aviutl2_rainbowUI/blob/main/README.md",
+    "latest-version": "1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "mininium"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "UI",
+      "便利ツール"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/mininium.rainbow_hell_ui_thumbnail.png",
+        "infoImg": [
+          "./image/mininium.rainbow_hell_ui_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "iamthe000",
+          "repo": "aviutl2_rainbowUI",
+          "pattern": "^RainbowHell\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/RainbowHell/RainbowHell.aux2",
+          "to": "{pluginsDir}/RainbowHell"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/RainbowHell/RainbowHell.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/RainbowHell/RainbowHell.aux2",
+            "XXH3_128": "bc748e685efc31db9a31d2c554c4d3be"
+          }
+        ]
+      }
+    ]
   }
 ]
