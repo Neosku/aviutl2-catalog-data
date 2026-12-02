@@ -70444,5 +70444,378 @@
         ]
       }
     ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_MentalFX",
+    "name": "心理演出",
+    "type": "フィルタプラグイン",
+    "summary": "人物の背後に24種類の漫画・アニメ調の心理演出を追加",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_MentalFX/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_MentalFX/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_MentalFX_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_MentalFX",
+          "pattern": "^SYNC_MentalFX\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_MentalFX",
+          "to": "{pluginsDir}/SYNC_MentalFX"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_MentalFX"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_MentalFX/SYNC_MentalFX.auf2",
+            "XXH3_128": "c48dc10d42e05fa3ab9814a8c4136b5b"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_WalkScene",
+    "name": "歩行演出",
+    "type": "汎用プラグイン",
+    "summary": "立ち絵の背後に、歩道・山道・トンネルなどが流れる背景を追加",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_WalkScene/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_WalkScene/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "背景"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_WalkScene_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_WalkScene",
+          "pattern": "^SYNC_WalkScene\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_WalkScene",
+          "to": "{pluginsDir}/SYNC_WalkScene"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_WalkScene"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_WalkScene/SYNC_WalkScene.auf2",
+            "XXH3_128": "45116ebbe72aadd54c0f069a2bd62817"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Illumination",
+    "name": "イルミネーション",
+    "type": "フィルタプラグイン",
+    "summary": "画像に描いた軌跡に沿って電飾を配置し、点灯演出を加える",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Illumination/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_Illumination/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_Illumination_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_Illumination",
+          "pattern": "^SYNC_Illumination\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_Illumination",
+          "to": "{pluginsDir}/SYNC_Illumination"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_Illumination"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Illumination/SYNC_Illumination.auf2",
+            "XXH3_128": "650f35620423ae16c48cd2789cd6f5d4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Escalator",
+    "name": "エスカレーター",
+    "type": "フィルタプラグイン",
+    "summary": "踏段と手すりが動く3Dエスカレーターを描画",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Escalator/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_Escalator/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "3DCG",
+      "立体"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_Escalator_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_Escalator",
+          "pattern": "^SYNC_Escalator\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_Escalator",
+          "to": "{pluginsDir}/SYNC_Escalator"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_Escalator"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Escalator/SYNC_Escalator.auf2",
+            "XXH3_128": "60a5d74a27833ca273f5bc38a3fcbce7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Hand",
+    "name": "手の演出",
+    "type": "フィルタプラグイン",
+    "summary": "ポーズを変えて動かせる3Dの手を描画",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Hand/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_Hand/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "カスタムオブジェクト",
+      "立体",
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_Hand_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_Hand",
+          "pattern": "^SYNC_Hand\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_Hand",
+          "to": "{pluginsDir}/SYNC_Hand"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_Hand"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Hand/SYNC_Hand.auf2",
+            "XXH3_128": "ccd8541b4f3079cfafc8136dcbc93fee"
+          }
+        ]
+      }
+    ]
   }
 ]
