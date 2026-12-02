@@ -70444,5 +70444,79 @@
         ]
       }
     ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_MentalFX",
+    "name": "心理演出",
+    "type": "フィルタプラグイン",
+    "summary": "人物の背後に24種類の漫画・アニメ調の心理演出を追加",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_MentalFX/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_MentalFX/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_MentalFX_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_MentalFX",
+          "pattern": "^SYNC_MentalFX\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_MentalFX",
+          "to": "{pluginsDir}/SYNC_MentalFX"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_MentalFX"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_MentalFX/SYNC_MentalFX.auf2",
+            "XXH3_128": "c48dc10d42e05fa3ab9814a8c4136b5b"
+          }
+        ]
+      }
+    ]
   }
 ]
