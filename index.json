@@ -70724,7 +70724,7 @@
   {
     "id": "VRAMWIZ.SYNC_WalkScene",
     "name": "歩行演出",
-    "type": "汎用プラグイン",
+    "type": "フィルタプラグイン",
     "summary": "立ち絵の背後に、歩道・山道・トンネルなどが流れる背景を追加",
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_WalkScene/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
