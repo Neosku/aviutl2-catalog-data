@@ -67125,7 +67125,7 @@
     "description": "https://raw.githubusercontent.com/p-cyclase/SRTrack/refs/heads/master/docs/aviutl2-catalog.md",
     "author": "たこつぼラボ",
     "repoURL": "https://github.com/p-cyclase/SRTrack",
-    "latest-version": "v0.1.2",
+    "latest-version": "v0.2.0",
     "popularity": 15,
     "trend": 15,
     "licenses": [
@@ -67248,6 +67248,16 @@
           {
             "path": "{pluginsDir}/SRTrack/SRTrack.aux2",
             "XXH3_128": "8769390dcfcae762f5145c66efc4134b"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/SRTrack/SRTrack.aux2",
+            "XXH3_128": "e3c46bc5c177f8d769e4dcad17ecc965"
           }
         ]
       }
