@@ -71104,5 +71104,305 @@
         ]
       }
     ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_WarningLight",
+    "name": "回転灯演出",
+    "type": "フィルタプラグイン",
+    "summary": "回転灯と周囲を照らす光を透明背景に描画",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_WarningLight/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_WarningLight/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_WarningLight_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_WarningLight",
+          "pattern": "^SYNC_WarningLight\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_WarningLight",
+          "to": "{pluginsDir}/SYNC_WarningLight"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_WarningLight/"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_WarningLight/SYNC_WarningLight.auf2",
+            "XXH3_128": "213fbd21c54cedce6155288b773a1d59"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_InsideOpen",
+    "name": "内部開閉演出",
+    "type": "フィルタプラグイン",
+    "summary": "箱や家電の内側から蓋や扉が開く演出",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_InsideOpen/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_InsideOpen/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_InsideOpen_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_InsideOpen",
+          "pattern": "^SYNC_InsideOpen\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_InsideOpen",
+          "to": "{pluginsDir}/SYNC_InsideOpen"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_InsideOpen"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_InsideOpen/SYNC_InsideOpen.auf2",
+            "XXH3_128": "9f3fc263959eff1824f70433f5f0c239"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Ride",
+    "name": "乗り物",
+    "type": "フィルタプラグイン",
+    "summary": "立ち絵に合わせてハンドルや腕を調整できる乗り物",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Ride/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_Ride/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "カスタムオブジェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_Ride_thumbnail.gif",
+        "infoImg": [
+          "https://raw.githubusercontent.com/vramwiz/SYNC_Ride/v1.0.0/Sample/ride-overview.png",
+          "https://raw.githubusercontent.com/vramwiz/SYNC_Ride/v1.0.0/Sample/ride-light-brightness.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_Ride",
+          "pattern": "^SYNC_Ride\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_Ride",
+          "to": "{pluginsDir}/SYNC_Ride"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_Ride"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-03",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Ride/SYNC_Ride.auf2",
+            "XXH3_128": "6766d85b970ac99162879cbdfb0afc6f"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_DriveScene",
+    "name": "走行演出",
+    "type": "フィルタプラグイン",
+    "summary": "車や自転車、バイクの立ち絵に、カーブや坂、対向車が流れる走行背景を追加",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_DriveScene/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_DriveScene/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "背景"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_DriveScene_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_DriveScene",
+          "pattern": "^SYNC_DriveScene\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_DriveScene",
+          "to": "{pluginsDir}/SYNC_DriveScene"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_DriveScene"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-03",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_DriveScene/SYNC_DriveScene.auf2",
+            "XXH3_128": "55dc1dcce9c281f6938680b18a6207cc"
+          }
+        ]
+      }
+    ]
   }
 ]
