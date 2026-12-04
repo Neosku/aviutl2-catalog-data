@@ -69136,7 +69136,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Elevator/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Elevator/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 15,
     "trend": 17,
     "licenses": [
@@ -69197,6 +69197,16 @@
           {
             "path": "{pluginsDir}/SYNC_Elevator/SYNC_Elevator.auf2",
             "XXH3_128": "bc29db26902dec4054d4a05918e1e35a"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-04",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Elevator/SYNC_Elevator.auf2",
+            "XXH3_128": "25b3fc32c0ce49faa6da6e25562ded9d"
           }
         ]
       }
