@@ -68442,7 +68442,7 @@
       {
         "thumbnail": "./image/VRAMWIZ.SYNC_TV_thumbnail.gif",
         "infoImg": [
-          "https://raw.githubusercontent.com/vramwiz/SYNC_TV/main/Sample/TV_Programs.png"
+          "./image/VRAMWIZ.SYNC_TV_1.png"
         ]
       }
     ],
@@ -69245,7 +69245,7 @@
       {
         "thumbnail": "./image/VRAMWIZ.SYNC_Sanpai_thumbnail.gif",
         "infoImg": [
-          "https://raw.githubusercontent.com/vramwiz/SYNC_Sanpai/refs/tags/v1.0.0/Sample/scenes.png"
+          "./image/VRAMWIZ.SYNC_Sanpai_1.png"
         ]
       }
     ],
@@ -69323,7 +69323,7 @@
       {
         "thumbnail": "./image/VRAMWIZ.SYNC_Meter_thumbnail.gif",
         "infoImg": [
-          "https://raw.githubusercontent.com/vramwiz/SYNC_Meter/refs/tags/v1.0.0/Sample/meters.png"
+          "./image/VRAMWIZ.SYNC_Meter_1.png"
         ]
       }
     ],
@@ -69401,7 +69401,7 @@
       {
         "thumbnail": "./image/VRAMWIZ.SYNC_Garapon_thumbnail.gif",
         "infoImg": [
-          "https://raw.githubusercontent.com/vramwiz/SYNC_Garapon/refs/heads/main/Sample/garapon.png"
+          "./image/VRAMWIZ.SYNC_Garapon_1.png"
         ]
       }
     ],
@@ -70488,7 +70488,7 @@
   {
     "id": "mininium.rainbow_hell_ui",
     "name": "rainbow_hell_ui",
-    "type": "その他",
+    "type": "本体",
     "summary": "AviUtlExEdit2のUIを虹色にします。ゴミカスです",
     "description": "https://raw.githubusercontent.com/iamthe000/aviutl2_rainbowUI/refs/heads/main/README.md",
     "author": "mininium",
