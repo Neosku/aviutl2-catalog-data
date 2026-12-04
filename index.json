@@ -71104,5 +71104,153 @@
         ]
       }
     ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_WarningLight",
+    "name": "回転灯演出",
+    "type": "フィルタプラグイン",
+    "summary": "回転灯と周囲を照らす光を透明背景に描画",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_WarningLight/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_WarningLight/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_WarningLight_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_WarningLight",
+          "pattern": "^SYNC_WarningLight\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_WarningLight",
+          "to": "{pluginsDir}/SYNC_WarningLight"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_WarningLight/"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_WarningLight/SYNC_WarningLight.auf2",
+            "XXH3_128": "213fbd21c54cedce6155288b773a1d59"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_InsideOpen",
+    "name": "内部開閉演出",
+    "type": "フィルタプラグイン",
+    "summary": "箱や家電の内側から蓋や扉が開く演出",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_InsideOpen/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_InsideOpen/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_InsideOpen_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_InsideOpen",
+          "pattern": "^SYNC_InsideOpen\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_InsideOpen",
+          "to": "{pluginsDir}/SYNC_InsideOpen"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_InsideOpen"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_InsideOpen/SYNC_InsideOpen.auf2",
+            "XXH3_128": "9f3fc263959eff1824f70433f5f0c239"
+          }
+        ]
+      }
+    ]
   }
 ]
