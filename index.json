@@ -70887,7 +70887,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Escalator/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Escalator/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.1.0",
     "popularity": 5,
     "trend": 6,
     "licenses": [
@@ -70949,6 +70949,16 @@
           {
             "path": "{pluginsDir}/SYNC_Escalator/SYNC_Escalator.auf2",
             "XXH3_128": "60a5d74a27833ca273f5bc38a3fcbce7"
+          }
+        ]
+      },
+      {
+        "version": "v1.1.0",
+        "release_date": "2026-12-04",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Escalator/SYNC_Escalator.auf2",
+            "XXH3_128": "e833ab656871b54a2779ba5c1255037c"
           }
         ]
       }
