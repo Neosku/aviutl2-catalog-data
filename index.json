@@ -69772,7 +69772,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_SignalLight/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_SignalLight/",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.2",
     "popularity": 19,
     "trend": 19,
     "licenses": [
@@ -69844,6 +69844,16 @@
           {
             "path": "{pluginsDir}/SYNC_SignalLight/SYNC_SignalLight.auf2",
             "XXH3_128": "9d83ec152b759d8a9c2a831327c85ed0"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_SignalLight/SYNC_SignalLight.auf2",
+            "XXH3_128": "f4c0b3f9cd483a160800546fbde4ae68"
           }
         ]
       }
