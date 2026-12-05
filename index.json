@@ -67356,7 +67356,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_AutoWriting/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_AutoWriting/",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.2",
     "popularity": 161,
     "trend": 118,
     "licenses": [
@@ -67428,6 +67428,16 @@
           {
             "path": "{pluginsDir}/SYNC_AutoWriting/SYNC_AutoWriting.auf2",
             "XXH3_128": "c5a4a34830aaef6e883f7f19787231cd"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_AutoWriting/SYNC_AutoWriting.auf2",
+            "XXH3_128": "a0b4d0fab6d68ff0808170b5a813da03"
           }
         ]
       }
