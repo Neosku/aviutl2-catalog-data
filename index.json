@@ -69866,7 +69866,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Garapon/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Garapon/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 22,
     "trend": 22,
     "licenses": [
@@ -69931,6 +69931,16 @@
           {
             "path": "{pluginsDir}/SYNC_Garapon/SYNC_Garapon.auf2",
             "XXH3_128": "05a8b73595120b4e1ed1937dc5ae731e"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Garapon/SYNC_Garapon.auf2",
+            "XXH3_128": "12bde33b34c1566371b7d8788d623ab6"
           }
         ]
       }
