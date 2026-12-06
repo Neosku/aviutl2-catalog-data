@@ -53577,7 +53577,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/ShapeDistort_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 237,
     "trend": 23,
     "licenses": [
@@ -53855,6 +53855,16 @@
             "XXH3_128": "5d39698fb06424076fd7804ab21b4020"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@ShapeDistort_H.anm2",
+            "XXH3_128": "5d39698fb06424076fd7804ab21b4020"
+          }
+        ]
       }
     ]
   },
@@ -53866,7 +53876,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%AD%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 109,
     "trend": 68,
     "licenses": [
@@ -54149,6 +54159,16 @@
             "XXH3_128": "6693ee4fcf096dcef808e36a5dbc840e"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@キーイング_H.anm2",
+            "XXH3_128": "807edb916f66bf7e1e9c1a911514c9f7"
+          }
+        ]
       }
     ]
   },
@@ -54160,7 +54180,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/Filters%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF%E4%BD%BF%E7%94%A8%E3%82%AC%E3%82%A4%E3%83%89.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 479,
     "trend": 256,
     "licenses": [
@@ -54468,6 +54488,16 @@
             "XXH3_128": "fa2fb6490563b8f0c99a969a09b152df"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@Filters_H.anm2",
+            "XXH3_128": "6c28569b98c447f87c6805d705b36aab"
+          }
+        ]
       }
     ]
   },
@@ -54761,7 +54791,7 @@
     "author": "HexBrowns",
     "originalAuthor": "アス",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 207,
     "trend": 123,
     "licenses": [
@@ -55033,6 +55063,16 @@
             "XXH3_128": "647864f5dd2add2ae1452f6f211dfc61"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/装飾パーティクル_H.anm2",
+            "XXH3_128": "66e9e9aa590ea9fd4a19a8ce9fc73afe"
+          }
+        ]
       }
     ]
   },
@@ -55044,7 +55084,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%A4%9C%E8%A8%BC%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 73,
     "trend": 3,
     "licenses": [
@@ -55311,6 +55351,16 @@
           {
             "path": "{scriptsDir}/検証パターン_H.obj2",
             "XXH3_128": "ada8aae7d791d6a895f7d97992991a2d"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/検証パターン_H.obj2",
+            "XXH3_128": "6d8b5505b188b9ab31bf6d96b900e808"
           }
         ]
       }
@@ -55604,7 +55654,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%AC%E3%83%B3%E3%82%B8%E8%AD%A6%E5%91%8A_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 74,
     "trend": 3,
     "licenses": [
@@ -55873,6 +55923,16 @@
             "XXH3_128": "68489923140a11547534890c69d1411f"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/レンジ警告_H.anm2",
+            "XXH3_128": "f2368056ffe9a590bf7797a1e34b1998"
+          }
+        ]
       }
     ]
   },
@@ -55884,7 +55944,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%9E%A0%E5%86%85%E8%87%AA%E5%8B%95%E3%83%95%E3%82%A3%E3%83%83%E3%83%88_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 172,
     "trend": 11,
     "licenses": [
@@ -56153,6 +56213,16 @@
             "XXH3_128": "6248857d48fec2f5f59bd44c9218e572"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/枠内自動フィット_H.obj2",
+            "XXH3_128": "587b87820f4131d6718a09e7c36751b2"
+          }
+        ]
       }
     ]
   },
@@ -56164,7 +56234,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%B0%E3%83%AA%E3%83%83%E3%83%89_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 243,
     "trend": 17,
     "licenses": [
@@ -56438,6 +56508,16 @@
             "XXH3_128": "2f60e9a61ea5dce11cc801b575369e83"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/グリッド_H.obj2",
+            "XXH3_128": "2f60e9a61ea5dce11cc801b575369e83"
+          }
+        ]
       }
     ]
   },
@@ -56449,7 +56529,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%89%8B%E6%8C%81%E3%81%A1%E3%82%AB%E3%83%A1%E3%83%A9_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 309,
     "trend": 43,
     "licenses": [
@@ -56721,6 +56801,16 @@
             "XXH3_128": "87874e64d59ad0b269ac40a588b08c54"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/手持ちカメラ_H.cam2",
+            "XXH3_128": "87874e64d59ad0b269ac40a588b08c54"
+          }
+        ]
       }
     ]
   },
@@ -56732,7 +56822,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%97%E3%83%AD%E3%82%B7%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%AB%E6%A8%A1%E6%A7%98_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 185,
     "trend": 17,
     "licenses": [
@@ -57211,6 +57301,16 @@
             "XXH3_128": "ba9560f94791d86b31bcad890cba703e"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/プロシージャル模様_H.obj2",
+            "XXH3_128": "ba9560f94791d86b31bcad890cba703e"
+          }
+        ]
       }
     ]
   },
@@ -57222,7 +57322,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%B3%A1_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 271,
     "trend": 25,
     "licenses": [
@@ -57494,6 +57594,16 @@
             "XXH3_128": "8542192807790298495c58475b03e624"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/泡_H.obj2",
+            "XXH3_128": "003c3214994ec44384584f993499b87d"
+          }
+        ]
       }
     ]
   },
@@ -57505,7 +57615,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%BE%AE%E7%B2%92%E5%AD%90_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 373,
     "trend": 34,
     "licenses": [
@@ -57777,6 +57887,16 @@
             "XXH3_128": "549bc8d9a081430b9eead620a37b1bec"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/微粒子_H.obj2",
+            "XXH3_128": "1893afe8a08a2427f043885acea7fed8"
+          }
+        ]
       }
     ]
   },
@@ -57788,7 +57908,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%93%E3%83%BC%E3%83%A0%E5%8C%96_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 271,
     "trend": 31,
     "licenses": [
@@ -58065,6 +58185,16 @@
             "XXH3_128": "470d5117c9e25a99511e6c7fd8d8404e"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/ビーム化_H.anm2",
+            "XXH3_128": "611b4368799b6fe1fc4ff67ea5107fc5"
+          }
+        ]
       }
     ]
   },
@@ -58076,7 +58206,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E6%9D%9F_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 226,
     "trend": 27,
     "licenses": [
@@ -58347,6 +58477,16 @@
       {
         "version": "v1.17.0",
         "release_date": "2026-11-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/光束_H.anm2",
+            "XXH3_128": "8f1571ae545de179cc771b5e50b17fce"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
         "file": [
           {
             "path": "{scriptsDir}/光束_H.anm2",
@@ -58668,7 +58808,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E7%B7%9A%E7%B5%8C%E8%B7%AF_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 185,
     "trend": 13,
     "licenses": [
@@ -58934,6 +59074,16 @@
       {
         "version": "v1.17.0",
         "release_date": "2026-11-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/光線経路_H.obj2",
+            "XXH3_128": "524b3c3a4ed774074e78625857297431"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
         "file": [
           {
             "path": "{scriptsDir}/光線経路_H.obj2",
@@ -59577,7 +59727,7 @@
     "author": "HexBrowns",
     "originalAuthor": "rikky",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 387,
     "trend": 215,
     "licenses": [
@@ -59862,6 +60012,16 @@
             "XXH3_128": "c466fceae31ae38c9c3902e2737c4510"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@拡張パーティクル_H.anm2",
+            "XXH3_128": "7f3e75e22662ea1f68af7c9a3c3a8851"
+          }
+        ]
       }
     ]
   },
@@ -60089,7 +60249,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%B9%B3%E9%9D%A2%E3%83%88%E3%83%A9%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 78,
     "trend": 5,
     "licenses": [
@@ -60321,6 +60481,16 @@
             "XXH3_128": "8cf7702ea04c3db2988c64765f61054c"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/平面トラッキング_H.obj2",
+            "XXH3_128": "8cf7702ea04c3db2988c64765f61054c"
+          }
+        ]
       }
     ]
   },
@@ -60332,7 +60502,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AB%E5%BF%9C%E3%81%98%E3%81%9F%E5%A1%97%E3%82%8A%E3%81%A4%E3%81%B6%E3%81%97_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 82,
     "trend": 8,
     "licenses": [
@@ -60567,6 +60737,16 @@
             "XXH3_128": "a0620a1e89bab66b39cf8dac988ef89f"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/コンテンツに応じた塗りつぶし_H.anm2",
+            "XXH3_128": "a0620a1e89bab66b39cf8dac988ef89f"
+          }
+        ]
       }
     ]
   },
@@ -60578,7 +60758,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%8A%BC%E3%81%97%E5%87%BA%E3%81%97_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 170,
     "trend": 21,
     "licenses": [
@@ -60815,6 +60995,16 @@
             "XXH3_128": "7dca4fe799e48fcdec1799ceeecb78d9"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/押し出し_H.anm2",
+            "XXH3_128": "ec238ae6d1f541cd99bc8ffaf2485611"
+          }
+        ]
       }
     ]
   },
@@ -60826,7 +61016,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AF%E3%83%BC%E3%83%97_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 149,
     "trend": 25,
     "licenses": [
@@ -61058,6 +61248,16 @@
             "XXH3_128": "cc1e3252e52e5fdb593553dcbef12e5e"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/タイムワープ_H.obj2",
+            "XXH3_128": "cc1e3252e52e5fdb593553dcbef12e5e"
+          }
+        ]
       }
     ]
   },
@@ -61069,7 +61269,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 119,
     "trend": 14,
     "licenses": [
@@ -61307,6 +61507,16 @@
             "XXH3_128": "701a8a70e70ba2b126965d599d140c92"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/ボールアクション_H.anm2",
+            "XXH3_128": "701a8a70e70ba2b126965d599d140c92"
+          }
+        ]
       }
     ]
   },
@@ -61318,7 +61528,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 206,
     "trend": 120,
     "licenses": [
@@ -61546,6 +61756,16 @@
       {
         "version": "v1.17.0",
         "release_date": "2026-11-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/コースティクス_H.anm2",
+            "XXH3_128": "b0650ed9473282c7c6098c3293830540"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
         "file": [
           {
             "path": "{scriptsDir}/コースティクス_H.anm2",
@@ -61807,7 +62027,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB%E3%83%96%E3%83%A9%E3%83%BC_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 128,
     "trend": 17,
     "licenses": [
@@ -62041,6 +62261,16 @@
             "XXH3_128": "963ffaeb97d193f67994cfd085b6153e"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/ベクトルブラー_H.anm2",
+            "XXH3_128": "963ffaeb97d193f67994cfd085b6153e"
+          }
+        ]
       }
     ]
   },
@@ -62052,7 +62282,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E9%9B%BB%E6%B3%A2_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 224,
     "trend": 136,
     "licenses": [
@@ -62279,6 +62509,16 @@
       {
         "version": "v1.17.0",
         "release_date": "2026-11-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/電波_H.obj2",
+            "XXH3_128": "b64effb092ed5dd996a752e52e407c64"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
         "file": [
           {
             "path": "{scriptsDir}/電波_H.obj2",
@@ -64071,7 +64311,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/2D%E3%83%A9%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 238,
     "trend": 28,
     "licenses": [
@@ -64189,6 +64429,16 @@
             "XXH3_128": "f0f0eaf33df64b948246c1cbb6d25ff9"
           }
         ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@2Dライティング_H.anm2",
+            "XXH3_128": "6bb5df3cfea2e20f6b980b5ce93c1c9b"
+          }
+        ]
       }
     ]
   },
@@ -64201,7 +64451,7 @@
     "author": "HexBrowns",
     "originalAuthor": "Nanashi.",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 69,
     "trend": 9,
     "licenses": [
@@ -64316,6 +64566,16 @@
       {
         "version": "v1.17.0",
         "release_date": "2026-11-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/色空間合成_H.anm2",
+            "XXH3_128": "0229cd0b3ad55d67d1cf9db57a69ad8a"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
         "file": [
           {
             "path": "{scriptsDir}/色空間合成_H.anm2",
