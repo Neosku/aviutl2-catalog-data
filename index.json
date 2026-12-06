@@ -70263,7 +70263,7 @@
     "description": "https://raw.githubusercontent.com/osakanamaki/renban-matome/main/README.md",
     "author": "osakanamaki",
     "repoURL": "https://github.com/osakanamaki/renban-matome",
-    "latest-version": "v0.3.0",
+    "latest-version": "v0.4.0",
     "popularity": 43,
     "trend": 46,
     "licenses": [
@@ -70414,6 +70414,44 @@
           {
             "path": "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2",
             "XXH3_128": "cda03a05d0a730a9367675a43be1ddec"
+          }
+        ]
+      },
+      {
+        "version": "v0.4.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/連番まとめ/LICENSE.txt",
+            "XXH3_128": "8e9b6e6d94c3b221894d0c07876df441"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/テキスト数値スロット.anm2",
+            "XXH3_128": "eef3b1d07aaeee4b9a7579a733cc53f4"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/静止画スロット.anm2",
+            "XXH3_128": "58c81cb29aaa2a4ca0cd4d812bc5feb8"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（ゲージ）.anm2",
+            "XXH3_128": "b115079d8adbe8bc46868d85f73fdd69"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（計算式）.anm2",
+            "XXH3_128": "8369fa5a3eaba339d96ce7ba9b5b3dfa"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（複製並べ）.anm2",
+            "XXH3_128": "fd6926ce5ac308196e88f6eb9b88fad6"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット.anm2",
+            "XXH3_128": "99a0b2028756b475f205c2f8b90b68ed"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2",
+            "XXH3_128": "d5105e82602a863b8e3979169096bfbc"
           }
         ]
       }
