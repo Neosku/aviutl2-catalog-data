@@ -53348,6 +53348,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions.scn2"
+        },
+        {
           "action": "download"
         },
         {
@@ -53363,6 +53367,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@SceneTransitions_H.scn2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions.scn2"
         }
       ]
     },
@@ -54571,6 +54579,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -54586,6 +54598,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@光学系ボケ_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ.anm2"
         }
       ]
     },
@@ -55445,6 +55461,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -55460,6 +55480,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/テキスト縦書き化_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化.anm2"
         }
       ]
     },
@@ -58586,6 +58610,14 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -58624,6 +58656,14 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/EffectUtils_Lowpoly.lua"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景.obj2"
         }
       ]
     },
@@ -59602,6 +59642,18 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -59635,6 +59687,18 @@
         {
           "action": "delete",
           "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
         }
       ]
     },
@@ -59736,6 +59800,14 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -59760,6 +59832,14 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
         }
       ]
     },
@@ -59883,6 +59963,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@拡張パーティクル_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Particle_H.lua"
         },
         {
           "action": "delete",
@@ -62996,6 +63080,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -63191,6 +63279,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
         }
       ]
     },
