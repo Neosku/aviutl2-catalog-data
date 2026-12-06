@@ -7,7 +7,7 @@
     "description": "./md/Kenkun.AviUtlExEdit2.md",
     "author": "ＫＥＮくん",
     "repoURL": "https://spring-fragrance.mints.ne.jp/aviutl/",
-    "latest-version": "v2.1.20",
+    "latest-version": "v2.1.21",
     "popularity": 45397,
     "trend": 5363,
     "licenses": [
@@ -30,7 +30,7 @@
     ],
     "installer": {
       "source": {
-        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.20_setup.exe"
+        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.21_setup.exe"
       },
       "install": [
         {
@@ -1047,6 +1047,16 @@
           {
             "path": "{appDir}/aviutl2.exe",
             "XXH3_128": "744590b874537998af207fe944b93e95"
+          }
+        ]
+      },
+      {
+        "version": "v2.1.21",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{appDir}/aviutl2.exe",
+            "XXH3_128": "1afdf3636235abd926f13f31c9fb1ff1"
           }
         ]
       }
