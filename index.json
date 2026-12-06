@@ -64901,7 +64901,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/SplitLayout_H/main/README.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/SplitLayout_H",
-    "latest-version": "v0.3.5",
+    "latest-version": "v0.7.1",
     "popularity": 55,
     "trend": 6,
     "licenses": [
@@ -64966,6 +64966,16 @@
           {
             "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
             "XXH3_128": "6e9e16bed505e81082c9446cbb5aaa93"
+          }
+        ]
+      },
+      {
+        "version": "v0.7.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
+            "XXH3_128": "359b0da4307dc58dfce0179ad3347b0e"
           }
         ]
       }
