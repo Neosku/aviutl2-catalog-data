@@ -63204,7 +63204,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/AviUtl2Browser_H/main/README.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/AviUtl2Browser_H",
-    "latest-version": "v0.2.0",
+    "latest-version": "v0.2.1",
     "popularity": 36,
     "trend": 2,
     "licenses": [
@@ -63490,6 +63490,24 @@
           {
             "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2",
             "XXH3_128": "60c72383eefd50d0035d95e8c7d74fb5"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2",
+            "XXH3_128": "865394a7565db43d81585e8cb6975030"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/aviutl_browser.exe",
+            "XXH3_128": "43d1a10b0bc62c58c82534f1a56e09a2"
+          },
+          {
+            "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2",
+            "XXH3_128": "45ed639857fe72c38034a3ced747f05d"
           }
         ]
       }
@@ -71565,7 +71583,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_MentalFX/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_MentalFX/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 28,
     "trend": 29,
     "licenses": [
@@ -71626,6 +71644,16 @@
           {
             "path": "{pluginsDir}/SYNC_MentalFX/SYNC_MentalFX.auf2",
             "XXH3_128": "c48dc10d42e05fa3ab9814a8c4136b5b"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_MentalFX/SYNC_MentalFX.auf2",
+            "XXH3_128": "0ff77202201dce25849508d19c96631d"
           }
         ]
       }
@@ -71713,7 +71741,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Illumination/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Illumination/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 17,
     "trend": 18,
     "licenses": [
@@ -71774,6 +71802,16 @@
           {
             "path": "{pluginsDir}/SYNC_Illumination/SYNC_Illumination.auf2",
             "XXH3_128": "650f35620423ae16c48cd2789cd6f5d4"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Illumination/SYNC_Illumination.auf2",
+            "XXH3_128": "e78b2268fc66beb6fa9cf7f83641410f"
           }
         ]
       }
