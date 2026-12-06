@@ -59520,13 +59520,13 @@
   },
   {
     "id": "HexBrowns.svg_trace",
-    "name": "SVG_TRACE",
+    "name": "SVG_TRACE_H",
     "type": "汎用プラグイン",
-    "summary": "画像やレイヤーをベクター化して SVG で描画・書き出す",
-    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace/main/README.md",
+    "summary": "画像やレイヤーをベクター化し、SVGで書き出します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace_H/main/README.md",
     "author": "HexBrowns",
-    "repoURL": "https://github.com/HexBrowns/svg_trace",
-    "latest-version": "v0.2.0",
+    "repoURL": "https://github.com/HexBrowns/svg_trace_H",
+    "latest-version": "v0.3.0",
     "popularity": 95,
     "trend": 8,
     "licenses": [
@@ -59556,8 +59556,8 @@
       "source": {
         "github": {
           "owner": "HexBrowns",
-          "repo": "svg_trace",
-          "pattern": "^HexBrowns\\.svg_trace-v[\\d.]+\\.au2pkg\\.zip$"
+          "repo": "svg_trace_H",
+          "pattern": "^HexBrowns\\.svg_trace-v[^/]+\\.au2pkg\\.zip$"
         }
       },
       "install": [
@@ -59569,32 +59569,32 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Plugin/svg_trace/svg_trace.aux2",
-          "to": "{pluginsDir}/svg_trace"
+          "from": "{tmp}/Plugin/svg_trace_H/svg_trace_H.aux2",
+          "to": "{pluginsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/svg_trace.mod2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/svg_trace_H.mod2",
+          "to": "{scriptsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/SVG_TRACE.obj2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/SVG_TRACE_H.obj2",
+          "to": "{scriptsDir}/svg_trace_H"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+          "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+          "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
+          "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2"
         }
       ]
     },
@@ -59626,6 +59626,24 @@
           {
             "path": "{pluginsDir}/svg_trace/svg_trace.aux2",
             "XXH3_128": "a00276869ebd9f103529179835735114"
+          }
+        ]
+      },
+      {
+        "version": "v0.3.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2",
+            "XXH3_128": "3e67f17798f617415e1a2df922203416"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2",
+            "XXH3_128": "586c3d37db25e0af6fde77d43bd88b8a"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2",
+            "XXH3_128": "55f2daf68c22523e17160a4317046de3"
           }
         ]
       }
