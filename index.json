@@ -53470,11 +53470,11 @@
     "id": "HexBrowns.SceneTransitions",
     "name": "SceneTransitions",
     "type": "スクリプト",
-    "summary": "スマッシュカット・ズーム・パララックスのシーンチェンジ",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/SceneTransitions.md",
+    "summary": "スマッシュカットやズームのシーンチェンジを追加します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/SceneTransitions_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 167,
     "trend": 102,
     "licenses": [
@@ -53508,6 +53508,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions.scn2"
+        },
+        {
           "action": "download"
         },
         {
@@ -53515,11 +53519,15 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@SceneTransitions.scn2",
+          "from": "{tmp}/Script/@SceneTransitions_H.scn2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions_H.scn2"
+        },
         {
           "action": "delete",
           "path": "{scriptsDir}/@SceneTransitions.scn2"
@@ -53744,6 +53752,16 @@
           {
             "path": "{scriptsDir}/@SceneTransitions.scn2",
             "XXH3_128": "538810b0379011fc1f0a6bed5045a7f1"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@SceneTransitions_H.scn2",
+            "XXH3_128": "4cce7173ade0180382b9b02c33b58bdc"
           }
         ]
       }
@@ -54685,11 +54703,11 @@
     "id": "HexBrowns.OpticalBokeh",
     "name": "光学系ボケ",
     "type": "スクリプト",
-    "summary": "玉ボケ・レンズぼかし・チルトシフトなどレンズのボケ5種",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E5%AD%A6%E7%B3%BB%E3%83%9C%E3%82%B1.md",
+    "summary": "玉ボケやチルトシフトなど、レンズのボケ5種を追加します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E5%AD%A6%E7%B3%BB%E3%83%9C%E3%82%B1_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 273,
     "trend": 152,
     "licenses": [
@@ -54721,6 +54739,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -54728,11 +54750,15 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@光学系ボケ.anm2",
+          "from": "{tmp}/Script/@光学系ボケ_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ_H.anm2"
+        },
         {
           "action": "delete",
           "path": "{scriptsDir}/@光学系ボケ.anm2"
@@ -54957,6 +54983,16 @@
           {
             "path": "{scriptsDir}/@光学系ボケ.anm2",
             "XXH3_128": "1ef79fd6b136a685cfe07345af27748d"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@光学系ボケ_H.anm2",
+            "XXH3_128": "20531571373b144c277443767fcba682"
           }
         ]
       }
@@ -55550,11 +55586,11 @@
     "id": "HexBrowns.VerticalText",
     "name": "テキスト縦書き化",
     "type": "スクリプト",
-    "summary": "文字ごとのオブジェクトのまま横書きを縦書きに並べる",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%B8%A6%E6%9B%B8%E3%81%8D%E5%8C%96.md",
+    "summary": "文字ごとのオブジェクトのまま縦書きに並べます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%B8%A6%E6%9B%B8%E3%81%8D%E5%8C%96_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 314,
     "trend": 37,
     "licenses": [
@@ -55585,6 +55621,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -55592,11 +55632,15 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/テキスト縦書き化.anm2",
+          "from": "{tmp}/Script/テキスト縦書き化_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化_H.anm2"
+        },
         {
           "action": "delete",
           "path": "{scriptsDir}/テキスト縦書き化.anm2"
@@ -55821,6 +55865,16 @@
           {
             "path": "{scriptsDir}/テキスト縦書き化.anm2",
             "XXH3_128": "71e188b8b6fe76b21410f1acba5bbc2c"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/テキスト縦書き化_H.anm2",
+            "XXH3_128": "bf954ce7c0a81c9e999705be7190c37e"
           }
         ]
       }
@@ -58680,11 +58734,11 @@
     "id": "HexBrowns.Lowpoly",
     "name": "ローポリ",
     "type": "スクリプト",
-    "summary": "オブジェクトのローポリ化と、ローポリの背景",
+    "summary": "オブジェクトや背景をローポリにします",
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%AD%E3%83%BC%E3%83%9D%E3%83%AA.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 309,
     "trend": 188,
     "licenses": [
@@ -58716,6 +58770,14 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -58723,12 +58785,12 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@ローポリ化.anm2",
+          "from": "{tmp}/Script/@ローポリ化_H.anm2",
           "to": "{scriptsDir}"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@ローポリ背景.obj2",
+          "from": "{tmp}/Script/@ローポリ背景_H.obj2",
           "to": "{scriptsDir}"
         },
         {
@@ -58745,15 +58807,23 @@
       "uninstall": [
         {
           "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景_H.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/EffectUtils_Lowpoly.lua"
+        },
+        {
+          "action": "delete",
           "path": "{scriptsDir}/@ローポリ化.anm2"
         },
         {
           "action": "delete",
           "path": "{scriptsDir}/@ローポリ背景.obj2"
-        },
-        {
-          "action": "delete",
-          "path": "{scriptsDir}/EffectUtils_Lowpoly.lua"
         }
       ]
     },
@@ -58975,6 +59045,16 @@
           {
             "path": "{scriptsDir}/@ローポリ化.anm2",
             "XXH3_128": "fb6f9d7316f5b994af0b40c4c2bd219b"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@ローポリ化_H.anm2",
+            "XXH3_128": "9e2ce977b602dbe2bc1339f55134bc8d"
           }
         ]
       }
@@ -59680,13 +59760,13 @@
   },
   {
     "id": "HexBrowns.svg_trace",
-    "name": "SVG_TRACE",
+    "name": "SVG_TRACE_H",
     "type": "汎用プラグイン",
-    "summary": "画像やレイヤーをベクター化して SVG で描画・書き出す",
-    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace/main/README.md",
+    "summary": "画像やレイヤーをベクター化し、SVGで書き出します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace_H/main/README.md",
     "author": "HexBrowns",
-    "repoURL": "https://github.com/HexBrowns/svg_trace",
-    "latest-version": "v0.2.0",
+    "repoURL": "https://github.com/HexBrowns/svg_trace_H",
+    "latest-version": "v0.3.0",
     "popularity": 95,
     "trend": 8,
     "licenses": [
@@ -59716,11 +59796,23 @@
       "source": {
         "github": {
           "owner": "HexBrowns",
-          "repo": "svg_trace",
-          "pattern": "^HexBrowns\\.svg_trace-v[\\d.]+\\.au2pkg\\.zip$"
+          "repo": "svg_trace_H",
+          "pattern": "^HexBrowns\\.svg_trace-v[^/]+\\.au2pkg\\.zip$"
         }
       },
       "install": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
+        },
         {
           "action": "download"
         },
@@ -59729,21 +59821,33 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Plugin/svg_trace/svg_trace.aux2",
-          "to": "{pluginsDir}/svg_trace"
+          "from": "{tmp}/Plugin/svg_trace_H/svg_trace_H.aux2",
+          "to": "{pluginsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/svg_trace.mod2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/svg_trace_H.mod2",
+          "to": "{scriptsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/SVG_TRACE.obj2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/SVG_TRACE_H.obj2",
+          "to": "{scriptsDir}/svg_trace_H"
         }
       ],
       "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2"
+        },
         {
           "action": "delete",
           "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
@@ -59788,18 +59892,36 @@
             "XXH3_128": "a00276869ebd9f103529179835735114"
           }
         ]
+      },
+      {
+        "version": "v0.3.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2",
+            "XXH3_128": "3e67f17798f617415e1a2df922203416"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2",
+            "XXH3_128": "586c3d37db25e0af6fde77d43bd88b8a"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2",
+            "XXH3_128": "55f2daf68c22523e17160a4317046de3"
+          }
+        ]
       }
     ]
   },
   {
     "id": "HexBrowns.ColoredEchoImg",
-    "name": "色付き残像(画像履歴)",
+    "name": "色付き残像(画像履歴)_H",
     "type": "スクリプト",
-    "summary": "過去のフレームの絵を色付きの残像として重ねる",
-    "description": "https://raw.githubusercontent.com/HexBrowns/ColoredEchoImg/main/README.md",
+    "summary": "過去のフレームの絵を色付きの残像として重ねます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/ColoredEchoImg_H/main/README.md",
     "author": "HexBrowns",
-    "repoURL": "https://github.com/HexBrowns/ColoredEchoImg",
-    "latest-version": "v1.3.2",
+    "repoURL": "https://github.com/HexBrowns/ColoredEchoImg_H",
+    "latest-version": "v1.4.0",
     "popularity": 278,
     "trend": 30,
     "licenses": [
@@ -59832,11 +59954,19 @@
       "source": {
         "github": {
           "owner": "HexBrowns",
-          "repo": "ColoredEchoImg",
-          "pattern": "^HexBrowns\\.ColoredEchoImg-v[\\d.]+\\.au2pkg\\.zip$"
+          "repo": "ColoredEchoImg_H",
+          "pattern": "^HexBrowns\\.ColoredEchoImg-v[^/]+\\.au2pkg\\.zip$"
         }
       },
       "install": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
+        },
         {
           "action": "download"
         },
@@ -59845,16 +59975,24 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/ColoredEchoImg/colored_echo_img.mod2",
-          "to": "{scriptsDir}/ColoredEchoImg"
+          "from": "{tmp}/Script/ColoredEchoImg_H/colored_echo_img_H.mod2",
+          "to": "{scriptsDir}/ColoredEchoImg_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/色付き残像(画像履歴).anm2",
+          "from": "{tmp}/Script/色付き残像(画像履歴)_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2"
+        },
         {
           "action": "delete",
           "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
@@ -59895,6 +60033,20 @@
             "XXH3_128": "70ace2efe9302b91c10b3a5b2d6b340b"
           }
         ]
+      },
+      {
+        "version": "v1.4.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2",
+            "XXH3_128": "8bf777b485be9dbf143044d2656c3d0e"
+          },
+          {
+            "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2",
+            "XXH3_128": "13d2809148bed7dd47914b0bcdee1aae"
+          }
+        ]
       }
     ]
   },
@@ -59902,7 +60054,7 @@
     "id": "HexBrowns.ExtendedParticle_H",
     "name": "拡張パーティクル_H",
     "type": "スクリプト",
-    "summary": "画像を粒子として放出し、32 種の拡張で動きと見た目を組む",
+    "summary": "画像を粒子にして、32種の拡張で動きと見た目を組みます",
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AF%E3%83%AB_H.md",
     "author": "HexBrowns",
     "originalAuthor": "rikky",
@@ -63048,11 +63200,11 @@
     "id": "HexBrowns.AviUtl2Browser_H",
     "name": "AviUtl2Browser_H",
     "type": "スクリプトモジュール",
-    "summary": "HTML・CSS・JavaScript の表示をオブジェクトにする",
+    "summary": "HTMLやCSS、JavaScriptの表示を読み込みます",
     "description": "https://raw.githubusercontent.com/HexBrowns/AviUtl2Browser_H/main/README.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/AviUtl2Browser_H",
-    "latest-version": "v0.1.1",
+    "latest-version": "v0.2.0",
     "popularity": 36,
     "trend": 2,
     "licenses": [
@@ -63088,6 +63240,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -63110,23 +63266,167 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/browser/exe",
+          "from": "{tmp}/Script/browser/exe/aviutl_browser.exe",
           "to": "{scriptsDir}/browser/exe"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/browser/ブラウザ表示.obj2",
+          "from": "{tmp}/Script/browser/exe/chrome_100_percent.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/chrome_200_percent.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/chrome_elf.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/CREDITS.html",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/d3dcompiler_47.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/dxcompiler.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/dxil.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/icudtl.dat",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/libcef.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/locales/en-US.pak",
+          "to": "{scriptsDir}/browser/exe/locales"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/locales/ja.pak",
+          "to": "{scriptsDir}/browser/exe/locales"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/resources.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/v8_context_snapshot.bin",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vk_swiftshader.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vk_swiftshader_icd.json",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vulkan-1.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/ブラウザ表示_H.obj2",
           "to": "{scriptsDir}/browser"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
+          "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/browser/exe"
+          "path": "{scriptsDir}/browser/exe/vulkan-1.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/vk_swiftshader_icd.json"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/vk_swiftshader.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/v8_context_snapshot.bin"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/resources.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/locales/ja.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/locales/en-US.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/libcef.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/icudtl.dat"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/dxil.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/dxcompiler.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/d3dcompiler_47.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/CREDITS.html"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_elf.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_200_percent.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_100_percent.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/aviutl_browser.exe"
         },
         {
           "action": "delete",
@@ -63139,6 +63439,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
         }
       ]
     },
@@ -63168,6 +63472,24 @@
           {
             "path": "{scriptsDir}/browser/ブラウザ表示.obj2",
             "XXH3_128": "dcbc3c24b4c5b6b845c213d65644456b"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2",
+            "XXH3_128": "6d8bd5fd9b5d3b9fcf1e7cbeefb69ea8"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/aviutl_browser.exe",
+            "XXH3_128": "43d1a10b0bc62c58c82534f1a56e09a2"
+          },
+          {
+            "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2",
+            "XXH3_128": "60c72383eefd50d0035d95e8c7d74fb5"
           }
         ]
       }
@@ -71756,6 +72078,84 @@
           {
             "path": "{pluginsDir}/AreaCut.aux2",
             "XXH3_128": "95122ae8a78dcd6bf1088a84a8e20048"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.PaletteForge_H",
+    "name": "PaletteForge_H",
+    "type": "汎用プラグイン",
+    "summary": "3色から、役割ごとの64色のパレットを作ります",
+    "description": "https://raw.githubusercontent.com/HexBrowns/PaletteForge_H/main/README.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/PaletteForge_H",
+    "latest-version": "v0.3.7",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "HexBrowns"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "カラーパレット",
+      "便利ツール"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.PaletteForge_H_thumbnail.png",
+        "infoImg": [
+          "./image/HexBrowns.PaletteForge_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "PaletteForge_H",
+          "pattern": "^HexBrowns\\.PaletteForge_H-v[^/]+\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/PaletteForge_H/PaletteForge_H.aux2",
+          "to": "{pluginsDir}/PaletteForge_H"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/PaletteForge_H/PaletteForge_H.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.3.7",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/PaletteForge_H/PaletteForge_H.aux2",
+            "XXH3_128": "2c048d7de84f001eb5a61470c091a772"
           }
         ]
       }
