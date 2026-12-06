@@ -5097,7 +5097,7 @@
   },
   {
     "id": "HexBrowns.SceneTransitions",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "checkType": {
       "type": "GitHub",
       "repo": "HexBrowns/HexScript",
@@ -5106,10 +5106,10 @@
         {
           "extract": "zip",
           "paths": [
-            "Script/@SceneTransitions.scn2"
+            "Script/@SceneTransitions_H.scn2"
           ],
           "recordPaths": [
-            "{scriptsDir}/@SceneTransitions.scn2"
+            "{scriptsDir}/@SceneTransitions_H.scn2"
           ]
         }
       ]
@@ -5177,7 +5177,7 @@
   },
   {
     "id": "HexBrowns.OpticalBokeh",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "checkType": {
       "type": "GitHub",
       "repo": "HexBrowns/HexScript",
@@ -5186,10 +5186,10 @@
         {
           "extract": "zip",
           "paths": [
-            "Script/@光学系ボケ.anm2"
+            "Script/@光学系ボケ_H.anm2"
           ],
           "recordPaths": [
-            "{scriptsDir}/@光学系ボケ.anm2"
+            "{scriptsDir}/@光学系ボケ_H.anm2"
           ]
         }
       ]
@@ -5237,7 +5237,7 @@
   },
   {
     "id": "HexBrowns.VerticalText",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "checkType": {
       "type": "GitHub",
       "repo": "HexBrowns/HexScript",
@@ -5246,10 +5246,10 @@
         {
           "extract": "zip",
           "paths": [
-            "Script/テキスト縦書き化.anm2"
+            "Script/テキスト縦書き化_H.anm2"
           ],
           "recordPaths": [
-            "{scriptsDir}/テキスト縦書き化.anm2"
+            "{scriptsDir}/テキスト縦書き化_H.anm2"
           ]
         }
       ]
@@ -5437,7 +5437,7 @@
   },
   {
     "id": "HexBrowns.Lowpoly",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "checkType": {
       "type": "GitHub",
       "repo": "HexBrowns/HexScript",
@@ -5446,10 +5446,10 @@
         {
           "extract": "zip",
           "paths": [
-            "Script/@ローポリ化.anm2"
+            "Script/@ローポリ化_H.anm2"
           ],
           "recordPaths": [
-            "{scriptsDir}/@ローポリ化.anm2"
+            "{scriptsDir}/@ローポリ化_H.anm2"
           ]
         }
       ]
@@ -5557,19 +5557,23 @@
   },
   {
     "id": "HexBrowns.svg_trace",
-    "latest-version": "v0.2.0",
+    "latest-version": "v0.3.0",
     "checkType": {
       "type": "GitHub",
-      "repo": "HexBrowns/svg_trace",
-      "regex": "^HexBrowns\\.svg_trace-v[\\d.]+\\.au2pkg\\.zip$",
+      "repo": "HexBrowns/svg_trace_H",
+      "regex": "^HexBrowns\\.svg_trace-v[^/]+\\.au2pkg\\.zip$",
       "hash-calc": [
         {
           "extract": "zip",
           "paths": [
-            "Plugin/svg_trace/svg_trace.aux2"
+            "Plugin/svg_trace_H/svg_trace_H.aux2",
+            "Script/svg_trace_H/SVG_TRACE_H.obj2",
+            "Script/svg_trace_H/svg_trace_H.mod2"
           ],
           "recordPaths": [
-            "{pluginsDir}/svg_trace/svg_trace.aux2"
+            "{pluginsDir}/svg_trace_H/svg_trace_H.aux2",
+            "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2",
+            "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
           ]
         }
       ]
@@ -5577,19 +5581,21 @@
   },
   {
     "id": "HexBrowns.ColoredEchoImg",
-    "latest-version": "v1.3.2",
+    "latest-version": "v1.4.0",
     "checkType": {
       "type": "GitHub",
-      "repo": "HexBrowns/ColoredEchoImg",
-      "regex": "^HexBrowns\\.ColoredEchoImg-v[\\d.]+\\.au2pkg\\.zip$",
+      "repo": "HexBrowns/ColoredEchoImg_H",
+      "regex": "^HexBrowns\\.ColoredEchoImg-v[^/]+\\.au2pkg\\.zip$",
       "hash-calc": [
         {
           "extract": "zip",
           "paths": [
-            "Script/ColoredEchoImg/colored_echo_img.mod2"
+            "Script/ColoredEchoImg_H/colored_echo_img_H.mod2",
+            "Script/色付き残像(画像履歴)_H.anm2"
           ],
           "recordPaths": [
-            "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+            "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2",
+            "{scriptsDir}/色付き残像(画像履歴)_H.anm2"
           ]
         }
       ]
@@ -5876,7 +5882,7 @@
   },
   {
     "id": "HexBrowns.AviUtl2Browser_H",
-    "latest-version": "v0.1.1",
+    "latest-version": "v0.2.0",
     "checkType": {
       "type": "GitHub",
       "repo": "HexBrowns/AviUtl2Browser_H",
@@ -5886,11 +5892,13 @@
           "extract": "zip",
           "paths": [
             "Script/browser/AviUtl2Browser_H.mod2",
-            "Script/browser/ブラウザ表示.obj2"
+            "Script/browser/exe/aviutl_browser.exe",
+            "Script/browser/ブラウザ表示_H.obj2"
           ],
           "recordPaths": [
             "{scriptsDir}/browser/AviUtl2Browser_H.mod2",
-            "{scriptsDir}/browser/ブラウザ表示.obj2"
+            "{scriptsDir}/browser/exe/aviutl_browser.exe",
+            "{scriptsDir}/browser/ブラウザ表示_H.obj2"
           ]
         }
       ]
@@ -7252,6 +7260,64 @@
     }
   },
   {
+    "id": "osakanamaki.renban-matome",
+    "latest-version": "v0.4.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "osakanamaki/renban-matome",
+      "regex": "^renban-matome-v\\d+\\.\\d+\\.\\d+\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/連番まとめ/LICENSE.txt",
+            "Script/連番まとめ/テキスト数値スロット.anm2",
+            "Script/連番まとめ/静止画スロット.anm2",
+            "Script/連番まとめ/連番スロット（ゲージ）.anm2",
+            "Script/連番まとめ/連番スロット（計算式）.anm2",
+            "Script/連番まとめ/連番スロット（複製並べ）.anm2",
+            "Script/連番まとめ/連番スロット.anm2",
+            "Script/連番まとめ/連番まとめ（値）.obj2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/連番まとめ/LICENSE.txt",
+            "{scriptsDir}/連番まとめ/テキスト数値スロット.anm2",
+            "{scriptsDir}/連番まとめ/静止画スロット.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（ゲージ）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（計算式）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット（複製並べ）.anm2",
+            "{scriptsDir}/連番まとめ/連番スロット.anm2",
+            "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "sigma-axis.Dither_S",
+    "latest-version": "v1.10",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "sigma-axis/aviutl2_script_Dither_S",
+      "regex": "^aviutl2_script_Dither_S.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/Dither_S/@Dither_S.anm2",
+            "Script/Dither_S/@Dither_S.scn2",
+            "Script/Dither_S/Dither_S.lua"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/Dither_S/@Dither_S.anm2",
+            "{scriptsDir}/Dither_S/@Dither_S.scn2",
+            "{scriptsDir}/Dither_S/Dither_S.lua"
+          ]
+        }
+      ]
+    }
+  },
+  {
     "id": "MTTK03.expression_split",
     "latest-version": "v0.3.0",
     "checkType": {
@@ -7313,58 +7379,200 @@
     }
   },
   {
-    "id": "osakanamaki.renban-matome",
-    "latest-version": "v0.4.0",
+    "id": "mininium.rainbow_hell_ui",
+    "latest-version": "1.0.0",
     "checkType": {
       "type": "GitHub",
-      "repo": "osakanamaki/renban-matome",
-      "regex": "^renban-matome-v\\d+\\.\\d+\\.\\d+\\.au2pkg\\.zip$",
+      "repo": "iamthe000/aviutl2_rainbowUI",
+      "regex": "^RainbowHell\\.au2pkg\\.zip$",
       "hash-calc": [
         {
           "extract": "zip",
           "paths": [
-            "Script/連番まとめ/LICENSE.txt",
-            "Script/連番まとめ/テキスト数値スロット.anm2",
-            "Script/連番まとめ/静止画スロット.anm2",
-            "Script/連番まとめ/連番スロット（ゲージ）.anm2",
-            "Script/連番まとめ/連番スロット（計算式）.anm2",
-            "Script/連番まとめ/連番スロット（複製並べ）.anm2",
-            "Script/連番まとめ/連番スロット.anm2",
-            "Script/連番まとめ/連番まとめ（値）.obj2"
+            "Plugin/RainbowHell/RainbowHell.aux2"
           ],
           "recordPaths": [
-            "{scriptsDir}/連番まとめ/LICENSE.txt",
-            "{scriptsDir}/連番まとめ/テキスト数値スロット.anm2",
-            "{scriptsDir}/連番まとめ/静止画スロット.anm2",
-            "{scriptsDir}/連番まとめ/連番スロット（ゲージ）.anm2",
-            "{scriptsDir}/連番まとめ/連番スロット（計算式）.anm2",
-            "{scriptsDir}/連番まとめ/連番スロット（複製並べ）.anm2",
-            "{scriptsDir}/連番まとめ/連番スロット.anm2",
-            "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2"
+            "{pluginsDir}/RainbowHell/RainbowHell.aux2"
           ]
         }
       ]
     }
   },
   {
-    "id": "sigma-axis.Dither_S",
-    "latest-version": "v1.10",
+    "id": "zeironjj_jogo.Miangamic",
+    "latest-version": "v0.0.0-alpha",
     "checkType": {
       "type": "GitHub",
-      "repo": "sigma-axis/aviutl2_script_Dither_S",
-      "regex": "^aviutl2_script_Dither_S.*\\.zip$",
+      "repo": "zeironjjjogo/Miangamic",
+      "regex": "^Miangamic-v.*\\.au2pkg\\.zip$",
       "hash-calc": [
         {
           "extract": "zip",
           "paths": [
-            "Script/Dither_S/@Dither_S.anm2",
-            "Script/Dither_S/@Dither_S.scn2",
-            "Script/Dither_S/Dither_S.lua"
+            "Plugin/Miangamic/Miangamic.aux2"
           ],
           "recordPaths": [
-            "{scriptsDir}/Dither_S/@Dither_S.anm2",
-            "{scriptsDir}/Dither_S/@Dither_S.scn2",
-            "{scriptsDir}/Dither_S/Dither_S.lua"
+            "{pluginsDir}/Miangamic/Miangamic.aux2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_MentalFX",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_MentalFX",
+      "regex": "^SYNC_MentalFX\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_MentalFX/SYNC_MentalFX.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_MentalFX/SYNC_MentalFX.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_WalkScene",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_WalkScene",
+      "regex": "^SYNC_WalkScene\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_WalkScene/SYNC_WalkScene.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_WalkScene/SYNC_WalkScene.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Illumination",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_Illumination",
+      "regex": "^SYNC_Illumination\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_Illumination/SYNC_Illumination.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_Illumination/SYNC_Illumination.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Escalator",
+    "latest-version": "v1.1.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_Escalator",
+      "regex": "^SYNC_Escalator\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_Escalator/SYNC_Escalator.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_Escalator/SYNC_Escalator.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Hand",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_Hand",
+      "regex": "^SYNC_Hand\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_Hand/SYNC_Hand.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_Hand/SYNC_Hand.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "VRAMWIZ.SYNC_SwitchPanel",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "vramwiz/SYNC_SwitchPanel",
+      "regex": "^SYNC_SwitchPanel\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "SYNC_SwitchPanel/SYNC_SwitchPanel.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SYNC_SwitchPanel/SYNC_SwitchPanel.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tebasaki.AviUtl2AreaCut",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "tebasaki-bsg/AviUtl2AreaCut",
+      "regex": "^AviUtl2-AreaCut-.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "AreaCut_AviUtl2/AreaCut.aux2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/AreaCut.aux2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "HexBrowns.PaletteForge_H",
+    "latest-version": "v0.3.7",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "HexBrowns/PaletteForge_H",
+      "regex": "^HexBrowns\\.PaletteForge_H-v[^/]+\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/PaletteForge_H/PaletteForge_H.aux2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/PaletteForge_H/PaletteForge_H.aux2"
           ]
         }
       ]
