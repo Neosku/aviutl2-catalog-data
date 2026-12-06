@@ -7,7 +7,7 @@
     "description": "./md/Kenkun.AviUtlExEdit2.md",
     "author": "ＫＥＮくん",
     "repoURL": "https://spring-fragrance.mints.ne.jp/aviutl/",
-    "latest-version": "v2.1.21",
+    "latest-version": "v2.1.21a",
     "popularity": 45397,
     "trend": 5363,
     "licenses": [
@@ -30,7 +30,7 @@
     ],
     "installer": {
       "source": {
-        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.21_setup.exe"
+        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.21a_setup.exe"
       },
       "install": [
         {
@@ -1057,6 +1057,16 @@
           {
             "path": "{appDir}/aviutl2.exe",
             "XXH3_128": "1afdf3636235abd926f13f31c9fb1ff1"
+          }
+        ]
+      },
+      {
+        "version": "v2.1.21a",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{appDir}/aviutl2.exe",
+            "XXH3_128": "86c092235d4c41ccc99c08c0ddb93361"
           }
         ]
       }
@@ -14304,7 +14314,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/binaural-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 887,
     "trend": 206,
     "licenses": [
@@ -14914,6 +14924,16 @@
             "XXH3_128": "e2dff12242c841d38a91b2129d18fd7e"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_binaural.auf2",
+            "XXH3_128": "830afe738b18f6ba8ecc36db1d17b09f"
+          }
+        ]
       }
     ]
   },
@@ -14925,7 +14945,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/chiptune-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 596,
     "trend": 142,
     "licenses": [
@@ -15535,6 +15555,16 @@
             "XXH3_128": "179d5604b278d8e1e2110b0eba57eb10"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_chiptune.auf2",
+            "XXH3_128": "60e69843c885681f6c7d075ca7db03f6"
+          }
+        ]
       }
     ]
   },
@@ -15546,7 +15576,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/equalizer-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 1355,
     "trend": 259,
     "licenses": [
@@ -16156,6 +16186,16 @@
             "XXH3_128": "3c66a4b5909c8145cd56e7b9bd34065a"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_equalizer.auf2",
+            "XXH3_128": "527adc87dcec47b3ea9c70d4b7bd0653"
+          }
+        ]
       }
     ]
   },
@@ -16167,7 +16207,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/ffmpeg-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 596,
     "trend": 120,
     "licenses": [
@@ -16774,6 +16814,16 @@
             "XXH3_128": "d5cbefa513c1a6dcf99109d24ba7ee17"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_ffmpeg.auo2",
+            "XXH3_128": "0b11793dec17204c56546046d62d23eb"
+          }
+        ]
       }
     ]
   },
@@ -16785,7 +16835,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-input/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 5519,
     "trend": 1010,
     "licenses": [
@@ -17394,6 +17444,16 @@
             "XXH3_128": "075f7fc20fec879a605d2978f5aecb81"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs.aui2",
+            "XXH3_128": "07e0908aad19fc07d7bd2d807f8f6914"
+          }
+        ]
       }
     ]
   },
@@ -17405,7 +17465,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 912,
     "trend": 185,
     "licenses": [
@@ -18014,6 +18074,16 @@
             "XXH3_128": "727a53583ee6e9bbc88d17f539f84237"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs.auo2",
+            "XXH3_128": "90611abe90c9b2e50e4915747ff00d73"
+          }
+        ]
       }
     ]
   },
@@ -18025,7 +18095,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/local-alias-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 367,
     "trend": 97,
     "licenses": [
@@ -18638,6 +18708,16 @@
             "XXH3_128": "ed3388e8234ce3cf5500daf5ad745d6d"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_local_alias.aux2",
+            "XXH3_128": "c28aa98ad7cddb77263842356c2200bb"
+          }
+        ]
       }
     ]
   },
@@ -18649,7 +18729,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/midi-player-input/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 865,
     "trend": 173,
     "licenses": [
@@ -19259,6 +19339,16 @@
             "XXH3_128": "095ccb9746f2e59e261e3eb68fa961d6"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_midi_player.aui2",
+            "XXH3_128": "e5232b890f131d892ffeece8ed837762"
+          }
+        ]
       }
     ]
   },
@@ -19270,7 +19360,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/pixelsort-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 1136,
     "trend": 295,
     "licenses": [
@@ -19880,6 +19970,16 @@
             "XXH3_128": "5afac1952f4d0596a0c53d35a1aa4f34"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_pixelsort.auf2",
+            "XXH3_128": "b025e588047321bee74ff69392fdf98c"
+          }
+        ]
       }
     ]
   },
@@ -19891,7 +19991,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/random-color-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 671,
     "trend": 155,
     "licenses": [
@@ -20500,6 +20600,16 @@
             "XXH3_128": "8f5088bdd514562430b4197a7b7a13cc"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_random_color.auf2",
+            "XXH3_128": "4ea974a7d1dc544e40693765a615d786"
+          }
+        ]
       }
     ]
   },
@@ -20729,7 +20839,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/scripts-search-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 3222,
     "trend": 728,
     "licenses": [
@@ -21347,6 +21457,16 @@
             "XXH3_128": "18d1ec82d2603f0cee540a48785f8cbb"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_scripts_search.aux2",
+            "XXH3_128": "b81769ed5df5f035efc4840c2ff1bd8c"
+          }
+        ]
       }
     ]
   },
@@ -21358,7 +21478,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/srt-file-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 641,
     "trend": 145,
     "licenses": [
@@ -21967,6 +22087,16 @@
             "XXH3_128": "c5d526e960ca28becff87fc3c71dd898"
           }
         ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_srt_file.aux2",
+            "XXH3_128": "61baf1d4821d2d07686c215b7e66d0f4"
+          }
+        ]
       }
     ]
   },
@@ -21978,7 +22108,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/statistics-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 442,
     "trend": 89,
     "licenses": [
@@ -22585,6 +22715,16 @@
           {
             "path": "{pluginsDir}/rusty_statistics.auo2",
             "XXH3_128": "2f52e090935b2e45ce2144326ed97437"
+          }
+        ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_statistics.auo2",
+            "XXH3_128": "ec357a71174179baa96e2a21a7fcf51c"
           }
         ]
       }
@@ -24267,7 +24407,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/metronome-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 1081,
     "trend": 233,
     "licenses": [
@@ -24843,6 +24983,16 @@
           {
             "path": "{pluginsDir}/rusty_metronome.aux2",
             "XXH3_128": "839c44ae6af9aaac5ecfeaf2fdd22434"
+          }
+        ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_metronome.aux2",
+            "XXH3_128": "84a6867320e9341ce98c12efbbe85343"
           }
         ]
       }
@@ -30253,7 +30403,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-single-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.56.0",
+    "latest-version": "0.57.0",
     "popularity": 1068,
     "trend": 246,
     "licenses": [
@@ -30733,6 +30883,16 @@
           {
             "path": "{pluginsDir}/rusty_image_rs_single.auo2",
             "XXH3_128": "4e7dbcb4a00b68c6d95884023ce7e90a"
+          }
+        ]
+      },
+      {
+        "version": "0.57.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs_single.auo2",
+            "XXH3_128": "9bd835679606b648c81b25304f6769cf"
           }
         ]
       }
@@ -53348,6 +53508,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions.scn2"
+        },
+        {
           "action": "download"
         },
         {
@@ -53363,6 +53527,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@SceneTransitions_H.scn2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@SceneTransitions.scn2"
         }
       ]
     },
@@ -54571,6 +54739,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -54586,6 +54758,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@光学系ボケ_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@光学系ボケ.anm2"
         }
       ]
     },
@@ -55445,6 +55621,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化.anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -55460,6 +55640,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/テキスト縦書き化_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/テキスト縦書き化.anm2"
         }
       ]
     },
@@ -58586,6 +58770,14 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -58624,6 +58816,14 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/EffectUtils_Lowpoly.lua"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@ローポリ背景.obj2"
         }
       ]
     },
@@ -59602,6 +59802,18 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -59635,6 +59847,18 @@
         {
           "action": "delete",
           "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
         }
       ]
     },
@@ -59736,6 +59960,14 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
+        },
+        {
           "action": "download"
         },
         {
@@ -59760,6 +59992,14 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
         }
       ]
     },
@@ -62996,6 +63236,10 @@
       },
       "install": [
         {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
+        },
+        {
           "action": "download"
         },
         {
@@ -63191,6 +63435,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
         }
       ]
     },
@@ -63232,80 +63480,8 @@
             "XXH3_128": "6d8bd5fd9b5d3b9fcf1e7cbeefb69ea8"
           },
           {
-            "path": "{scriptsDir}/browser/browser.lua",
-            "XXH3_128": "a9c07ef3e95305636f5af214fb17b646"
-          },
-          {
-            "path": "{scriptsDir}/browser/contents/README.txt",
-            "XXH3_128": "e31b4c4530a639a25fcf955340c60cf5"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/CREDITS.html",
-            "XXH3_128": "54aca69ed8973a53591cb323a09a5cf2"
-          },
-          {
             "path": "{scriptsDir}/browser/exe/aviutl_browser.exe",
             "XXH3_128": "43d1a10b0bc62c58c82534f1a56e09a2"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/chrome_100_percent.pak",
-            "XXH3_128": "8d9db6f2a225637c5f5945ac20aa7972"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/chrome_200_percent.pak",
-            "XXH3_128": "c00af00c2f182ca02a90848a9ca98e5f"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/chrome_elf.dll",
-            "XXH3_128": "7ab8b5f54ab191a00cae01d8fe169e9f"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/d3dcompiler_47.dll",
-            "XXH3_128": "923e40458c0e7f673e4240d4258fb136"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/dxcompiler.dll",
-            "XXH3_128": "edf131e95ada34d5c31c0581ca509e30"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/dxil.dll",
-            "XXH3_128": "39605a2f0176214d5a77cc8841de73ce"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/icudtl.dat",
-            "XXH3_128": "f7a25751c8850e568d1c4e5502ba6782"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/libcef.dll",
-            "XXH3_128": "a79b6c57a559c413fafeb39b5a4af26d"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/locales/en-US.pak",
-            "XXH3_128": "160a22ceebbe0daa749952fcc554afaa"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/locales/ja.pak",
-            "XXH3_128": "9149cfd644cbb12a6909ba09e2e8d2e8"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/resources.pak",
-            "XXH3_128": "8e08b66f72b4e6d1c117061c5aee59ff"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/v8_context_snapshot.bin",
-            "XXH3_128": "f9042bdbf92930a39f7378c29d1f8527"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/vk_swiftshader.dll",
-            "XXH3_128": "a6747d87a367b8b02d5a661d13db1cd0"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/vk_swiftshader_icd.json",
-            "XXH3_128": "5248ad4f8ea217c484d49894652e65bb"
-          },
-          {
-            "path": "{scriptsDir}/browser/exe/vulkan-1.dll",
-            "XXH3_128": "b78e16da4710fe540b3c1876110ad04c"
           },
           {
             "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2",
@@ -65268,6 +65444,16 @@
           {
             "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
             "XXH3_128": "6e9e16bed505e81082c9446cbb5aaa93"
+          }
+        ]
+      },
+      {
+        "version": "v0.7.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
+            "XXH3_128": "359b0da4307dc58dfce0179ad3347b0e"
           }
         ]
       }
@@ -67717,7 +67903,7 @@
     "description": "https://raw.githubusercontent.com/p-cyclase/SRTrack/refs/heads/master/docs/aviutl2-catalog.md",
     "author": "たこつぼラボ",
     "repoURL": "https://github.com/p-cyclase/SRTrack",
-    "latest-version": "v0.2.0",
+    "latest-version": "v0.2.1",
     "popularity": 15,
     "trend": 14,
     "licenses": [
@@ -67850,6 +68036,16 @@
           {
             "path": "{pluginsDir}/SRTrack/SRTrack.aux2",
             "XXH3_128": "e3c46bc5c177f8d769e4dcad17ecc965"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SRTrack/SRTrack.aux2",
+            "XXH3_128": "e0e902da1077ef07e1933abfe9375184"
           }
         ]
       }
@@ -69683,7 +69879,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_GiftOpen/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_GiftOpen/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 19,
     "trend": 21,
     "licenses": [
@@ -69745,6 +69941,16 @@
           {
             "path": "{pluginsDir}/SYNC_GiftOpen/SYNC_GiftOpen.auf2",
             "XXH3_128": "1416f2b39090ef1aa45363d28775da14"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_GiftOpen/SYNC_GiftOpen.auf2",
+            "XXH3_128": "e32a662fd07d4d3cdf0ddec28a289e47"
           }
         ]
       }
@@ -69842,7 +70048,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Sanpai/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Sanpai/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 22,
     "trend": 22,
     "licenses": [
@@ -69907,6 +70113,16 @@
           {
             "path": "{pluginsDir}/SYNC_Sanpai/SYNC_Sanpai.auf2",
             "XXH3_128": "f17be42a95905d6cab97e089f11c3af2"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Sanpai/SYNC_Sanpai.auf2",
+            "XXH3_128": "ba224ebe78436b52cb3b367c85d31dad"
           }
         ]
       }
@@ -69998,7 +70214,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Garapon/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Garapon/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 22,
     "trend": 22,
     "licenses": [
@@ -70063,6 +70279,16 @@
           {
             "path": "{pluginsDir}/SYNC_Garapon/SYNC_Garapon.auf2",
             "XXH3_128": "05a8b73595120b4e1ed1937dc5ae731e"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Garapon/SYNC_Garapon.auf2",
+            "XXH3_128": "12bde33b34c1566371b7d8788d623ab6"
           }
         ]
       }
@@ -70555,7 +70781,7 @@
     "description": "https://raw.githubusercontent.com/osakanamaki/renban-matome/main/README.md",
     "author": "osakanamaki",
     "repoURL": "https://github.com/osakanamaki/renban-matome",
-    "latest-version": "v0.3.0",
+    "latest-version": "v0.4.0",
     "popularity": 43,
     "trend": 46,
     "licenses": [
@@ -70706,6 +70932,44 @@
           {
             "path": "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2",
             "XXH3_128": "cda03a05d0a730a9367675a43be1ddec"
+          }
+        ]
+      },
+      {
+        "version": "v0.4.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/連番まとめ/LICENSE.txt",
+            "XXH3_128": "8e9b6e6d94c3b221894d0c07876df441"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/テキスト数値スロット.anm2",
+            "XXH3_128": "eef3b1d07aaeee4b9a7579a733cc53f4"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/静止画スロット.anm2",
+            "XXH3_128": "58c81cb29aaa2a4ca0cd4d812bc5feb8"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（ゲージ）.anm2",
+            "XXH3_128": "b115079d8adbe8bc46868d85f73fdd69"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（計算式）.anm2",
+            "XXH3_128": "8369fa5a3eaba339d96ce7ba9b5b3dfa"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット（複製並べ）.anm2",
+            "XXH3_128": "fd6926ce5ac308196e88f6eb9b88fad6"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番スロット.anm2",
+            "XXH3_128": "99a0b2028756b475f205c2f8b90b68ed"
+          },
+          {
+            "path": "{scriptsDir}/連番まとめ/連番まとめ（値）.obj2",
+            "XXH3_128": "d5105e82602a863b8e3979169096bfbc"
           }
         ]
       }
