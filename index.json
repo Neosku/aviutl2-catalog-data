@@ -69700,7 +69700,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Sanpai/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Sanpai/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 22,
     "trend": 22,
     "licenses": [
@@ -69765,6 +69765,16 @@
           {
             "path": "{pluginsDir}/SYNC_Sanpai/SYNC_Sanpai.auf2",
             "XXH3_128": "f17be42a95905d6cab97e089f11c3af2"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Sanpai/SYNC_Sanpai.auf2",
+            "XXH3_128": "ba224ebe78436b52cb3b367c85d31dad"
           }
         ]
       }
