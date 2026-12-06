@@ -69883,7 +69883,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_GiftOpen/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_GiftOpen/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 19,
     "trend": 21,
     "licenses": [
@@ -69945,6 +69945,16 @@
           {
             "path": "{pluginsDir}/SYNC_GiftOpen/SYNC_GiftOpen.auf2",
             "XXH3_128": "1416f2b39090ef1aa45363d28775da14"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_GiftOpen/SYNC_GiftOpen.auf2",
+            "XXH3_128": "e32a662fd07d4d3cdf0ddec28a289e47"
           }
         ]
       }
