@@ -3901,7 +3901,7 @@
     "description": "./md/Mr-Ojii.L-SMASH-Works.md",
     "author": "Mr-Ojii",
     "repoURL": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds",
-    "latest-version": "r1302-20261201-092003",
+    "latest-version": "r1302-20261206-003803",
     "popularity": 46085,
     "trend": 5473,
     "licenses": [
@@ -3925,7 +3925,7 @@
     "images": [],
     "installer": {
       "source": {
-        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261201-092003/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
+        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261206-003803/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
       },
       "install": [
         {
@@ -4925,6 +4925,16 @@
           {
             "path": "{pluginsDir}/lwinput.aui2",
             "XXH3_128": "184581785193f37e37095edb961b8d39"
+          }
+        ]
+      },
+      {
+        "version": "r1302-20261206-003803",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/lwinput.aui2",
+            "XXH3_128": "61d50574e042d9f457e3caea0eff00e6"
           }
         ]
       }
@@ -61783,7 +61793,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%82%AB%E3%83%BC%E3%83%89%E3%83%80%E3%83%B3%E3%82%B9_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 166,
     "trend": 18,
     "licenses": [
@@ -62014,6 +62024,16 @@
           {
             "path": "{scriptsDir}/カードダンス_H.anm2",
             "XXH3_128": "2f1706029f05682ce6833ce60543b191"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/カードダンス_H.anm2",
+            "XXH3_128": "1c92c3b4a5430d27be012a36a1d97ad6"
           }
         ]
       }
