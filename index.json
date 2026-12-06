@@ -7,7 +7,7 @@
     "description": "./md/Kenkun.AviUtlExEdit2.md",
     "author": "ＫＥＮくん",
     "repoURL": "https://spring-fragrance.mints.ne.jp/aviutl/",
-    "latest-version": "v2.1.21",
+    "latest-version": "v2.1.20",
     "popularity": 45397,
     "trend": 5363,
     "licenses": [
@@ -30,7 +30,7 @@
     ],
     "installer": {
       "source": {
-        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.21_setup.exe"
+        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.20_setup.exe"
       },
       "install": [
         {
@@ -1047,16 +1047,6 @@
           {
             "path": "{appDir}/aviutl2.exe",
             "XXH3_128": "744590b874537998af207fe944b93e95"
-          }
-        ]
-      },
-      {
-        "version": "v2.1.21",
-        "release_date": "2026-12-06",
-        "file": [
-          {
-            "path": "{appDir}/aviutl2.exe",
-            "XXH3_128": "1afdf3636235abd926f13f31c9fb1ff1"
           }
         ]
       }
@@ -71518,6 +71508,86 @@
           {
             "path": "{pluginsDir}/AreaCut.aux2",
             "XXH3_128": "95122ae8a78dcd6bf1088a84a8e20048"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mininium.AliasManager",
+    "name": "AliasManager",
+    "type": "汎用プラグイン",
+    "summary": "エイリアスを一覧表示・編集・保存できる汎用プラグイン",
+    "description": "https://raw.githubusercontent.com/iamthe000/AviUtl2AliasManager/refs/heads/main/README.md",
+    "author": "mininium",
+    "repoURL": "https://github.com/iamthe000/AviUtl2AliasManager/blob/main/README.md",
+    "latest-version": "1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "mininium"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "UI",
+      "便利ツール",
+      "エイリアス",
+      "加工"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/mininium.AliasManager_thumbnail.png",
+        "infoImg": [
+          "./image/mininium.AliasManager_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "iamthe000",
+          "repo": "AviUtl2AliasManager",
+          "pattern": "^AliasManager\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/AliasManager/AliasManager.aux2",
+          "to": "{pluginsDir}/AliasManager"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/AliasManager/AliasManager.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "1.0.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/AliasManager/AliasManager.aux2",
+            "XXH3_128": "5c4805f90fbbd396b7d81c363c0dd2ce"
           }
         ]
       }
