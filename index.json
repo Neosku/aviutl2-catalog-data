@@ -53310,11 +53310,11 @@
     "id": "HexBrowns.SceneTransitions",
     "name": "SceneTransitions",
     "type": "スクリプト",
-    "summary": "スマッシュカット・ズーム・パララックスのシーンチェンジ",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/SceneTransitions.md",
+    "summary": "スマッシュカットやズームのシーンチェンジを追加します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/SceneTransitions_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 167,
     "trend": 102,
     "licenses": [
@@ -53355,14 +53355,14 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@SceneTransitions.scn2",
+          "from": "{tmp}/Script/@SceneTransitions_H.scn2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/@SceneTransitions.scn2"
+          "path": "{scriptsDir}/@SceneTransitions_H.scn2"
         }
       ]
     },
@@ -53584,6 +53584,16 @@
           {
             "path": "{scriptsDir}/@SceneTransitions.scn2",
             "XXH3_128": "538810b0379011fc1f0a6bed5045a7f1"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@SceneTransitions_H.scn2",
+            "XXH3_128": "4cce7173ade0180382b9b02c33b58bdc"
           }
         ]
       }
@@ -54525,11 +54535,11 @@
     "id": "HexBrowns.OpticalBokeh",
     "name": "光学系ボケ",
     "type": "スクリプト",
-    "summary": "玉ボケ・レンズぼかし・チルトシフトなどレンズのボケ5種",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E5%AD%A6%E7%B3%BB%E3%83%9C%E3%82%B1.md",
+    "summary": "玉ボケやチルトシフトなど、レンズのボケ5種を追加します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%85%89%E5%AD%A6%E7%B3%BB%E3%83%9C%E3%82%B1_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 273,
     "trend": 152,
     "licenses": [
@@ -54568,14 +54578,14 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@光学系ボケ.anm2",
+          "from": "{tmp}/Script/@光学系ボケ_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/@光学系ボケ.anm2"
+          "path": "{scriptsDir}/@光学系ボケ_H.anm2"
         }
       ]
     },
@@ -54797,6 +54807,16 @@
           {
             "path": "{scriptsDir}/@光学系ボケ.anm2",
             "XXH3_128": "1ef79fd6b136a685cfe07345af27748d"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@光学系ボケ_H.anm2",
+            "XXH3_128": "20531571373b144c277443767fcba682"
           }
         ]
       }
@@ -55390,11 +55410,11 @@
     "id": "HexBrowns.VerticalText",
     "name": "テキスト縦書き化",
     "type": "スクリプト",
-    "summary": "文字ごとのオブジェクトのまま横書きを縦書きに並べる",
-    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%B8%A6%E6%9B%B8%E3%81%8D%E5%8C%96.md",
+    "summary": "文字ごとのオブジェクトのまま縦書きに並べます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E7%B8%A6%E6%9B%B8%E3%81%8D%E5%8C%96_H.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 314,
     "trend": 37,
     "licenses": [
@@ -55432,14 +55452,14 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/テキスト縦書き化.anm2",
+          "from": "{tmp}/Script/テキスト縦書き化_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/テキスト縦書き化.anm2"
+          "path": "{scriptsDir}/テキスト縦書き化_H.anm2"
         }
       ]
     },
@@ -55661,6 +55681,16 @@
           {
             "path": "{scriptsDir}/テキスト縦書き化.anm2",
             "XXH3_128": "71e188b8b6fe76b21410f1acba5bbc2c"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/テキスト縦書き化_H.anm2",
+            "XXH3_128": "bf954ce7c0a81c9e999705be7190c37e"
           }
         ]
       }
@@ -58520,11 +58550,11 @@
     "id": "HexBrowns.Lowpoly",
     "name": "ローポリ",
     "type": "スクリプト",
-    "summary": "オブジェクトのローポリ化と、ローポリの背景",
+    "summary": "オブジェクトや背景をローポリにします",
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%AD%E3%83%BC%E3%83%9D%E3%83%AA.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
-    "latest-version": "v1.17.0",
+    "latest-version": "v1.18.0",
     "popularity": 309,
     "trend": 188,
     "licenses": [
@@ -58563,12 +58593,12 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@ローポリ化.anm2",
+          "from": "{tmp}/Script/@ローポリ化_H.anm2",
           "to": "{scriptsDir}"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/@ローポリ背景.obj2",
+          "from": "{tmp}/Script/@ローポリ背景_H.obj2",
           "to": "{scriptsDir}"
         },
         {
@@ -58585,11 +58615,11 @@
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/@ローポリ化.anm2"
+          "path": "{scriptsDir}/@ローポリ化_H.anm2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/@ローポリ背景.obj2"
+          "path": "{scriptsDir}/@ローポリ背景_H.obj2"
         },
         {
           "action": "delete",
@@ -58815,6 +58845,16 @@
           {
             "path": "{scriptsDir}/@ローポリ化.anm2",
             "XXH3_128": "fb6f9d7316f5b994af0b40c4c2bd219b"
+          }
+        ]
+      },
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/@ローポリ化_H.anm2",
+            "XXH3_128": "9e2ce977b602dbe2bc1339f55134bc8d"
           }
         ]
       }
@@ -59520,13 +59560,13 @@
   },
   {
     "id": "HexBrowns.svg_trace",
-    "name": "SVG_TRACE",
+    "name": "SVG_TRACE_H",
     "type": "汎用プラグイン",
-    "summary": "画像やレイヤーをベクター化して SVG で描画・書き出す",
-    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace/main/README.md",
+    "summary": "画像やレイヤーをベクター化し、SVGで書き出します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/svg_trace_H/main/README.md",
     "author": "HexBrowns",
-    "repoURL": "https://github.com/HexBrowns/svg_trace",
-    "latest-version": "v0.2.0",
+    "repoURL": "https://github.com/HexBrowns/svg_trace_H",
+    "latest-version": "v0.3.0",
     "popularity": 95,
     "trend": 8,
     "licenses": [
@@ -59556,8 +59596,8 @@
       "source": {
         "github": {
           "owner": "HexBrowns",
-          "repo": "svg_trace",
-          "pattern": "^HexBrowns\\.svg_trace-v[\\d.]+\\.au2pkg\\.zip$"
+          "repo": "svg_trace_H",
+          "pattern": "^HexBrowns\\.svg_trace-v[^/]+\\.au2pkg\\.zip$"
         }
       },
       "install": [
@@ -59569,32 +59609,32 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Plugin/svg_trace/svg_trace.aux2",
-          "to": "{pluginsDir}/svg_trace"
+          "from": "{tmp}/Plugin/svg_trace_H/svg_trace_H.aux2",
+          "to": "{pluginsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/svg_trace.mod2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/svg_trace_H.mod2",
+          "to": "{scriptsDir}/svg_trace_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/svg_trace/SVG_TRACE.obj2",
-          "to": "{scriptsDir}/svg_trace"
+          "from": "{tmp}/Script/svg_trace_H/SVG_TRACE_H.obj2",
+          "to": "{scriptsDir}/svg_trace_H"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
+          "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
+          "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace/SVG_TRACE.obj2"
+          "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2"
         }
       ]
     },
@@ -59628,18 +59668,36 @@
             "XXH3_128": "a00276869ebd9f103529179835735114"
           }
         ]
+      },
+      {
+        "version": "v0.3.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/svg_trace_H/svg_trace_H.aux2",
+            "XXH3_128": "3e67f17798f617415e1a2df922203416"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2",
+            "XXH3_128": "586c3d37db25e0af6fde77d43bd88b8a"
+          },
+          {
+            "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2",
+            "XXH3_128": "55f2daf68c22523e17160a4317046de3"
+          }
+        ]
       }
     ]
   },
   {
     "id": "HexBrowns.ColoredEchoImg",
-    "name": "色付き残像(画像履歴)",
+    "name": "色付き残像(画像履歴)_H",
     "type": "スクリプト",
-    "summary": "過去のフレームの絵を色付きの残像として重ねる",
-    "description": "https://raw.githubusercontent.com/HexBrowns/ColoredEchoImg/main/README.md",
+    "summary": "過去のフレームの絵を色付きの残像として重ねます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/ColoredEchoImg_H/main/README.md",
     "author": "HexBrowns",
-    "repoURL": "https://github.com/HexBrowns/ColoredEchoImg",
-    "latest-version": "v1.3.2",
+    "repoURL": "https://github.com/HexBrowns/ColoredEchoImg_H",
+    "latest-version": "v1.4.0",
     "popularity": 278,
     "trend": 30,
     "licenses": [
@@ -59664,7 +59722,7 @@
       {
         "thumbnail": "./image/HexBrowns.ColoredEchoImg_thumbnail.png",
         "infoImg": [
-          "./image/HexBrowns.ColoredEchoImg_1.gif"
+          "./image/HexBrowns.ColoredEchoImg_1.png"
         ]
       }
     ],
@@ -59672,8 +59730,8 @@
       "source": {
         "github": {
           "owner": "HexBrowns",
-          "repo": "ColoredEchoImg",
-          "pattern": "^HexBrowns\\.ColoredEchoImg-v[\\d.]+\\.au2pkg\\.zip$"
+          "repo": "ColoredEchoImg_H",
+          "pattern": "^HexBrowns\\.ColoredEchoImg-v[^/]+\\.au2pkg\\.zip$"
         }
       },
       "install": [
@@ -59685,23 +59743,23 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/ColoredEchoImg/colored_echo_img.mod2",
-          "to": "{scriptsDir}/ColoredEchoImg"
+          "from": "{tmp}/Script/ColoredEchoImg_H/colored_echo_img_H.mod2",
+          "to": "{scriptsDir}/ColoredEchoImg_H"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/色付き残像(画像履歴).anm2",
+          "from": "{tmp}/Script/色付き残像(画像履歴)_H.anm2",
           "to": "{scriptsDir}"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
+          "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/色付き残像(画像履歴).anm2"
+          "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2"
         }
       ]
     },
@@ -59735,6 +59793,20 @@
             "XXH3_128": "70ace2efe9302b91c10b3a5b2d6b340b"
           }
         ]
+      },
+      {
+        "version": "v1.4.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{scriptsDir}/ColoredEchoImg_H/colored_echo_img_H.mod2",
+            "XXH3_128": "8bf777b485be9dbf143044d2656c3d0e"
+          },
+          {
+            "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2",
+            "XXH3_128": "13d2809148bed7dd47914b0bcdee1aae"
+          }
+        ]
       }
     ]
   },
@@ -59742,7 +59814,7 @@
     "id": "HexBrowns.ExtendedParticle_H",
     "name": "拡張パーティクル_H",
     "type": "スクリプト",
-    "summary": "画像を粒子として放出し、32 種の拡張で動きと見た目を組む",
+    "summary": "画像を粒子にして、32種の拡張で動きと見た目を組みます",
     "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AF%E3%83%AB_H.md",
     "author": "HexBrowns",
     "originalAuthor": "rikky",
@@ -59811,10 +59883,6 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@拡張パーティクル_H.anm2"
-        },
-        {
-          "action": "delete",
-          "path": "{scriptsDir}/Particle_H.lua"
         },
         {
           "action": "delete",
@@ -62888,11 +62956,11 @@
     "id": "HexBrowns.AviUtl2Browser_H",
     "name": "AviUtl2Browser_H",
     "type": "スクリプトモジュール",
-    "summary": "HTML・CSS・JavaScript の表示をオブジェクトにする",
+    "summary": "HTMLやCSS、JavaScriptの表示を読み込みます",
     "description": "https://raw.githubusercontent.com/HexBrowns/AviUtl2Browser_H/main/README.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/AviUtl2Browser_H",
-    "latest-version": "v0.1.1",
+    "latest-version": "v0.2.0",
     "popularity": 36,
     "trend": 2,
     "licenses": [
@@ -62950,23 +63018,167 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/browser/exe",
+          "from": "{tmp}/Script/browser/exe/aviutl_browser.exe",
           "to": "{scriptsDir}/browser/exe"
         },
         {
           "action": "copy",
-          "from": "{tmp}/Script/browser/ブラウザ表示.obj2",
+          "from": "{tmp}/Script/browser/exe/chrome_100_percent.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/chrome_200_percent.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/chrome_elf.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/CREDITS.html",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/d3dcompiler_47.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/dxcompiler.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/dxil.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/icudtl.dat",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/libcef.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/locales/en-US.pak",
+          "to": "{scriptsDir}/browser/exe/locales"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/locales/ja.pak",
+          "to": "{scriptsDir}/browser/exe/locales"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/resources.pak",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/v8_context_snapshot.bin",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vk_swiftshader.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vk_swiftshader_icd.json",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/exe/vulkan-1.dll",
+          "to": "{scriptsDir}/browser/exe"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/browser/ブラウザ表示_H.obj2",
           "to": "{scriptsDir}/browser"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
-          "path": "{scriptsDir}/browser/ブラウザ表示.obj2"
+          "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/browser/exe"
+          "path": "{scriptsDir}/browser/exe/vulkan-1.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/vk_swiftshader_icd.json"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/vk_swiftshader.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/v8_context_snapshot.bin"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/resources.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/locales/ja.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/locales/en-US.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/libcef.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/icudtl.dat"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/dxil.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/dxcompiler.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/d3dcompiler_47.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/CREDITS.html"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_elf.dll"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_200_percent.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/chrome_100_percent.pak"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/browser/exe/aviutl_browser.exe"
         },
         {
           "action": "delete",
@@ -63008,6 +63220,96 @@
           {
             "path": "{scriptsDir}/browser/ブラウザ表示.obj2",
             "XXH3_128": "dcbc3c24b4c5b6b845c213d65644456b"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.0",
+        "release_date": "2026-12-05",
+        "file": [
+          {
+            "path": "{scriptsDir}/browser/AviUtl2Browser_H.mod2",
+            "XXH3_128": "6d8bd5fd9b5d3b9fcf1e7cbeefb69ea8"
+          },
+          {
+            "path": "{scriptsDir}/browser/browser.lua",
+            "XXH3_128": "a9c07ef3e95305636f5af214fb17b646"
+          },
+          {
+            "path": "{scriptsDir}/browser/contents/README.txt",
+            "XXH3_128": "e31b4c4530a639a25fcf955340c60cf5"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/CREDITS.html",
+            "XXH3_128": "54aca69ed8973a53591cb323a09a5cf2"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/aviutl_browser.exe",
+            "XXH3_128": "43d1a10b0bc62c58c82534f1a56e09a2"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/chrome_100_percent.pak",
+            "XXH3_128": "8d9db6f2a225637c5f5945ac20aa7972"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/chrome_200_percent.pak",
+            "XXH3_128": "c00af00c2f182ca02a90848a9ca98e5f"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/chrome_elf.dll",
+            "XXH3_128": "7ab8b5f54ab191a00cae01d8fe169e9f"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/d3dcompiler_47.dll",
+            "XXH3_128": "923e40458c0e7f673e4240d4258fb136"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/dxcompiler.dll",
+            "XXH3_128": "edf131e95ada34d5c31c0581ca509e30"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/dxil.dll",
+            "XXH3_128": "39605a2f0176214d5a77cc8841de73ce"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/icudtl.dat",
+            "XXH3_128": "f7a25751c8850e568d1c4e5502ba6782"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/libcef.dll",
+            "XXH3_128": "a79b6c57a559c413fafeb39b5a4af26d"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/locales/en-US.pak",
+            "XXH3_128": "160a22ceebbe0daa749952fcc554afaa"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/locales/ja.pak",
+            "XXH3_128": "9149cfd644cbb12a6909ba09e2e8d2e8"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/resources.pak",
+            "XXH3_128": "8e08b66f72b4e6d1c117061c5aee59ff"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/v8_context_snapshot.bin",
+            "XXH3_128": "f9042bdbf92930a39f7378c29d1f8527"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/vk_swiftshader.dll",
+            "XXH3_128": "a6747d87a367b8b02d5a661d13db1cd0"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/vk_swiftshader_icd.json",
+            "XXH3_128": "5248ad4f8ea217c484d49894652e65bb"
+          },
+          {
+            "path": "{scriptsDir}/browser/exe/vulkan-1.dll",
+            "XXH3_128": "b78e16da4710fe540b3c1876110ad04c"
+          },
+          {
+            "path": "{scriptsDir}/browser/ブラウザ表示_H.obj2",
+            "XXH3_128": "60c72383eefd50d0035d95e8c7d74fb5"
           }
         ]
       }
@@ -64901,7 +65203,7 @@
     "description": "https://raw.githubusercontent.com/HexBrowns/SplitLayout_H/main/README.md",
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/SplitLayout_H",
-    "latest-version": "v0.7.1",
+    "latest-version": "v0.3.5",
     "popularity": 55,
     "trend": 6,
     "licenses": [
@@ -64966,16 +65268,6 @@
           {
             "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
             "XXH3_128": "6e9e16bed505e81082c9446cbb5aaa93"
-          }
-        ]
-      },
-      {
-        "version": "v0.7.1",
-        "release_date": "2026-12-06",
-        "file": [
-          {
-            "path": "{pluginsDir}/SplitLayout_H/SplitLayout_H.aux2",
-            "XXH3_128": "359b0da4307dc58dfce0179ad3347b0e"
           }
         ]
       }
@@ -71528,6 +71820,678 @@
           {
             "path": "{pluginsDir}/AreaCut.aux2",
             "XXH3_128": "95122ae8a78dcd6bf1088a84a8e20048"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.PaletteForge_H",
+    "name": "PaletteForge_H",
+    "type": "汎用プラグイン",
+    "summary": "3色から、役割ごとの64色のパレットを作ります",
+    "description": "https://raw.githubusercontent.com/HexBrowns/PaletteForge_H/main/README.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/PaletteForge_H",
+    "latest-version": "v0.3.7",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "HexBrowns"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "カラーパレット",
+      "便利ツール"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.PaletteForge_H_thumbnail.png",
+        "infoImg": [
+          "./image/HexBrowns.PaletteForge_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "PaletteForge_H",
+          "pattern": "^HexBrowns\\.PaletteForge_H-v[^/]+\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/PaletteForge_H/PaletteForge_H.aux2",
+          "to": "{pluginsDir}/PaletteForge_H"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/PaletteForge_H/PaletteForge_H.aux2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.3.7",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{pluginsDir}/PaletteForge_H/PaletteForge_H.aux2",
+            "XXH3_128": "2c048d7de84f001eb5a61470c091a772"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.RandomStar_H",
+    "name": "ランダムスター_H",
+    "type": "スクリプト",
+    "summary": "棘がふぞろいな星の光を描きます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "カスタムオブジェクト",
+      "グロー"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.RandomStar_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.RandomStar_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/ランダムスター_H.obj2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ランダムスター_H.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/ランダムスター_H.obj2",
+            "XXH3_128": "2b5b0524abbd3f824aff8fb703d2ad52"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.RollingShutter_H",
+    "name": "ローリングシャッター_H",
+    "type": "スクリプト",
+    "summary": "動く物をローリングシャッター風に歪ませます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%B7%E3%83%A3%E3%83%83%E3%82%BF%E3%83%BC_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "変形"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.RollingShutter_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.RollingShutter_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/ローリングシャッター_H.anm2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ローリングシャッター_H.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/ローリングシャッター_H.anm2",
+            "XXH3_128": "ff73e20f11d18ed85476cc017cc5993c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.SpeechBalloon_H",
+    "name": "吹き出し_H",
+    "type": "スクリプト",
+    "summary": "漫画風の吹き出しを文字ごと作ります",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%90%B9%E3%81%8D%E5%87%BA%E3%81%97_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "カスタムオブジェクト",
+      "テキスト",
+      "図形"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.SpeechBalloon_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.SpeechBalloon_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/吹き出し_H.obj2",
+          "to": "{scriptsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.netkeiba風.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.ささやき.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.ツッコミ.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.ナレーション.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.会話.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.叫び.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.思考.preset",
+          "to": "{dataDir}/Preset"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Preset/吹き出し_H.作例.照れ.preset",
+          "to": "{dataDir}/Preset"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/吹き出し_H.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.netkeiba風.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.ささやき.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.ツッコミ.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.ナレーション.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.会話.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.叫び.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.思考.preset"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Preset/吹き出し_H.作例.照れ.preset"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/吹き出し_H.obj2",
+            "XXH3_128": "4e1cd56df315e2e4d70ee730558f6e03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.EachAlign_H",
+    "name": "個別端揃え_H",
+    "type": "スクリプト",
+    "summary": "個別オブジェクトの文字の行の端をそろえます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%80%8B%E5%88%A5%E7%AB%AF%E6%8F%83%E3%81%88_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "テキスト",
+      "配置"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.EachAlign_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.EachAlign_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/個別端揃え_H.anm2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/個別端揃え_H.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/個別端揃え_H.anm2",
+            "XXH3_128": "d8686c6cd78e88b4a3fc207c4350b971"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.Polyhedron_H",
+    "name": "正多面体_H",
+    "type": "スクリプト",
+    "summary": "5種の正多面体を描き、面に色や画像を貼ります",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E6%AD%A3%E5%A4%9A%E9%9D%A2%E4%BD%93_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "カスタムオブジェクト",
+      "立体"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.Polyhedron_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.Polyhedron_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/正多面体_H.obj2",
+          "to": "{scriptsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Particle_H.lua",
+          "to": "{scriptsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/EffectUtils_ColorSpace.lua",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/正多面体_H.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/正多面体_H.obj2",
+            "XXH3_128": "d7acb495c80d987f270b2be496918a60"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.BaseAlign_H",
+    "name": "基準揃え_H",
+    "type": "スクリプト",
+    "summary": "複数のオブジェクトを基準にそろえます",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E5%9F%BA%E6%BA%96%E6%8F%83%E3%81%88_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "配置",
+      "便利ツール"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.BaseAlign_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.BaseAlign_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/基準揃え_H.anm2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/基準揃え_H.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/基準揃え_H.anm2",
+            "XXH3_128": "e932ba4ab40d80236c3f41808c97bc62"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "HexBrowns.MultiRipple_H",
+    "name": "複数波紋_H",
+    "type": "スクリプト",
+    "summary": "場所と時刻をずらした複数の波紋を出します",
+    "description": "https://raw.githubusercontent.com/HexBrowns/HexScript/main/docs/%E8%A4%87%E6%95%B0%E6%B3%A2%E7%B4%8B_H.md",
+    "author": "HexBrowns",
+    "repoURL": "https://github.com/HexBrowns/HexScript",
+    "latest-version": "v1.18.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "その他",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "HexBrowns Non-Commercial License 1.0\n\nCopyright (c) 2026 HexBrowns\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this\nsoftware and associated documentation files (the \"Software\"), to use, copy, modify,\nmerge, publish and distribute the Software, as long as the Software and modified\nversions of it are not commercialized.\n\nCommercializing means selling the Software or a modified version of it, or bundling\nit with a paid product or service.\n\nUsing the Software to produce videos, images and other works is permitted, including\nworks for which the user receives payment or revenue.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,\nINCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A\nPARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT\nHOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "変形"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/HexBrowns.MultiRipple_H_thumbnail.gif",
+        "infoImg": [
+          "./image/HexBrowns.MultiRipple_H_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "HexBrowns",
+          "repo": "HexScript",
+          "pattern": "^HexScript_v[\\d.]+\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/複数波紋_H.anm2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/複数波紋_H.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.18.0",
+        "release_date": "2026-12-06",
+        "file": [
+          {
+            "path": "{scriptsDir}/複数波紋_H.anm2",
+            "XXH3_128": "b100853b822d7bc9a8c7566be2a13ed2"
           }
         ]
       }
