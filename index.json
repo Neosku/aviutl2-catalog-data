@@ -72847,7 +72847,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_StepScene/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_StepScene/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -72909,6 +72909,16 @@
           {
             "path": "{pluginsDir}/SYNC_StepScene/SYNC_StepScene.auf2",
             "XXH3_128": "93505fe17c2bb702702c2c5603597eb4"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-08",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_StepScene/SYNC_StepScene.auf2",
+            "XXH3_128": "1dfa1a75a02aa39cad9fd90994dc2344"
           }
         ]
       }
