@@ -73496,6 +73496,14 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/正多面体_H.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Particle_H.lua"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/EffectUtils_ColorSpace.lua"
         }
       ]
     },
