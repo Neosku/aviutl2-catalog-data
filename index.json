@@ -59870,11 +59870,11 @@
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace_H/SVG_TRACE_H.obj2"
+          "path": "{pluginsDir}/svg_trace/svg_trace.aux2"
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/svg_trace_H/svg_trace_H.mod2"
+          "path": "{scriptsDir}/svg_trace/svg_trace.mod2"
         },
         {
           "action": "delete",
@@ -60015,7 +60015,7 @@
         },
         {
           "action": "delete",
-          "path": "{scriptsDir}/色付き残像(画像履歴)_H.anm2"
+          "path": "{scriptsDir}/ColoredEchoImg/colored_echo_img.mod2"
         },
         {
           "action": "delete",
@@ -60143,6 +60143,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/@拡張パーティクル_H.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Particle_H.lua"
         },
         {
           "action": "delete",
