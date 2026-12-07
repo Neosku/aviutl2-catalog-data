@@ -72238,5 +72238,154 @@
         ]
       }
     ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_LiveChat",
+    "name": "配信チャット演出",
+    "type": "フィルタプラグイン",
+    "summary": "架空のライブ配信チャットを発言者アイコンや投げ銭付きコメント表示",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_LiveChat/refs/heads/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_LiveChat/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "テキスト",
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_LiveChat_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_LiveChat",
+          "pattern": "^SYNC_LiveChat\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_LiveChat",
+          "to": "{pluginsDir}/SYNC_LiveChat"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_LiveChat/"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-11-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_LiveChat/SYNC_LiveChat.auf2",
+            "XXH3_128": "9c63ce4f568e855d6fb4573bc75e2566"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "VRAMWIZ.SYNC_Ranking",
+    "name": "ランキング演出",
+    "type": "フィルタプラグイン",
+    "summary": "文字や画像を使い、動画の中でランキングを順位ごとに発表",
+    "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Ranking/main/README.md",
+    "author": "VRAMの魔術師",
+    "repoURL": "https://github.com/vramwiz/SYNC_Ranking/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "GPL-3.0",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "VRAMの魔術師"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/VRAMWIZ.SYNC_Ranking_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "vramwiz",
+          "repo": "SYNC_Ranking",
+          "pattern": "^SYNC_Ranking\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/SYNC_Ranking",
+          "to": "{pluginsDir}/SYNC_Ranking"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SYNC_Ranking/"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-11-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Ranking/SYNC_Ranking.auf2",
+            "XXH3_128": "25532b3b2ec2730714921f64bcc8b722"
+          }
+        ]
+      }
+    ]
   }
 ]
