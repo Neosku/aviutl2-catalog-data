@@ -70429,7 +70429,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Headline/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Headline/",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.2",
     "popularity": 33,
     "trend": 36,
     "licenses": [
@@ -70501,6 +70501,16 @@
           {
             "path": "{pluginsDir}/SYNC_Headline/SYNC_Headline.auf2",
             "XXH3_128": "5db42a63d5ff36ee12f25655bf349798"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2026-12-09",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Headline/SYNC_Headline.auf2",
+            "XXH3_128": "40c39c0e0e316d1333e9348212210dd1"
           }
         ]
       }
@@ -72247,7 +72257,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_LiveChat/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_LiveChat/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 14,
     "trend": 15,
     "licenses": [
@@ -72311,6 +72321,16 @@
             "XXH3_128": "9c63ce4f568e855d6fb4573bc75e2566"
           }
         ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-09",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_LiveChat/SYNC_LiveChat.auf2",
+            "XXH3_128": "ed7f3a28e950d4bc2e1e5a25d4c72fef"
+          }
+        ]
       }
     ]
   },
@@ -72322,7 +72342,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Ranking/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Ranking/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 10,
     "trend": 11,
     "licenses": [
@@ -72383,6 +72403,16 @@
           {
             "path": "{pluginsDir}/SYNC_Ranking/SYNC_Ranking.auf2",
             "XXH3_128": "25532b3b2ec2730714921f64bcc8b722"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-09",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Ranking/SYNC_Ranking.auf2",
+            "XXH3_128": "ae74143b16abd391ea9aa54096ad11ed"
           }
         ]
       }
