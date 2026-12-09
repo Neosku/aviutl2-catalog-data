@@ -8397,5 +8397,43 @@
         }
       ]
     }
+  },
+  {
+    "id": "Sagyou.ChromaticAberration_sd",
+    "latest-version": "v1.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "SagyouDarui900/ChromaticAberration_sd.anm2",
+      "regex": "^ChromaticAberration_sd.*\\.anm2$",
+      "hash-calc": [
+        {
+          "paths": [
+            "ChromaticAberration_sd.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/ChromaticAberration_sd.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Sagyou.glow_sd",
+    "latest-version": "v1.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "SagyouDarui900/glow_sd.anm2",
+      "regex": "^glow_sd.*\\.anm2$",
+      "hash-calc": [
+        {
+          "paths": [
+            "glow_sd.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/glow_sd.anm2"
+          ]
+        }
+      ]
+    }
   }
 ]
