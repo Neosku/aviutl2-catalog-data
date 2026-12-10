@@ -68922,7 +68922,7 @@
     "description": "./md/tebasaki.AviUtl2PuppetDeformation.md",
     "author": "手羽先工房",
     "repoURL": "https://github.com/tebasaki-bsg/AviUtl2PuppetDeformation",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.1.0",
     "popularity": 255,
     "trend": 246,
     "licenses": [
@@ -69005,6 +69005,16 @@
           {
             "path": "{pluginsDir}/PuppetDeformation.aux2",
             "XXH3_128": "cba59effd792f230720d0ab4b5bb2acf"
+          }
+        ]
+      },
+      {
+        "version": "v1.1.0",
+        "release_date": "2026-12-10",
+        "file": [
+          {
+            "path": "{pluginsDir}/PuppetDeformation.aux2",
+            "XXH3_128": "1b55c5408de948feb4246d43ad836e50"
           }
         ]
       }
