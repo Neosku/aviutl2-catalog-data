@@ -43441,7 +43441,7 @@
     "author": "nullru",
     "originalAuthor": "MaverickTse, Mr-Ojii",
     "repoURL": "https://github.com/nullruptr/MotionTracking_MK-II_Plus_for_AviUtl2",
-    "latest-version": "r114_5",
+    "latest-version": "r114_6",
     "popularity": 3451,
     "trend": 295,
     "licenses": [
@@ -43548,6 +43548,16 @@
           {
             "path": "{pluginsDir}/MotionTrackingMKIIPlusforAviUtl2.aux2",
             "XXH3_128": "0e63165d9ca9ac876508849982332685"
+          }
+        ]
+      },
+      {
+        "version": "r114_6",
+        "release_date": "2026-12-10",
+        "file": [
+          {
+            "path": "{pluginsDir}/MotionTrackingMKIIPlusforAviUtl2.aux2",
+            "XXH3_128": "479d79d14f93801d623d9323303dff9a"
           }
         ]
       }
