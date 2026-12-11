@@ -65891,7 +65891,7 @@
     "description": "https://raw.githubusercontent.com/MonogoiNoobs/aviutl2-media-foundation-output-plugin/refs/heads/master/README.md",
     "author": "依神紫苑",
     "repoURL": "https://github.com/MonogoiNoobs/aviutl2-media-foundation-output-plugin",
-    "latest-version": "0.1.0",
+    "latest-version": "0.2.0",
     "popularity": 102,
     "trend": 28,
     "licenses": [
@@ -65946,6 +65946,16 @@
           {
             "path": "{pluginsDir}/MFOutput.auo2",
             "XXH3_128": "16acbc13a7493fed8092fd4c4f28136a"
+          }
+        ]
+      },
+      {
+        "version": "0.2.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/MFOutput.auo2",
+            "XXH3_128": "01330416a9c3293ed3f0e519c01be498"
           }
         ]
       }
