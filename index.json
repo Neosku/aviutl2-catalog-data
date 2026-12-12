@@ -14324,7 +14324,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/binaural-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 893,
     "trend": 210,
     "licenses": [
@@ -14944,6 +14944,16 @@
             "XXH3_128": "830afe738b18f6ba8ecc36db1d17b09f"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_binaural.auf2",
+            "XXH3_128": "ef85eb33a7d471a3d37f89e14c52ee63"
+          }
+        ]
       }
     ]
   },
@@ -14955,7 +14965,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/chiptune-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 602,
     "trend": 153,
     "licenses": [
@@ -15575,6 +15585,16 @@
             "XXH3_128": "60e69843c885681f6c7d075ca7db03f6"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_chiptune.auf2",
+            "XXH3_128": "4bd2a18118494947f2e52c178b86fae2"
+          }
+        ]
       }
     ]
   },
@@ -15586,7 +15606,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/equalizer-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 1365,
     "trend": 261,
     "licenses": [
@@ -16206,6 +16226,16 @@
             "XXH3_128": "527adc87dcec47b3ea9c70d4b7bd0653"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_equalizer.auf2",
+            "XXH3_128": "40c7997b9621d5fb9992947509e6c8a8"
+          }
+        ]
       }
     ]
   },
@@ -16217,7 +16247,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/ffmpeg-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 601,
     "trend": 135,
     "licenses": [
@@ -16834,6 +16864,16 @@
             "XXH3_128": "0b11793dec17204c56546046d62d23eb"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_ffmpeg.auo2",
+            "XXH3_128": "7955e4304de68a6b0ed46262107a713d"
+          }
+        ]
       }
     ]
   },
@@ -16845,7 +16885,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-input/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 5580,
     "trend": 1024,
     "licenses": [
@@ -17464,6 +17504,16 @@
             "XXH3_128": "07e0908aad19fc07d7bd2d807f8f6914"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs.aui2",
+            "XXH3_128": "19af1577286a93e6528af68ffe110893"
+          }
+        ]
       }
     ]
   },
@@ -17475,7 +17525,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 922,
     "trend": 206,
     "licenses": [
@@ -18094,6 +18144,16 @@
             "XXH3_128": "90611abe90c9b2e50e4915747ff00d73"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs.auo2",
+            "XXH3_128": "e6f844102bf1626d568da8b4019ae962"
+          }
+        ]
       }
     ]
   },
@@ -18105,7 +18165,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/local-alias-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 370,
     "trend": 108,
     "licenses": [
@@ -18728,6 +18788,16 @@
             "XXH3_128": "c28aa98ad7cddb77263842356c2200bb"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_local_alias.aux2",
+            "XXH3_128": "e2cdae7acc90bd5ddf92b42ccd75cf46"
+          }
+        ]
       }
     ]
   },
@@ -18739,7 +18809,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/midi-player-input/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 874,
     "trend": 178,
     "licenses": [
@@ -19359,6 +19429,16 @@
             "XXH3_128": "e5232b890f131d892ffeece8ed837762"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_midi_player.aui2",
+            "XXH3_128": "c79c7bae35693515398c4c1ce359bbc1"
+          }
+        ]
       }
     ]
   },
@@ -19370,7 +19450,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/pixelsort-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 1146,
     "trend": 291,
     "licenses": [
@@ -19990,6 +20070,16 @@
             "XXH3_128": "b025e588047321bee74ff69392fdf98c"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_pixelsort.auf2",
+            "XXH3_128": "f52edf0df2e0540575c24c2387ce72b8"
+          }
+        ]
       }
     ]
   },
@@ -20001,7 +20091,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/random-color-filter/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 674,
     "trend": 159,
     "licenses": [
@@ -20620,6 +20710,16 @@
             "XXH3_128": "4ea974a7d1dc544e40693765a615d786"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_random_color.auf2",
+            "XXH3_128": "56de8018e17d2e868cfa62983ea518d6"
+          }
+        ]
       }
     ]
   },
@@ -20849,7 +20949,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/scripts-search-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 3253,
     "trend": 730,
     "licenses": [
@@ -21477,6 +21577,16 @@
             "XXH3_128": "b81769ed5df5f035efc4840c2ff1bd8c"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_scripts_search.aux2",
+            "XXH3_128": "00aa0c12b9836ff0186eeaaedb0ea910"
+          }
+        ]
       }
     ]
   },
@@ -21488,7 +21598,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/srt-file-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 653,
     "trend": 158,
     "licenses": [
@@ -22107,6 +22217,16 @@
             "XXH3_128": "61baf1d4821d2d07686c215b7e66d0f4"
           }
         ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_srt_file.aux2",
+            "XXH3_128": "4849530f6335301d30f683d035c925e8"
+          }
+        ]
       }
     ]
   },
@@ -22118,7 +22238,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/statistics-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 446,
     "trend": 100,
     "licenses": [
@@ -22735,6 +22855,16 @@
           {
             "path": "{pluginsDir}/rusty_statistics.auo2",
             "XXH3_128": "ec357a71174179baa96e2a21a7fcf51c"
+          }
+        ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_statistics.auo2",
+            "XXH3_128": "3701dd9757539d741b25c3274b181160"
           }
         ]
       }
@@ -24417,7 +24547,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/metronome-plugin/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 1092,
     "trend": 243,
     "licenses": [
@@ -25003,6 +25133,16 @@
           {
             "path": "{pluginsDir}/rusty_metronome.aux2",
             "XXH3_128": "84a6867320e9341ce98c12efbbe85343"
+          }
+        ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_metronome.aux2",
+            "XXH3_128": "6feef283d96cb59ba77d2635436f97f3"
           }
         ]
       }
@@ -30423,7 +30563,7 @@
     "description": "https://raw.githubusercontent.com/sevenc-nanashi/aviutl2-rs/refs/heads/main/examples/image-rs-single-output/README.md",
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
-    "latest-version": "0.57.0",
+    "latest-version": "0.58.0",
     "popularity": 1076,
     "trend": 243,
     "licenses": [
@@ -30913,6 +31053,16 @@
           {
             "path": "{pluginsDir}/rusty_image_rs_single.auo2",
             "XXH3_128": "9bd835679606b648c81b25304f6769cf"
+          }
+        ]
+      },
+      {
+        "version": "0.58.0",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/rusty_image_rs_single.auo2",
+            "XXH3_128": "7266220416b2a0fce1e9b47fe19c9abf"
           }
         ]
       }
@@ -49408,7 +49558,7 @@
     "description": "https://raw.githubusercontent.com/yh2237/AviUtl2-MCP/refs/heads/main/docs/CATALOG.md",
     "author": "yh",
     "repoURL": "https://github.com/yh2237/AviUtl2-MCP",
-    "latest-version": "v0.0.6",
+    "latest-version": "v0.0.7",
     "popularity": 118,
     "trend": 32,
     "licenses": [
@@ -49521,6 +49671,20 @@
           {
             "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp.exe",
             "XXH3_128": "4a5ee173c8873b22bcedceccd38220ec"
+          }
+        ]
+      },
+      {
+        "version": "v0.0.7",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp-bridge.aux2",
+            "XXH3_128": "7f9cf5bba7d7831cd62eb33fe12b8117"
+          },
+          {
+            "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp.exe",
+            "XXH3_128": "60b7f7369252b5b036e88f7827098362"
           }
         ]
       }
