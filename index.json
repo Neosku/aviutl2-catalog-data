@@ -73265,7 +73265,7 @@
     "description": "https://raw.githubusercontent.com/iamthe000/AviUtl2AliasManager/refs/heads/main/README.md",
     "author": "mininium",
     "repoURL": "https://github.com/iamthe000/AviUtl2AliasManager",
-    "latest-version": "1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 14,
     "trend": 15,
     "licenses": [
@@ -73331,6 +73331,16 @@
           {
             "path": "{pluginsDir}/AliasManager/AliasManager.aux2",
             "XXH3_128": "5c4805f90fbbd396b7d81c363c0dd2ce"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-12",
+        "file": [
+          {
+            "path": "{pluginsDir}/AliasManager/AliasManager.aux2",
+            "XXH3_128": "02966665c8b5fe71100c9fb0612f82ea"
           }
         ]
       }
