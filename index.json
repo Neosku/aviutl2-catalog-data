@@ -73004,7 +73004,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Headwear/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Headwear/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 7,
     "trend": 8,
     "licenses": [
@@ -73066,6 +73066,16 @@
           {
             "path": "{pluginsDir}/SYNC_Headwear/SYNC_Headwear.auf2",
             "XXH3_128": "0961fccb7061e0d11af5d35c7781e1fc"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Headwear/SYNC_Headwear.auf2",
+            "XXH3_128": "91445390c8bcb43640b03edbef2b0ade"
           }
         ]
       }
