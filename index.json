@@ -72862,7 +72862,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Ride/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Ride/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 7,
     "trend": 8,
     "licenses": [
@@ -72927,6 +72927,16 @@
           {
             "path": "{pluginsDir}/SYNC_Ride/SYNC_Ride.auf2",
             "XXH3_128": "6766d85b970ac99162879cbdfb0afc6f"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Ride/SYNC_Ride.auf2",
+            "XXH3_128": "15d35ec532467c00419861b0d37412c4"
           }
         ]
       }
