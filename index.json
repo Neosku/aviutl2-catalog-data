@@ -8868,7 +8868,7 @@
     "description": "https://raw.githubusercontent.com/Garech-mas/AviUtl2_SplitFilters/refs/heads/master/README.md",
     "author": "Garech",
     "repoURL": "https://github.com/Garech-mas/AviUtl2_SplitFilters",
-    "latest-version": "v1.07",
+    "latest-version": "v2.0.0",
     "popularity": 3447,
     "trend": 83,
     "licenses": [
@@ -9011,6 +9011,16 @@
           {
             "path": "{pluginsDir}/SplitFilters.aux2",
             "XXH3_128": "ab9b6fa1e784f7a5700363123a23942e"
+          }
+        ]
+      },
+      {
+        "version": "v2.0.0",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/SplitFilters.aux2",
+            "XXH3_128": "136496aab3a7df76deac724b54e6bb8d"
           }
         ]
       }
