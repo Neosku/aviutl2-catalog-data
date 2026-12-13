@@ -69699,7 +69699,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_FireFX/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_FireFX/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 74,
     "trend": 65,
     "licenses": [
@@ -69760,6 +69760,16 @@
           {
             "path": "{pluginsDir}/SYNC_FireFX/SYNC_FireFX.auf2",
             "XXH3_128": "fc9da8f2f94e14b309e2b46f6e1bcae8"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_FireFX/SYNC_FireFX.auf2",
+            "XXH3_128": "774bb8845e265ade5ea361adcac105ff"
           }
         ]
       }
