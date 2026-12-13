@@ -72940,7 +72940,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_DriveScene/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_DriveScene/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 10,
     "trend": 10,
     "licenses": [
@@ -73001,6 +73001,16 @@
           {
             "path": "{pluginsDir}/SYNC_DriveScene/SYNC_DriveScene.auf2",
             "XXH3_128": "55dc1dcce9c281f6938680b18a6207cc"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_DriveScene/SYNC_DriveScene.auf2",
+            "XXH3_128": "efaea6b5e63803619c063a2871dee982"
           }
         ]
       }
