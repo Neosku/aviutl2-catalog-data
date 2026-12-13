@@ -8891,6 +8891,7 @@
     "dependencies": [],
     "images": [
       {
+        "thumbnail": "./image/Garech.SplitFilters_thumbnail.png",
         "infoImg": [
           "./image/Garech.SplitFilters_1.png"
         ]
@@ -8913,12 +8914,12 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/SplitFilters.aux2",
+          "from": "{tmp}/Plugin/SplitFilters.aux2",
           "to": "{pluginsDir}"
         },
         {
           "action": "copy",
-          "from": "{tmp}/English.SplitFilters.aul2",
+          "from": "{tmp}/Language/English.SplitFilters.aul2",
           "to": "{dataDir}/Language"
         }
       ],
