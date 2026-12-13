@@ -2619,7 +2619,7 @@
     "description": "./md/rigaya.QSVEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/QSVEnc",
-    "latest-version": "8.39",
+    "latest-version": "8.40",
     "popularity": 974,
     "trend": 180,
     "licenses": [
@@ -3115,6 +3115,16 @@
             "XXH3_128": "8bd8e298e6a3741009d8c8c9988c1713"
           }
         ]
+      },
+      {
+        "version": "8.40",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/QSVEnc.auo2",
+            "XXH3_128": "3d87020839a9dee978a55072d4e08ffd"
+          }
+        ]
       }
     ]
   },
@@ -3323,7 +3333,7 @@
     "description": "./md/rigaya.VCEEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/VCEEnc",
-    "latest-version": "9.24",
+    "latest-version": "9.25",
     "popularity": 861,
     "trend": 192,
     "licenses": [
@@ -3661,6 +3671,16 @@
           {
             "path": "{pluginsDir}/VCEEnc.auo2",
             "XXH3_128": "69cbfa131710889b572f598f2880775c"
+          }
+        ]
+      },
+      {
+        "version": "9.25",
+        "release_date": "2026-12-13",
+        "file": [
+          {
+            "path": "{pluginsDir}/VCEEnc.auo2",
+            "XXH3_128": "7e8844ce902b035a0da094b2156cc1db"
           }
         ]
       }
