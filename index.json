@@ -75968,5 +75968,186 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Sonikiwa.IntervalPngExport2",
+    "name": "一定間隔PNG出力2",
+    "type": "出力プラグイン",
+    "summary": "指定したフレーム間隔で連番PNG画像を書き出す出力プラグイン",
+    "description": "./md/Sonikiwa.IntervalPngExport2.md",
+    "author": "Sonikiwa",
+    "repoURL": "https://github.com/Sonikiwa/AviUtlIntervalPngExport",
+    "latest-version": "1.0.2",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Sonikiwa (祚無極)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "PNG",
+      "画像出力"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Sonikiwa.IntervalPngExport2_thumbnail.png",
+        "infoImg": [
+          "./image/Sonikiwa.IntervalPngExport2_1.png",
+          "./image/Sonikiwa.IntervalPngExport2_2.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Sonikiwa",
+          "repo": "AviUtlIntervalPngExport",
+          "pattern": "^AviUtlIntervalPngExport\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/aviutl2/IntervalPngExport2.auo2",
+          "to": "{pluginsDir}/IntervalPngExport2"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/aviutl2/IntervalPngExport2.ini",
+          "to": "{pluginsDir}/IntervalPngExport2"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.ini"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "1.0.2",
+        "release_date": "2026-11-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2",
+            "XXH3_128": "e6c4ca17a23863f244276f8e50f70377"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Sonikiwa.PathDraw2",
+    "name": "Path Draw 2",
+    "type": "汎用プラグイン",
+    "summary": "ベジェ曲線をタイムラインに配置・再編集できる描画プラグイン",
+    "description": "./md/Sonikiwa.PathDraw2.md",
+    "author": "Sonikiwa",
+    "repoURL": "https://github.com/Sonikiwa/AviUtlPathDraw",
+    "latest-version": "0.2.0-preview.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Sonikiwa (祚無極)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "ベジェ曲線",
+      "カスタムオブジェクト",
+      "描画"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Sonikiwa.PathDraw2_thumbnail.png",
+        "infoImg": [
+          "./image/Sonikiwa.PathDraw2_1.png",
+          "./image/Sonikiwa.PathDraw2_2.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Sonikiwa",
+          "repo": "AviUtlPathDraw",
+          "pattern": "^AviUtlPathDraw2\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/PathDraw2.aux2",
+          "to": "{pluginsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/PathDraw2.obj2",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/PathDraw2.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/PathDraw2.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "0.2.0-preview.1",
+        "release_date": "2026-12-15",
+        "file": [
+          {
+            "path": "{pluginsDir}/PathDraw2.aux2",
+            "XXH3_128": "d86726e788bf4542a8c98ab6b9821ed1"
+          },
+          {
+            "path": "{scriptsDir}/PathDraw2.obj2",
+            "XXH3_128": "57d18d5908151f2d4bb767288420a6a4"
+          }
+        ]
+      }
+    ]
   }
 ]
