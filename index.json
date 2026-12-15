@@ -75968,5 +75968,63 @@
         ]
       }
     ]
+  },
+  {
+    "id": "shidunami.StartChecker",
+    "name": "スタートチェッカー ライト版",
+    "type": "MOD",
+    "summary": "プラグインが与える起動時間を計測します",
+    "description": "./md/shidunami.StartChecker.md",
+    "author": "しづなみ",
+    "repoURL": "https://x.com/shidunami/status/2132787048331559283",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "カスタムライセンス",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "スタートチェッカー 利用規約\n====================================\n\nCopyright (c) 2026 しづなみ\n\n本プラグインを使った時点で、この規約に同意したものとします。\n\n1. 許可する範囲\n   ・本プラグインを、個人・法人を問わず、無料で使うこと。\n   ・本プラグインを使って作った動画・画像などの作品を、公開・配布・販売すること\n     (商用を含みます)。作品に本プラグインの名前を書く必要はありません。\n\n2. 禁止事項\n   ・本プラグインを、ほかの人へ配る・公開すること。\n   ・本プラグインを改変すること。改変したものを配ることも含みます。\n   ・本プラグインを販売すること、ほかの商品やサービスに含めて提供すること。\n   ・逆コンパイル・逆アセンブルなどで、本プラグインのコードを取り出すこと\n   ・作者や本プラグインが関わっているかのように誤解させる使い方をすること。\n\n3. 免責事項\n   動作・正確さ・目的への適合について、作者は何も保証しません。\n   本プラグインを使ったこと、または使えなかったことで起きた損害\n   (データの消失、作業の中断、AviUtl ExEdit2 の不具合などを含みます) について、作者は責任を負いません。\n\n5. 規約の変更\n   作者は予告なくこの規約を変えることがあります。変えたあとの規約は、\n   新しい版の本プラグインに同梱した時点から適用されます。"
+      }
+    ],
+    "tags": [],
+    "dependencies": [],
+    "images": [],
+    "installer": {
+      "source": {
+        "GoogleDrive": {
+          "id": "1OsAOli0-s4Dj70o3KqxoBunkHWoLXP0S"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/!!StartChecker.aui2",
+          "to": "{pluginsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/!!StartChecker.aui2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-15",
+        "file": [
+          {
+            "path": "{pluginsDir}/!!StartChecker.aui2",
+            "XXH3_128": "25e41558e63c6cead2da5dc789481c58"
+          }
+        ]
+      }
+    ]
   }
 ]
