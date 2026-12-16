@@ -71917,7 +71917,7 @@
     "description": "https://raw.githubusercontent.com/zeironjjjogo/Miangamic/main/README.md",
     "author": "zeironjj_jogo",
     "repoURL": "https://github.com/zeironjjjogo/Miangamic",
-    "latest-version": "v0.0.0-alpha",
+    "latest-version": "v0.1.0-alpha",
     "popularity": 46,
     "trend": 46,
     "licenses": [
@@ -71998,6 +71998,16 @@
           {
             "path": "{pluginsDir}/Miangamic/Miangamic.aux2",
             "XXH3_128": "96d19493969de531241dcc1da5e37f7f"
+          }
+        ]
+      },
+      {
+        "version": "v0.1.0-alpha",
+        "release_date": "2026-12-17",
+        "file": [
+          {
+            "path": "{pluginsDir}/Miangamic/Miangamic.aux2",
+            "XXH3_128": "95e21b6db3c35b15659fd04c8e99cb16"
           }
         ]
       }
