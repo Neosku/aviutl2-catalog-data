@@ -67616,7 +67616,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_InlineScene_S/refs/heads/master/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_InlineScene_S",
-    "latest-version": "v1.11",
+    "latest-version": "v1.20",
     "popularity": 144,
     "trend": 42,
     "licenses": [
@@ -67722,6 +67722,16 @@
           {
             "path": "{pluginsDir}/InlineScene_S/InlineScene_S.aux2",
             "XXH3_128": "0153780626a1c57fcef485bc1c9e2307"
+          }
+        ]
+      },
+      {
+        "version": "v1.20",
+        "release_date": "2026-12-17",
+        "file": [
+          {
+            "path": "{pluginsDir}/InlineScene_S/InlineScene_S.aux2",
+            "XXH3_128": "8b2a8f9a00ee085c5ea03312a3efd473"
           }
         ]
       }
