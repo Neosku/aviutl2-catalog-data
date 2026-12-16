@@ -35763,7 +35763,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_translations_sigma-axis/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_translations_sigma-axis",
-    "latest-version": "r64",
+    "latest-version": "r65",
     "popularity": 203,
     "trend": 61,
     "licenses": [
@@ -36291,6 +36291,16 @@
           {
             "path": "{dataDir}/Language/English.sigma-axis.aul2",
             "XXH3_128": "cce6496b7be6eccb20fd46cd44a595cb"
+          }
+        ]
+      },
+      {
+        "version": "r65",
+        "release_date": "2026-12-17",
+        "file": [
+          {
+            "path": "{dataDir}/Language/English.sigma-axis.aul2",
+            "XXH3_128": "36872e9a70a39ebfc30ceb48d476f77f"
           }
         ]
       }
@@ -66812,7 +66822,7 @@
     "author": "サ行",
     "originalAuthor": "もる",
     "repoURL": "https://github.com/SagyouDarui900/BoundingBox",
-    "latest-version": "v1.1",
+    "latest-version": "v1.2",
     "popularity": 279,
     "trend": 58,
     "licenses": [
@@ -66884,6 +66894,20 @@
           {
             "path": "{scriptsDir}/BoundingBox.mod2",
             "XXH3_128": "9c92d893ad1ba16ebaa356f723e92a2f"
+          }
+        ]
+      },
+      {
+        "version": "v1.2",
+        "release_date": "2026-12-17",
+        "file": [
+          {
+            "path": "{scriptsDir}/BoundingBox.anm2",
+            "XXH3_128": "bd6d45af4d59c9985cc937d224fa1b88"
+          },
+          {
+            "path": "{scriptsDir}/BoundingBox.mod2",
+            "XXH3_128": "f1dfb6dbc7b27d5379953ac1fdc8e127"
           }
         ]
       }
