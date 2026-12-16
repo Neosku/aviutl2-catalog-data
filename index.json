@@ -71511,7 +71511,7 @@
     "description": "https://raw.githubusercontent.com/MTTK03/aviutl2-expression-split/main/README.md",
     "author": "まつたけ",
     "repoURL": "https://github.com/MTTK03/aviutl2-expression-split",
-    "latest-version": "v0.3.0",
+    "latest-version": "v0.4.0",
     "popularity": 35,
     "trend": 27,
     "licenses": [
@@ -71574,6 +71574,16 @@
           {
             "path": "{pluginsDir}/expression_split.aux2",
             "XXH3_128": "e93dad496d4b3ae2d2a6a828f222c4cd"
+          }
+        ]
+      },
+      {
+        "version": "v0.4.0",
+        "release_date": "2026-12-16",
+        "file": [
+          {
+            "path": "{pluginsDir}/expression_split.aux2",
+            "XXH3_128": "cd0eadd0d668856fa80102344d14eaee"
           }
         ]
       }
