@@ -76008,5 +76008,92 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Sonikiwa.IntervalPngExport2",
+    "name": "一定間隔PNG出力2",
+    "type": "出力プラグイン",
+    "summary": "指定したフレーム間隔で連番PNG画像を書き出す出力プラグイン",
+    "description": "./md/Sonikiwa.IntervalPngExport2.md",
+    "author": "Sonikiwa",
+    "repoURL": "https://github.com/Sonikiwa/AviUtlIntervalPngExport",
+    "latest-version": "1.0.2",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Sonikiwa (祚無極)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "連番画像"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Sonikiwa.IntervalPngExport2_thumbnail.png",
+        "infoImg": [
+          "./image/Sonikiwa.IntervalPngExport2_1.png",
+          "./image/Sonikiwa.IntervalPngExport2_2.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Sonikiwa",
+          "repo": "AviUtlIntervalPngExport",
+          "pattern": "^AviUtlIntervalPngExport\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/aviutl2/IntervalPngExport2.auo2",
+          "to": "{pluginsDir}/IntervalPngExport2"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/aviutl2/IntervalPngExport2.ini",
+          "to": "{pluginsDir}/IntervalPngExport2"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.ini"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "1.0.2",
+        "release_date": "2026-11-05",
+        "file": [
+          {
+            "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2",
+            "XXH3_128": "e6c4ca17a23863f244276f8e50f70377"
+          }
+        ]
+      }
+    ]
   }
 ]
