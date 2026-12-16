@@ -66734,7 +66734,7 @@
     "author": "サ行",
     "originalAuthor": "Aodaruma",
     "repoURL": "https://github.com/SagyouDarui900/Modulator",
-    "latest-version": "v1.1",
+    "latest-version": "v1.2",
     "popularity": 166,
     "trend": 29,
     "licenses": [
@@ -66808,6 +66808,20 @@
           {
             "path": "{scriptsDir}/Modulator.mod2",
             "XXH3_128": "b820f1106a62af96cf9ff4fcf29a40ba"
+          }
+        ]
+      },
+      {
+        "version": "v1.2",
+        "release_date": "2026-12-17",
+        "file": [
+          {
+            "path": "{scriptsDir}/Modulator.anm2",
+            "XXH3_128": "f6a7cc39e918c8336e552dc435e298a3"
+          },
+          {
+            "path": "{scriptsDir}/Modulator.mod2",
+            "XXH3_128": "1615054c93ba66b9cc8c271bee745967"
           }
         ]
       }
