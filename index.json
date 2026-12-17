@@ -71941,7 +71941,10 @@
     "dependencies": [],
     "images": [
       {
-        "thumbnail": "./image/zeironjj_jogo.Miangamic_thumbnail.png"
+        "thumbnail": "./image/zeironjj_jogo.Miangamic_thumbnail.gif",
+        "infoImg": [
+          "./image/zeironjj_jogo.Miangamic_1.png"
+        ]
       }
     ],
     "installer": {
