@@ -51610,7 +51610,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/MapRaku/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/MapRaku/",
-    "latest-version": "v1.0.2",
+    "latest-version": "v1.0.3",
     "popularity": 124,
     "trend": 10,
     "licenses": [
@@ -51691,6 +51691,16 @@
           {
             "path": "{pluginsDir}/SYNC_MapRaku/SYNC_MapRaku_Filter.auf2",
             "XXH3_128": "00426eca64bd2c1929d204a2cea3d1fe"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.3",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_MapRaku/SYNC_MapRaku_Filter.auf2",
+            "XXH3_128": "99ea1705480530e6a6fc709906509cbb"
           }
         ]
       }
