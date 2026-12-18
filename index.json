@@ -50501,7 +50501,7 @@
     "description": "https://raw.githubusercontent.com/TNOTawa/AutoZWJ/refs/heads/main/docs/ja/README.md",
     "author": "TNOTawa",
     "repoURL": "https://github.com/TNOTawa/AutoZWJ",
-    "latest-version": "v0.3.2",
+    "latest-version": "v0.3.3",
     "popularity": 293,
     "trend": 27,
     "licenses": [
@@ -50579,6 +50579,16 @@
           {
             "path": "{pluginsDir}/AutoZWJ.aux2",
             "XXH3_128": "61c0e36e9b6949dd4f37cb8e445d197f"
+          }
+        ]
+      },
+      {
+        "version": "v0.3.3",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{pluginsDir}/AutoZWJ.aux2",
+            "XXH3_128": "666e3d6c7330f9b321d067d9fb1f7000"
           }
         ]
       }
