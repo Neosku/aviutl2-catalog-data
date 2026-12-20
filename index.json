@@ -76278,5 +76278,92 @@
         ]
       }
     ]
+  },
+  {
+    "id": "10ri3N.WarpTebureHosei",
+    "name": "ワープ手ブレ補正",
+    "type": "スクリプト",
+    "summary": "手ブレを自動解析し、滑らかにも三脚風の固定にもできる補正",
+    "description": "https://raw.githubusercontent.com/10ri3N/WarpTebureHosei/main/README.md",
+    "author": "10ri3N",
+    "repoURL": "https://github.com/10ri3N/WarpTebureHosei",
+    "latest-version": "v1.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "10ri3N"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "手ブレ補正",
+      "便利ツール"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/10ri3N.WarpTebureHosei_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "10ri3N",
+          "repo": "WarpTebureHosei",
+          "pattern": "^WarpTebureHosei.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/WarpStabilizer"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.1",
+        "release_date": "2026-12-20",
+        "file": [
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ワープ手ブレ補正.anm2",
+            "XXH3_128": "b32403627b523dc8695fa96f777b2b7d"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ws_core.lua",
+            "XXH3_128": "088b75f991d48300df28350b09b87625"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ws_host.lua",
+            "XXH3_128": "e9f1ed3bd0912f68ecbe59f7f4afae54"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/engine/ws_analyze.exe",
+            "XXH3_128": "8cdedc90b2f3215e724b9870e563cef3"
+          }
+        ]
+      }
+    ]
   }
 ]
