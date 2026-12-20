@@ -25318,7 +25318,7 @@
     "description": "https://raw.githubusercontent.com/hebiiro/al2_ui_dressing/refs/heads/master/README.md",
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_ui_dressing",
-    "latest-version": "r12",
+    "latest-version": "r13",
     "popularity": 4436,
     "trend": 344,
     "licenses": [
@@ -25510,6 +25510,16 @@
           {
             "path": "{pluginsDir}/al2/al2_ui_dressing.aui2",
             "XXH3_128": "0b37c47f1fd2939262c827b70d3e9065"
+          }
+        ]
+      },
+      {
+        "version": "r13",
+        "release_date": "2026-12-20",
+        "file": [
+          {
+            "path": "{pluginsDir}/al2/al2_ui_dressing.aui2",
+            "XXH3_128": "2158e688825fe0e4ffa50944134cf4c1"
           }
         ]
       }
