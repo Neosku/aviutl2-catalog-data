@@ -24140,7 +24140,7 @@
     "description": "https://raw.githubusercontent.com/Book-0225/aviutl2_External_Audio_Processing/refs/heads/master/README.md",
     "author": "Book0225",
     "repoURL": "https://github.com/Book-0225/aviutl2_External_Audio_Processing",
-    "latest-version": "v0.0.41",
+    "latest-version": "v0.0.40a",
     "popularity": 1306,
     "trend": 129,
     "licenses": [
@@ -24464,16 +24464,6 @@
           {
             "path": "{pluginsDir}/External_Audio_Processing2.aux2",
             "XXH3_128": "52f683269586348130778ec3231c47e0"
-          }
-        ]
-      },
-      {
-        "version": "v0.0.41",
-        "release_date": "2026-12-21",
-        "file": [
-          {
-            "path": "{pluginsDir}/External_Audio_Processing2.aux2",
-            "XXH3_128": "39302606db483b89944a85021c995bac"
           }
         ]
       }
@@ -76284,6 +76274,256 @@
           {
             "path": "{scriptsDir}/PathDraw2.obj2",
             "XXH3_128": "57d18d5908151f2d4bb767288420a6a4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "endy.mad",
+    "name": "endy MADパック",
+    "type": "スクリプト",
+    "summary": "拍に合わせて動く歌詞MAD・音ハメ用エフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-mad.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "音ハメ",
+      "加工",
+      "MAD",
+      "BPM",
+      "エフェクト",
+      "エフェクト集",
+      "無料",
+      "歌詞"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.mad_thumbnail.png",
+        "infoImg": [
+          "./image/endy.mad_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-mad-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_MAD/endy_tools.aux2",
+          "to": "{pluginsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/@endy切替.scn2",
+          "to": "{scriptsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/BPM測定_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/README_endy_MADパック.txt",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/キネティックタイポ_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/コマ送り_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/シェイク_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/ズームパンチ_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/スリットスキャン_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/タイムリマップ_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/ビートガイド_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/ビートパンチ_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/ワードグロー_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/縁取り_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/音で動く_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/歌詞ワード_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/文字グリッチ_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/文字型抜き_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_MAD/溜め_endy.anm2",
+          "to": "{scriptsDir}/endy_MAD"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_MAD/endy_tools.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/@endy切替.scn2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/BPM測定_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/README_endy_MADパック.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/キネティックタイポ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/コマ送り_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/シェイク_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/ズームパンチ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/スリットスキャン_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/タイムリマップ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/ビートガイド_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/ビートパンチ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/ワードグロー_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/縁取り_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/音で動く_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/文字グリッチ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/文字型抜き_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_MAD/溜め_endy.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_MAD/endy_tools.aux2",
+            "XXH3_128": "6fa60c792a7ce3fd9860bcfd87a8999b"
+          },
+          {
+            "path": "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2",
+            "XXH3_128": "19cc6c4db4b6d162a002165715f3f85d"
           }
         ]
       }
