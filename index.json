@@ -76140,7 +76140,7 @@
     "description": "./md/Sonikiwa.IntervalPngExport2.md",
     "author": "Sonikiwa",
     "repoURL": "https://github.com/Sonikiwa/AviUtlIntervalPngExport",
-    "latest-version": "1.0.2",
+    "latest-version": "v1.0.2",
     "popularity": 14,
     "trend": 19,
     "licenses": [
@@ -76216,6 +76216,16 @@
             "XXH3_128": "e6c4ca17a23863f244276f8e50f70377"
           }
         ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2",
+            "XXH3_128": "e6c4ca17a23863f244276f8e50f70377"
+          }
+        ]
       }
     ]
   },
@@ -76227,7 +76237,7 @@
     "description": "./md/Sonikiwa.PathDraw2.md",
     "author": "Sonikiwa",
     "repoURL": "https://github.com/Sonikiwa/AviUtlPathDraw",
-    "latest-version": "0.2.0-preview.1",
+    "latest-version": "v0.2.0-preview.1",
     "popularity": 31,
     "trend": 34,
     "licenses": [
@@ -76298,6 +76308,20 @@
       {
         "version": "0.2.0-preview.1",
         "release_date": "2026-12-15",
+        "file": [
+          {
+            "path": "{pluginsDir}/PathDraw2.aux2",
+            "XXH3_128": "d86726e788bf4542a8c98ab6b9821ed1"
+          },
+          {
+            "path": "{scriptsDir}/PathDraw2.obj2",
+            "XXH3_128": "57d18d5908151f2d4bb767288420a6a4"
+          }
+        ]
+      },
+      {
+        "version": "v0.2.0-preview.1",
+        "release_date": "2026-12-23",
         "file": [
           {
             "path": "{pluginsDir}/PathDraw2.aux2",
