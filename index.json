@@ -41346,7 +41346,7 @@
     "description": "./md/VRAMWIZ.AudioFilter.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/Aul2AudioFilter",
-    "latest-version": "v1.1.1",
+    "latest-version": "v1.1.3",
     "popularity": 2031,
     "trend": 131,
     "licenses": [
@@ -41526,6 +41526,16 @@
           {
             "path": "{pluginsDir}/Aul2AudioFilter/Aul2AudioFilter.auf2",
             "XXH3_128": "0baa98a17624b2aea939cf9eb55ae999"
+          }
+        ]
+      },
+      {
+        "version": "v1.1.3",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{pluginsDir}/Aul2AudioFilter/Aul2AudioFilter.auf2",
+            "XXH3_128": "3eae74c37d207e5f0f7e75b144ac8c19"
           }
         ]
       }
