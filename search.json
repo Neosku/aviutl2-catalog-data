@@ -652,7 +652,7 @@
         {
           "extract": "zip",
           "paths": [
-            "SplitFilters.aux2"
+            "Plugin/SplitFilters.aux2"
           ],
           "recordPaths": [
             "{pluginsDir}/SplitFilters.aux2"
@@ -8431,6 +8431,135 @@
           ],
           "recordPaths": [
             "{scriptsDir}/glow_sd.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Sonikiwa.IntervalPngExport2",
+    "latest-version": "1.0.2",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "Sonikiwa/AviUtlIntervalPngExport",
+      "regex": "^AviUtlIntervalPngExport\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "aviutl2/IntervalPngExport2.auo2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/IntervalPngExport2/IntervalPngExport2.auo2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Sonikiwa.PathDraw2",
+    "latest-version": "0.2.0-preview.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "Sonikiwa/AviUtlPathDraw",
+      "regex": "^AviUtlPathDraw2\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/PathDraw2.aux2",
+            "Script/PathDraw2.obj2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/PathDraw2.aux2",
+            "{scriptsDir}/PathDraw2.obj2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ACeS.TypeS_Studio",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "ACeS-Manager/TypeS_Studio",
+      "regex": "^TypeS_Studio_.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/TypeS_Studio.aux2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/TypeS_Studio.aux2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "MonogoiNoobs.WinRTOutput",
+    "latest-version": "0.1.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "MonogoiNoobs/WinRTOutput",
+      "regex": "^WinRTOutput.auo2$",
+      "hash-calc": [
+        {
+          "paths": [
+            "WinRTOutput.auo2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/WinRTOutput.auo2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "10ri3N.WarpTebureHosei",
+    "latest-version": "v1.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "10ri3N/WarpTebureHosei",
+      "regex": "^WarpTebureHosei.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/WarpStabilizer/ワープ手ブレ補正.anm2",
+            "Script/WarpStabilizer/ws_core.lua",
+            "Script/WarpStabilizer/ws_host.lua",
+            "Script/WarpStabilizer/engine/ws_analyze.exe"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/WarpStabilizer/ワープ手ブレ補正.anm2",
+            "{scriptsDir}/WarpStabilizer/ws_core.lua",
+            "{scriptsDir}/WarpStabilizer/ws_host.lua",
+            "{scriptsDir}/WarpStabilizer/engine/ws_analyze.exe"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "endy.mad",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-mad-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/endy_MAD/endy_tools.aux2",
+            "Script/endy_MAD/歌詞ワード_endy.anm2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/endy_MAD/endy_tools.aux2",
+            "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2"
           ]
         }
       ]
