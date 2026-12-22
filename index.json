@@ -6831,7 +6831,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_Basic_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Basic_S",
-    "latest-version": "v2.93",
+    "latest-version": "v3.00",
     "popularity": 15040,
     "trend": 822,
     "licenses": [
@@ -7443,6 +7443,16 @@
           {
             "path": "{scriptsDir}/@Basic_S.anm2",
             "XXH3_128": "22fcdfd9d2dd7a880b534d917dd867b7"
+          }
+        ]
+      },
+      {
+        "version": "v3.00",
+        "release_date": "2026-12-22",
+        "file": [
+          {
+            "path": "{scriptsDir}/@Basic_S.anm2",
+            "XXH3_128": "34ed3fcf3bbb677d10b6fac3c10d3b46"
           }
         ]
       }
