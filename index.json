@@ -76502,7 +76502,7 @@
     ],
     "installer": {
       "source": {
-        "booth": "https://booth.pm/downloadables/10676855"
+        "booth": "https://booth.pm/downloadables/10685964"
       },
       "install": [
         {
@@ -76513,7 +76513,7 @@
         },
         {
           "action": "copy",
-          "from": "{tmp}/TE-とろけるv1.0/TE-とろける.anm2",
+          "from": "{tmp}/TE-とろけるv1.1/TE-とろける.anm2",
           "to": "{scriptsDir}"
         }
       ],
@@ -76532,6 +76532,16 @@
           {
             "path": "{scriptsDir}/TE-とろける.anm2",
             "XXH3_128": "c560eacaa527e8bddc45cbaf3d2867f4"
+          }
+        ]
+      },
+      {
+        "version": "v1.1",
+        "release_date": "2026-12-21",
+        "file": [
+          {
+            "path": "{scriptsDir}/TE-とろける.anm2",
+            "XXH3_128": "3addbf74508192b949c46ae68c7c228e"
           }
         ]
       }
