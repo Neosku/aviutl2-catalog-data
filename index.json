@@ -77019,5 +77019,190 @@
         ]
       }
     ]
+  },
+  {
+    "id": "endy.emo",
+    "name": "endy 質感・エモパック",
+    "type": "スクリプト",
+    "summary": "フィルム・インク・漫画調など、画風と質感を変えるエフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-emo.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "加工",
+      "色調整",
+      "グラデーション",
+      "ハーフトーン",
+      "ガラス"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.emo_thumbnail.png",
+        "infoImg": [
+          "./image/endy.emo_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-emo-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/README_endy_質感・エモパック.txt",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/インク画調_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/インク滲み_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/コア記憶_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/フィルムグラデ_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/フィルム流し_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/印刷ザラつき_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/記憶の断片_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/結露ガラス_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/色調プリセット_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/退色_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_質感エモ/漫画調_endy.anm2",
+          "to": "{scriptsDir}/endy_質感エモ"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/README_endy_質感・エモパック.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/インク画調_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/インク滲み_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/コア記憶_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/フィルムグラデ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/フィルム流し_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/印刷ザラつき_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/記憶の断片_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/結露ガラス_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/色調プリセット_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/退色_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_質感エモ/漫画調_endy.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{scriptsDir}/endy_質感エモ/フィルムグラデ_endy.anm2",
+            "XXH3_128": "b7fc7a4f3d7e126a4b373844e7173465"
+          },
+          {
+            "path": "{scriptsDir}/endy_質感エモ/結露ガラス_endy.anm2",
+            "XXH3_128": "c04d7e9406cc67ee1c6a96bd439976cb"
+          }
+        ]
+      }
+    ]
   }
 ]
