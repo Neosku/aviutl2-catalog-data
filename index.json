@@ -77009,5 +77009,226 @@
         ]
       }
     ]
+  },
+  {
+    "id": "endy.gamen",
+    "name": "endy 画面づくりパック",
+    "type": "スクリプト",
+    "summary": "万華鏡・無限ズーム・分割など、画面を組み立てるエフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-gamen.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "加工",
+      "切り抜き",
+      "配置",
+      "変形",
+      "アニメーション"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.gamen_thumbnail.png",
+        "infoImg": [
+          "./image/endy.gamen_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-gamen-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/README_endy_画面づくりパック.txt",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/アナグリフ3D_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/トラッキングHUD_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/プリセットエフェクター_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/奥行き配置_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/残像_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/手描き線_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/集中線_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/色で切り抜き_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/説明メモ_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/窓切り抜き_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/部分アニメ_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/複製連写_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/分割増殖_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/万華鏡_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_画面づくり/無限ズーム_endy.anm2",
+          "to": "{scriptsDir}/endy_画面づくり"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/README_endy_画面づくりパック.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/アナグリフ3D_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/トラッキングHUD_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/プリセットエフェクター_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/奥行き配置_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/残像_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/手描き線_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/集中線_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/色で切り抜き_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/説明メモ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/窓切り抜き_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/部分アニメ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/複製連写_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/分割増殖_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/万華鏡_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_画面づくり/無限ズーム_endy.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{scriptsDir}/endy_画面づくり/万華鏡_endy.anm2",
+            "XXH3_128": "ad99c792fa361d8112ff22c397be99ca"
+          },
+          {
+            "path": "{scriptsDir}/endy_画面づくり/無限ズーム_endy.anm2",
+            "XXH3_128": "cc0cf1c345d573d76c25d41491725b07"
+          }
+        ]
+      }
+    ]
   }
 ]
