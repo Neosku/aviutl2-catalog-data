@@ -3971,7 +3971,7 @@
     "description": "./md/Mr-Ojii.L-SMASH-Works.md",
     "author": "Mr-Ojii",
     "repoURL": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds",
-    "latest-version": "r1302-20261213-105740",
+    "latest-version": "r1302-20261223-143101",
     "popularity": 48112,
     "trend": 5264,
     "licenses": [
@@ -3995,7 +3995,7 @@
     "images": [],
     "installer": {
       "source": {
-        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261213-105740/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
+        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261223-143101/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
       },
       "install": [
         {
@@ -5015,6 +5015,16 @@
           {
             "path": "{pluginsDir}/lwinput.aui2",
             "XXH3_128": "e17042e70befa263ec8715c4635bdd80"
+          }
+        ]
+      },
+      {
+        "version": "r1302-20261223-143101",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/lwinput.aui2",
+            "XXH3_128": "edb89ace4f7a8bf38cae4ced747cc29b"
           }
         ]
       }
