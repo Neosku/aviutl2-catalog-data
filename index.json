@@ -77009,5 +77009,200 @@
         ]
       }
     ]
+  },
+  {
+    "id": "endy.kuzushi",
+    "name": "endy 崩しパック",
+    "type": "スクリプト",
+    "summary": "グリッチ・VHS・ピクセルソートなど、映像を崩すエフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-kuzushi.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "加工",
+      "グリッチ",
+      "ノイズ",
+      "色収差",
+      "モザイク",
+      "ピクセルソート"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.kuzushi_thumbnail.png",
+        "infoImg": [
+          "./image/endy.kuzushi_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-kuzushi-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/README_endy_崩しパック.txt",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/RGBグロー_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/VHS_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/グリッチ_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/ピクセルソート_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/フラッシュ_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/モザイク_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/レンズ歪み_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/階調荒らし_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/砕け散る_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/色収差_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/波_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/方向ブラー_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/README_endy_崩しパック.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/RGBグロー_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/VHS_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/ピクセルソート_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/フラッシュ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/モザイク_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/レンズ歪み_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/階調荒らし_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/砕け散る_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/色収差_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/波_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/方向ブラー_endy.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2",
+            "XXH3_128": "8ae2fa7b894aa1146a1dae6f11ca30fb"
+          },
+          {
+            "path": "{scriptsDir}/endy_崩し/VHS_endy.anm2",
+            "XXH3_128": "4a9789391b73b322bce1f6625d096075"
+          }
+        ]
+      }
+    ]
   }
 ]
