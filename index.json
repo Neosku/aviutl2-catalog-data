@@ -77019,5 +77019,188 @@
         ]
       }
     ]
+  },
+  {
+    "id": "endy.tsunagi",
+    "name": "endy 音のつなぎパック",
+    "type": "スクリプト",
+    "summary": "巻き戻し・DJつなぎなど、曲やカットをつなぐ音声エフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-tsunagi.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "音楽",
+      "音声",
+      "エフェクト",
+      "音MAD"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.tsunagi_thumbnail.png",
+        "infoImg": [
+          "./image/endy.tsunagi_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-tsunagi-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_BuildUp.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_DJMix.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_DropImpact.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_EchoOut.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_FilterSweep.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_Rewind.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_Scratch.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_SmoothFade.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_Stutter.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_TapeStop.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/endy_Tuning.auf2",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音のつなぎ/README_endy_音のつなぎパック.txt",
+          "to": "{pluginsDir}/endy_音のつなぎ"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_BuildUp.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_DJMix.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_DropImpact.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_EchoOut.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_FilterSweep.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_Rewind.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_Scratch.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_SmoothFade.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_Stutter.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_TapeStop.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/endy_Tuning.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音のつなぎ/README_endy_音のつなぎパック.txt"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_音のつなぎ/endy_Rewind.auf2",
+            "XXH3_128": "2f0cdf4084f0494f583714ff163de857"
+          },
+          {
+            "path": "{pluginsDir}/endy_音のつなぎ/endy_DJMix.auf2",
+            "XXH3_128": "e2b927b86ab57caf4601ee193f0f41a1"
+          }
+        ]
+      }
+    ]
   }
 ]
