@@ -76756,7 +76756,7 @@
     "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-mad.md",
     "author": "endy",
     "repoURL": "https://rookerylabs.net/aviutl2/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 24,
     "trend": 24,
     "licenses": [
@@ -76991,6 +76991,20 @@
           {
             "path": "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2",
             "XXH3_128": "19cc6c4db4b6d162a002165715f3f85d"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_MAD/endy_tools.aux2",
+            "XXH3_128": "6fa60c792a7ce3fd9860bcfd87a8999b"
+          },
+          {
+            "path": "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2",
+            "XXH3_128": "46278cfe4e4aa7bfd9a5206fbaca18ea"
           }
         ]
       }
