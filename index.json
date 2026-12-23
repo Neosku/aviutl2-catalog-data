@@ -35815,7 +35815,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_translations_sigma-axis/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_translations_sigma-axis",
-    "latest-version": "r65",
+    "latest-version": "r66",
     "popularity": 203,
     "trend": 54,
     "licenses": [
@@ -36353,6 +36353,16 @@
           {
             "path": "{dataDir}/Language/English.sigma-axis.aul2",
             "XXH3_128": "36872e9a70a39ebfc30ceb48d476f77f"
+          }
+        ]
+      },
+      {
+        "version": "r66",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{dataDir}/Language/English.sigma-axis.aul2",
+            "XXH3_128": "183165e9f0be087728858a14f19f93e4"
           }
         ]
       }
@@ -76637,7 +76647,7 @@
     "description": "https://raw.githubusercontent.com/10ri3N/WarpTebureHosei/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/WarpTebureHosei",
-    "latest-version": "v1.1",
+    "latest-version": "v1.2",
     "popularity": 20,
     "trend": 20,
     "licenses": [
@@ -76707,6 +76717,28 @@
           {
             "path": "{scriptsDir}/WarpStabilizer/ws_host.lua",
             "XXH3_128": "e9f1ed3bd0912f68ecbe59f7f4afae54"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/engine/ws_analyze.exe",
+            "XXH3_128": "8cdedc90b2f3215e724b9870e563cef3"
+          }
+        ]
+      },
+      {
+        "version": "v1.2",
+        "release_date": "2026-12-23",
+        "file": [
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ワープ手ブレ補正.anm2",
+            "XXH3_128": "38dd9e6877939e1f3ab43f4c5a91417a"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ws_core.lua",
+            "XXH3_128": "3981c81598453942a5c6c85c51a22872"
+          },
+          {
+            "path": "{scriptsDir}/WarpStabilizer/ws_host.lua",
+            "XXH3_128": "566c5445a3b6a29b364d3067a948bb76"
           },
           {
             "path": "{scriptsDir}/WarpStabilizer/engine/ws_analyze.exe",
