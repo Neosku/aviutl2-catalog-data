@@ -35837,7 +35837,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_translations_sigma-axis/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_translations_sigma-axis",
-    "latest-version": "r66",
+    "latest-version": "r68",
     "popularity": 204,
     "trend": 55,
     "licenses": [
@@ -36385,6 +36385,16 @@
           {
             "path": "{dataDir}/Language/English.sigma-axis.aul2",
             "XXH3_128": "183165e9f0be087728858a14f19f93e4"
+          }
+        ]
+      },
+      {
+        "version": "r68",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{dataDir}/Language/English.sigma-axis.aul2",
+            "XXH3_128": "43bfaf214956815d751547700637603e"
           }
         ]
       }
