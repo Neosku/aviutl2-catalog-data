@@ -6620,7 +6620,7 @@
   },
   {
     "id": "hebiiro.al2_auto_ducker",
-    "latest-version": "r1",
+    "latest-version": "r2",
     "checkType": {
       "type": "GitHub",
       "repo": "hebiiro/al2_auto_ducker",
@@ -6629,10 +6629,10 @@
         {
           "extract": "zip",
           "paths": [
-            "Plugin/al2/al2_auto_ducker.auf2"
+            "Plugin/al2/al2_auto_ducker.aux2"
           ],
           "recordPaths": [
-            "{pluginsDir}/al2/al2_auto_ducker.auf2"
+            "{pluginsDir}/al2/al2_auto_ducker.aux2"
           ]
         }
       ]
