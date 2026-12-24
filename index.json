@@ -39296,7 +39296,7 @@
     "description": "./md/eizo-gak.aviutl2-SourceMonitor.md",
     "author": "映像学区",
     "repoURL": "https://www.youtube.com/watch?v=2SjgBuMDvSM",
-    "latest-version": "2.0.0.2",
+    "latest-version": "5.0.0.2",
     "popularity": 1172,
     "trend": 81,
     "licenses": [
@@ -39440,6 +39440,40 @@
           {
             "path": "{pluginsDir}/aviutl2-sourcemonitor/SourceMonitor.aux2.dll",
             "XXH3_128": "7473e31056ed957764b7f2d6881d2017"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/swresample-6.dll",
+            "XXH3_128": "171be3615f70641b91758a8ba4bb1bbb"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/swscale-9.dll",
+            "XXH3_128": "faab180b4732e09543f762162c8ab76f"
+          }
+        ]
+      },
+      {
+        "version": "5.0.0.2",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avcodec-62.dll",
+            "XXH3_128": "91faec481580708bea47b0572717283d"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avformat-62.dll",
+            "XXH3_128": "fb06808159c78c5cd4b90e50c4f9ffa6"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/aviutl2-sourcemonitor-bootstrapper.aux2",
+            "XXH3_128": "2169b32ba62ed1142216952f20560c5e"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avutil-60.dll",
+            "XXH3_128": "adcf8d3a2b1187603b9bc840b7937800"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/SourceMonitor.aux2.dll",
+            "XXH3_128": "51f4d4bf1004d258b1ef8938edf3e5da"
           },
           {
             "path": "{pluginsDir}/aviutl2-sourcemonitor/swresample-6.dll",
