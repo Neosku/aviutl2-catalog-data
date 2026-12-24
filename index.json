@@ -68259,7 +68259,7 @@
     "description": "https://raw.githubusercontent.com/hebiiro/al2_auto_ducker/refs/heads/master/README.md",
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_auto_ducker",
-    "latest-version": "r1",
+    "latest-version": "r2",
     "popularity": 56,
     "trend": 15,
     "licenses": [
@@ -68310,6 +68310,10 @@
         },
         {
           "action": "delete",
+          "path": "{pluginsDir}/al2/al2_auto_ducker.aux2"
+        },
+        {
+          "action": "delete",
           "path": "{pluginsDir}/al2/al2_auto_ducker"
         }
       ]
@@ -68322,6 +68326,16 @@
           {
             "path": "{pluginsDir}/al2/al2_auto_ducker.auf2",
             "XXH3_128": "c120e895f5a746d82edf0073f23ceaa2"
+          }
+        ]
+      },
+      {
+        "version": "r2",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/al2/al2_auto_ducker.aux2",
+            "XXH3_128": "04877c88d4ab306fc6fb31b507e782ba"
           }
         ]
       }
