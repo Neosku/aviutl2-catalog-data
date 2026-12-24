@@ -8724,7 +8724,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_PageRoll_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_PageRoll_S",
-    "latest-version": "v1.22",
+    "latest-version": "v1.30",
     "popularity": 1977,
     "trend": 95,
     "licenses": [
@@ -8889,6 +8889,16 @@
           {
             "path": "{scriptsDir}/PageRoll_S.anm2",
             "XXH3_128": "057d8014bd3fe2b071bf3f84fd0262a6"
+          }
+        ]
+      },
+      {
+        "version": "v1.30",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{scriptsDir}/PageRoll_S.anm2",
+            "XXH3_128": "f13902e8ca68feb7f1de578a8305960e"
           }
         ]
       }
