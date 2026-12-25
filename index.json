@@ -77918,5 +77918,143 @@
         ]
       }
     ]
+  },
+  {
+    "id": "endy.otozukuri",
+    "name": "endy 音づくりパック",
+    "type": "フィルタプラグイン",
+    "summary": "イコライザー・ラジオ・ASMRなど、音の質感を変えるエフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-otozukuri.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "音楽",
+      "音声",
+      "エフェクト",
+      "音MAD"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.otozukuri_thumbnail.png",
+        "infoImg": [
+          "./image/endy.otozukuri_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-otozukuri-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_ASMR.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_Ducking.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_Equalizer.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_LoFi.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_Radio.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/endy_Reverb.auf2",
+          "to": "{pluginsDir}/endy_音づくり"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/endy_音づくり/README_endy_音づくりパック.txt",
+          "to": "{pluginsDir}/endy_音づくり"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_ASMR.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_Ducking.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_Equalizer.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_LoFi.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_Radio.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/endy_Reverb.auf2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/endy_音づくり/README_endy_音づくりパック.txt"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_音づくり/endy_Equalizer.auf2",
+            "XXH3_128": "1001df3bd109044882b0b23c371759cb"
+          },
+          {
+            "path": "{pluginsDir}/endy_音づくり/endy_Radio.auf2",
+            "XXH3_128": "3b623d7914c125a5a4d7006b8ecbcc5a"
+          }
+        ]
+      }
+    ]
   }
 ]
