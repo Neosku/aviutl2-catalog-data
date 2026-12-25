@@ -8,8 +8,8 @@
     "author": "ＫＥＮくん",
     "repoURL": "https://spring-fragrance.mints.ne.jp/aviutl/",
     "latest-version": "v2.1.23",
-    "popularity": 47381,
-    "trend": 5314,
+    "popularity": 47486,
+    "trend": 5339,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -1101,8 +1101,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_jd/",
     "latest-version": "r31",
-    "popularity": 1485,
-    "trend": 24,
+    "popularity": 1482,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT",
@@ -1480,8 +1480,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_wav_saver/",
     "latest-version": "r3",
-    "popularity": 8919,
-    "trend": 316,
+    "popularity": 8937,
+    "trend": 310,
     "licenses": [
       {
         "type": "MIT",
@@ -1592,8 +1592,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/x264guiEx",
     "latest-version": "4.12",
-    "popularity": 45978,
-    "trend": 630,
+    "popularity": 46081,
+    "trend": 637,
     "licenses": [
       {
         "type": "MIT",
@@ -1826,8 +1826,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/x265guiEx",
     "latest-version": "5.12",
-    "popularity": 8162,
-    "trend": 351,
+    "popularity": 8177,
+    "trend": 356,
     "licenses": [
       {
         "type": "MIT",
@@ -2059,8 +2059,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/NVEnc",
     "latest-version": "9.44",
-    "popularity": 5353,
-    "trend": 954,
+    "popularity": 5363,
+    "trend": 980,
     "licenses": [
       {
         "type": "MIT",
@@ -2639,9 +2639,9 @@
     "description": "./md/rigaya.QSVEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/QSVEnc",
-    "latest-version": "8.40",
+    "latest-version": "8.41",
     "popularity": 1002,
-    "trend": 199,
+    "trend": 205,
     "licenses": [
       {
         "type": "MIT",
@@ -3145,6 +3145,16 @@
             "XXH3_128": "3d87020839a9dee978a55072d4e08ffd"
           }
         ]
+      },
+      {
+        "version": "8.41",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{pluginsDir}/QSVEnc.auo2",
+            "XXH3_128": "3d47cf18df6727b22b70775c3861ca13"
+          }
+        ]
       }
     ]
   },
@@ -3157,8 +3167,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/ffmpegOut",
     "latest-version": "2.09",
-    "popularity": 3378,
-    "trend": 338,
+    "popularity": 3385,
+    "trend": 333,
     "licenses": [
       {
         "type": "MIT",
@@ -3354,8 +3364,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/VCEEnc",
     "latest-version": "9.25",
-    "popularity": 885,
-    "trend": 191,
+    "popularity": 886,
+    "trend": 199,
     "licenses": [
       {
         "type": "MIT",
@@ -3715,8 +3725,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/svtAV1guiEx",
     "latest-version": "2.15",
-    "popularity": 684,
-    "trend": 18,
+    "popularity": 685,
+    "trend": 17,
     "licenses": [
       {
         "type": "MIT",
@@ -3971,9 +3981,9 @@
     "description": "./md/Mr-Ojii.L-SMASH-Works.md",
     "author": "Mr-Ojii",
     "repoURL": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds",
-    "latest-version": "r1302-20261213-105740",
-    "popularity": 48112,
-    "trend": 5264,
+    "latest-version": "r1302-20261223-143101",
+    "popularity": 48224,
+    "trend": 5321,
     "licenses": [
       {
         "type": "MIT",
@@ -3995,7 +4005,7 @@
     "images": [],
     "installer": {
       "source": {
-        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261213-105740/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
+        "direct": "https://github.com/Mr-Ojii/L-SMASH-Works-Auto-Builds/releases/download/build-20261223-143101/L-SMASH-Works_r1302_Mr-Ojii_Mr-Ojii.zip"
       },
       "install": [
         {
@@ -5017,6 +5027,16 @@
             "XXH3_128": "e17042e70befa263ec8715c4635bdd80"
           }
         ]
+      },
+      {
+        "version": "r1302-20261223-143101",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/lwinput.aui2",
+            "XXH3_128": "edb89ace4f7a8bf38cae4ced747cc29b"
+          }
+        ]
       }
     ]
   },
@@ -5030,8 +5050,8 @@
     "originalAuthor": "Mr-Ojii",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_AutoClipping_S",
     "latest-version": "v1.20",
-    "popularity": 4516,
-    "trend": 192,
+    "popularity": 4519,
+    "trend": 187,
     "licenses": [
       {
         "type": "MIT",
@@ -5223,8 +5243,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_RadRotDirBlur_S",
     "latest-version": "v1.20",
-    "popularity": 5921,
-    "trend": 229,
+    "popularity": 5923,
+    "trend": 221,
     "licenses": [
       {
         "type": "MIT",
@@ -5399,8 +5419,8 @@
     "author": "gometh",
     "repoURL": "https://x.com/gometh55/status/1942624351028928756",
     "latest-version": "v1",
-    "popularity": 4811,
-    "trend": 99,
+    "popularity": 4813,
+    "trend": 97,
     "licenses": [
       {
         "type": "不明",
@@ -5467,7 +5487,7 @@
     "author": "もも猫",
     "repoURL": "https://x.com/momo_neeeko/status/1947433839112163352",
     "latest-version": "ver2.0",
-    "popularity": 2833,
+    "popularity": 2835,
     "trend": 34,
     "licenses": [
       {
@@ -5528,7 +5548,7 @@
     "author": "もも猫",
     "repoURL": "https://x.com/momo_neeeko/status/1944343165852426666",
     "latest-version": "ver1.0",
-    "popularity": 2500,
+    "popularity": 2502,
     "trend": 25,
     "licenses": [
       {
@@ -5589,7 +5609,7 @@
     "repoURL": "https://x.com/momo_neeeko/status/1944343165852426666",
     "latest-version": "ver1.0",
     "popularity": 1405,
-    "trend": 12,
+    "trend": 11,
     "licenses": [
       {
         "type": "不明",
@@ -5648,7 +5668,7 @@
     "author": "もも猫",
     "repoURL": "https://x.com/momo_neeeko/status/1944343165852426666",
     "latest-version": "ver1.0",
-    "popularity": 3575,
+    "popularity": 3578,
     "trend": 72,
     "licenses": [
       {
@@ -5709,8 +5729,8 @@
     "author": "Nagomiku",
     "repoURL": "https://x.com/nagomiku7359/status/1943304659487396140",
     "latest-version": "ver3.0",
-    "popularity": 1075,
-    "trend": 14,
+    "popularity": 1076,
+    "trend": 15,
     "licenses": [
       {
         "type": "不明",
@@ -5769,8 +5789,8 @@
     "author": "テツ",
     "repoURL": "https://x.com/tt_xiaop/status/1943165775189270911",
     "latest-version": "ver1.0",
-    "popularity": 2037,
-    "trend": 26,
+    "popularity": 2038,
+    "trend": 25,
     "licenses": [
       {
         "type": "不明",
@@ -5831,7 +5851,7 @@
     "repoURL": "https://x.com/tt_xiaop/status/1942481707682115712",
     "latest-version": "ver1.0",
     "popularity": 1301,
-    "trend": 11,
+    "trend": 9,
     "licenses": [
       {
         "type": "不明",
@@ -5891,7 +5911,7 @@
     "repoURL": "https://x.com/momo_neeeko/status/1946436761141629252",
     "latest-version": "ver1.0",
     "popularity": 907,
-    "trend": 5,
+    "trend": 4,
     "licenses": [
       {
         "type": "不明",
@@ -5950,8 +5970,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_Stylize_K_Script",
     "latest-version": "v1.2.1",
-    "popularity": 1879,
-    "trend": 26,
+    "popularity": 1882,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT",
@@ -6061,7 +6081,7 @@
     "repoURL": "https://github.com/reindex-ot/reindex_AviUtl2_Language",
     "latest-version": "Beta29",
     "popularity": 1188,
-    "trend": 19,
+    "trend": 17,
     "licenses": [
       {
         "type": "WTFPL license",
@@ -6146,8 +6166,8 @@
     "author": "セイル",
     "repoURL": "https://github.com/seilor0/roundedPolygon_sl",
     "latest-version": "v1.2.1",
-    "popularity": 3372,
-    "trend": 67,
+    "popularity": 3375,
+    "trend": 68,
     "licenses": [
       {
         "type": "MIT",
@@ -6250,8 +6270,8 @@
     "author": "セイル",
     "repoURL": "https://github.com/seilor0/twinkle_sl",
     "latest-version": "v1.2.1",
-    "popularity": 4264,
-    "trend": 80,
+    "popularity": 4269,
+    "trend": 82,
     "licenses": [
       {
         "type": "MIT",
@@ -6352,7 +6372,7 @@
     "repoURL": "https://github.com/hebiiro/al2_memo",
     "latest-version": "r1",
     "popularity": 1753,
-    "trend": 28,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT",
@@ -6429,8 +6449,8 @@
     "author": "Mr-Ojii",
     "repoURL": "https://github.com/Mr-Ojii/AviUtl2-WebPFileReader-Plugin",
     "latest-version": "r1",
-    "popularity": 2207,
-    "trend": 39,
+    "popularity": 2208,
+    "trend": 37,
     "licenses": [
       {
         "type": "MIT",
@@ -6502,8 +6522,8 @@
     "author": "yu7400ki",
     "repoURL": "https://yu7400ki.me/aviutl2-animated-image-output/",
     "latest-version": "v2.0.0",
-    "popularity": 2195,
-    "trend": 69,
+    "popularity": 2197,
+    "trend": 65,
     "licenses": [
       {
         "type": "MIT",
@@ -6586,8 +6606,8 @@
     "author": "yu7400ki",
     "repoURL": "https://yu7400ki.me/aviutl2-animated-image-output/",
     "latest-version": "v2.0.0",
-    "popularity": 8779,
-    "trend": 359,
+    "popularity": 8796,
+    "trend": 354,
     "licenses": [
       {
         "type": "MIT",
@@ -6668,8 +6688,8 @@
     "author": "yu7400ki",
     "repoURL": "https://yu7400ki.me/aviutl2-animated-image-output/",
     "latest-version": "v2.0.0",
-    "popularity": 1245,
-    "trend": 34,
+    "popularity": 1247,
+    "trend": 32,
     "licenses": [
       {
         "type": "MIT",
@@ -6750,7 +6770,7 @@
     "author": "yu7400ki",
     "repoURL": "https://yu7400ki.me/aviutl2-animated-image-output/",
     "latest-version": "v2.0.0",
-    "popularity": 524,
+    "popularity": 525,
     "trend": 11,
     "licenses": [
       {
@@ -6831,9 +6851,9 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_Basic_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Basic_S",
-    "latest-version": "v3.00",
-    "popularity": 15092,
-    "trend": 1253,
+    "latest-version": "v3.01",
+    "popularity": 15115,
+    "trend": 1482,
     "licenses": [
       {
         "type": "MIT",
@@ -6862,7 +6882,9 @@
       "影",
       "角丸",
       "回転",
-      "配置"
+      "配置",
+      "クリッピング",
+      "画像合成"
     ],
     "dependencies": [],
     "images": [
@@ -6910,6 +6932,11 @@
         },
         {
           "action": "copy",
+          "from": "{tmp}/Script/Basic_S/CHANGELOG.md",
+          "to": "{scriptsDir}/Basic_S"
+        },
+        {
+          "action": "copy",
           "from": "{tmp}/Script/Basic_S/LICENSE",
           "to": "{scriptsDir}/Basic_S"
         },
@@ -6940,6 +6967,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/Basic_S.lua"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Basic_S/CHANGELOG.md"
         },
         {
           "action": "delete",
@@ -7455,6 +7486,16 @@
             "XXH3_128": "34ed3fcf3bbb677d10b6fac3c10d3b46"
           }
         ]
+      },
+      {
+        "version": "v3.01",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{scriptsDir}/@Basic_S.anm2",
+            "XXH3_128": "c1cf001d5fb8a340c221cc05ebf48aa6"
+          }
+        ]
       }
     ]
   },
@@ -7467,8 +7508,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Path_S/",
     "latest-version": "v2.60",
-    "popularity": 5724,
-    "trend": 645,
+    "popularity": 5729,
+    "trend": 621,
     "licenses": [
       {
         "type": "MIT",
@@ -7757,8 +7798,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_PixelSorter_K_Script",
     "latest-version": "v1.0.1",
-    "popularity": 3637,
-    "trend": 93,
+    "popularity": 3641,
+    "trend": 92,
     "licenses": [
       {
         "type": "MIT",
@@ -7843,8 +7884,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_ObjectMotionBlur_LK_Script",
     "latest-version": "v2.0.2",
-    "popularity": 12676,
-    "trend": 543,
+    "popularity": 12698,
+    "trend": 534,
     "licenses": [
       {
         "type": "MIT",
@@ -8152,7 +8193,7 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Tile_S",
     "latest-version": "v1.32",
-    "popularity": 3135,
+    "popularity": 3137,
     "trend": 101,
     "licenses": [
       {
@@ -8360,8 +8401,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Resize_S",
     "latest-version": "v1.41",
-    "popularity": 1104,
-    "trend": 132,
+    "popularity": 1105,
+    "trend": 125,
     "licenses": [
       {
         "type": "MIT",
@@ -8577,7 +8618,7 @@
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_PixelSnap_S",
     "latest-version": "v1.20",
     "popularity": 1458,
-    "trend": 43,
+    "trend": 40,
     "licenses": [
       {
         "type": "MIT",
@@ -8712,9 +8753,9 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_PageRoll_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_PageRoll_S",
-    "latest-version": "v1.22",
-    "popularity": 1977,
-    "trend": 95,
+    "latest-version": "v1.30",
+    "popularity": 1982,
+    "trend": 108,
     "licenses": [
       {
         "type": "MIT",
@@ -8879,6 +8920,16 @@
             "XXH3_128": "057d8014bd3fe2b071bf3f84fd0262a6"
           }
         ]
+      },
+      {
+        "version": "v1.30",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{scriptsDir}/PageRoll_S.anm2",
+            "XXH3_128": "f13902e8ca68feb7f1de578a8305960e"
+          }
+        ]
       }
     ]
   },
@@ -8891,8 +8942,8 @@
     "author": "Garech",
     "repoURL": "https://github.com/Garech-mas/AviUtl2_SplitFilters",
     "latest-version": "v2.0.0",
-    "popularity": 3493,
-    "trend": 564,
+    "popularity": 3494,
+    "trend": 584,
     "licenses": [
       {
         "type": "MIT",
@@ -9059,7 +9110,7 @@
     "repoURL": "https://github.com/Garech-mas/jp_akey.aul2",
     "latest-version": "v1.20",
     "popularity": 623,
-    "trend": 43,
+    "trend": 42,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -9212,8 +9263,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S",
     "latest-version": "v1.40",
-    "popularity": 3509,
-    "trend": 130,
+    "popularity": 3514,
+    "trend": 131,
     "licenses": [
       {
         "type": "MIT",
@@ -9514,8 +9565,8 @@
     "author": "zopty",
     "repoURL": "https://gist.github.com/zopty/ff3439d79fe609c7714d6db4ef1a39a6",
     "latest-version": "v1.0.0",
-    "popularity": 2163,
-    "trend": 45,
+    "popularity": 2165,
+    "trend": 42,
     "licenses": [
       {
         "type": "BSD-3-Clause",
@@ -9582,8 +9633,8 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-ColorHalftone",
     "latest-version": "v2.0.0",
-    "popularity": 3223,
-    "trend": 64,
+    "popularity": 3227,
+    "trend": 66,
     "licenses": [
       {
         "type": "MIT",
@@ -9697,8 +9748,8 @@
     "author": "おおぶ",
     "repoURL": "https://github.com/oov/aviutl2_gcmzdrops2",
     "latest-version": "v2.0.0beta1",
-    "popularity": 12564,
-    "trend": 337,
+    "popularity": 12587,
+    "trend": 339,
     "licenses": [
       {
         "type": "MIT",
@@ -9952,7 +10003,7 @@
     "author": "甘味",
     "repoURL": "https://github.com/amaii4/AviUtl2_Discord_RPC",
     "latest-version": "1.3.3",
-    "popularity": 2655,
+    "popularity": 2661,
     "trend": 103,
     "licenses": [
       {
@@ -10085,8 +10136,8 @@
     "author": "なたのこ",
     "repoURL": "https://github.com/Natadecoco2539/AviUtl2-TextEditor",
     "latest-version": "2.0",
-    "popularity": 14512,
-    "trend": 439,
+    "popularity": 14544,
+    "trend": 436,
     "licenses": [
       {
         "type": "MIT",
@@ -10158,8 +10209,8 @@
     "author": "なたのこ",
     "repoURL": "https://github.com/Natadecoco2539/AviUtl2-TextSplitter",
     "latest-version": "1.2",
-    "popularity": 5820,
-    "trend": 135,
+    "popularity": 5825,
+    "trend": 128,
     "licenses": [
       {
         "type": "MIT",
@@ -10227,8 +10278,8 @@
     "author": "なたのこ",
     "repoURL": "https://github.com/Natadecoco2539/AviUtl2-MyAssetManager",
     "latest-version": "v1.9",
-    "popularity": 3925,
-    "trend": 115,
+    "popularity": 3933,
+    "trend": 119,
     "licenses": [
       {
         "type": "MIT",
@@ -10455,7 +10506,7 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-GradientPlus",
     "latest-version": "v1.1.2",
-    "popularity": 1250,
+    "popularity": 1251,
     "trend": 43,
     "licenses": [
       {
@@ -10554,8 +10605,8 @@
     "author": "Nao",
     "repoURL": "https://nao-kid.booth.pm/items/7737503",
     "latest-version": "v1.0",
-    "popularity": 2396,
-    "trend": 62,
+    "popularity": 2398,
+    "trend": 60,
     "licenses": [
       {
         "type": "不明",
@@ -10621,8 +10672,8 @@
     "author": "Nao",
     "repoURL": "https://nao-kid.booth.pm/items/7684889",
     "latest-version": "v3.2",
-    "popularity": 793,
-    "trend": 23,
+    "popularity": 794,
+    "trend": 24,
     "licenses": [
       {
         "type": "不明",
@@ -10883,8 +10934,8 @@
     "author": "おおぶ",
     "repoURL": "https://github.com/oov/aviutl2_psdtoolkit2",
     "latest-version": "v2.0.0alpha10",
-    "popularity": 8932,
-    "trend": 299,
+    "popularity": 8948,
+    "trend": 298,
     "licenses": [
       {
         "type": "MIT",
@@ -11146,8 +11197,8 @@
     "originalAuthor": "高橋直哉",
     "repoURL": "https://github.com/karoterra/aviutl2-OilPainting",
     "latest-version": "v1.1.0",
-    "popularity": 1844,
-    "trend": 24,
+    "popularity": 1845,
+    "trend": 25,
     "licenses": [
       {
         "type": "MIT",
@@ -11253,8 +11304,8 @@
     "author": "かろてら",
     "repoURL": "https://github.com/karoterra/aviutl2-Bend",
     "latest-version": "v1.0.1",
-    "popularity": 1557,
-    "trend": 24,
+    "popularity": 1558,
+    "trend": 23,
     "licenses": [
       {
         "type": "MIT",
@@ -11448,8 +11499,8 @@
     "originalAuthor": "aoytsk様",
     "repoURL": "https://nao-kid.booth.pm/items/7791311",
     "latest-version": "v5.2",
-    "popularity": 2266,
-    "trend": 95,
+    "popularity": 2271,
+    "trend": 93,
     "licenses": [
       {
         "type": "不明",
@@ -11704,8 +11755,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_AutoLyricAnimation_K_Script",
     "latest-version": "v1.0.1",
-    "popularity": 6109,
-    "trend": 111,
+    "popularity": 6115,
+    "trend": 109,
     "licenses": [
       {
         "type": "MIT",
@@ -11785,8 +11836,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_CameraTransform_K_Script",
     "latest-version": "v2.0.1",
-    "popularity": 2818,
-    "trend": 89,
+    "popularity": 2824,
+    "trend": 92,
     "licenses": [
       {
         "type": "MIT",
@@ -12001,7 +12052,7 @@
     "repoURL": "https://github.com/korarei/AviUtl2_Kaleidoscope_K_Script",
     "latest-version": "v1.0.3",
     "popularity": 1681,
-    "trend": 33,
+    "trend": 30,
     "licenses": [
       {
         "type": "MIT",
@@ -12111,8 +12162,8 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_ColorLUT_K_Plugin",
     "latest-version": "v1.4.1",
-    "popularity": 1260,
-    "trend": 35,
+    "popularity": 1263,
+    "trend": 38,
     "licenses": [
       {
         "type": "MIT",
@@ -12267,8 +12318,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_tl_walkaround2",
     "latest-version": "v2.32",
-    "popularity": 1769,
-    "trend": 82,
+    "popularity": 1773,
+    "trend": 84,
     "licenses": [
       {
         "type": "MIT",
@@ -12595,7 +12646,7 @@
     "repoURL": "https://github.com/zopty/DokodemoBuffer",
     "latest-version": "v2.3.0",
     "popularity": 1669,
-    "trend": 21,
+    "trend": 20,
     "licenses": [
       {
         "type": "BSD-3-Clause",
@@ -12724,8 +12775,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/2000355120782164458",
     "latest-version": "2026-08-26",
-    "popularity": 4605,
-    "trend": 146,
+    "popularity": 4609,
+    "trend": 144,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -12877,7 +12928,7 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1967755313521512906",
     "latest-version": "v1.0.1",
-    "popularity": 1009,
+    "popularity": 1010,
     "trend": 12,
     "licenses": [
       {
@@ -12949,8 +13000,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1967755313521512906?s=20",
     "latest-version": "v1.0.1",
-    "popularity": 2014,
-    "trend": 28,
+    "popularity": 2016,
+    "trend": 29,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13021,7 +13072,7 @@
     "repoURL": "https://x.com/Rhapthorne_0/status/1968330680842297713",
     "latest-version": "v1.0.3",
     "popularity": 1460,
-    "trend": 14,
+    "trend": 13,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13091,7 +13142,7 @@
     "repoURL": "https://x.com/Rhapthorne_0/status/1971818367167483937",
     "latest-version": "v1.0.0",
     "popularity": 1522,
-    "trend": 31,
+    "trend": 25,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13161,7 +13212,7 @@
     "repoURL": "https://x.com/Rhapthorne_0/status/1971988664227172734",
     "latest-version": "v1.0.0",
     "popularity": 937,
-    "trend": 14,
+    "trend": 13,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13230,8 +13281,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1975320165941129277",
     "latest-version": "2026.09.02",
-    "popularity": 995,
-    "trend": 26,
+    "popularity": 996,
+    "trend": 27,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13321,8 +13372,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1978378817640018296",
     "latest-version": "2026.09.02",
-    "popularity": 2087,
-    "trend": 69,
+    "popularity": 2090,
+    "trend": 72,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -13413,8 +13464,8 @@
     "author": "てるよし",
     "repoURL": "https://x.com/teruyoshi_uec/status/1979927691215471002",
     "latest-version": "v1.4",
-    "popularity": 4577,
-    "trend": 193,
+    "popularity": 4579,
+    "trend": 191,
     "licenses": [
       {
         "type": "MIT",
@@ -13503,7 +13554,7 @@
     "repoURL": "https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/blob/main/%E3%83%91%E3%82%B9%E3%82%B0%E3%83%A9%E3%83%87%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.anm2",
     "latest-version": "v1.1",
     "popularity": 1201,
-    "trend": 44,
+    "trend": 43,
     "licenses": [
       {
         "type": "MIT",
@@ -13571,8 +13622,8 @@
     "author": "shyachi",
     "repoURL": "https://github.com/shyachi/AviUtl2_SrtImporter",
     "latest-version": "v0.11",
-    "popularity": 542,
-    "trend": 27,
+    "popularity": 543,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT",
@@ -13669,8 +13720,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_preset_adder",
     "latest-version": "r8",
-    "popularity": 2021,
-    "trend": 53,
+    "popularity": 2022,
+    "trend": 51,
     "licenses": [
       {
         "type": "MIT",
@@ -13842,7 +13893,7 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_WhiteBalance_S",
     "latest-version": "v1.10",
-    "popularity": 2244,
+    "popularity": 2248,
     "trend": 80,
     "licenses": [
       {
@@ -13969,7 +14020,7 @@
     "repoURL": "https://x.com/Rhapthorne_0/status/1991423812328648848?s=20",
     "latest-version": "v1.0.0",
     "popularity": 2489,
-    "trend": 30,
+    "trend": 28,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -14039,8 +14090,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1992790280186011754",
     "latest-version": "2026.08.26",
-    "popularity": 3089,
-    "trend": 107,
+    "popularity": 3090,
+    "trend": 106,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -14121,8 +14172,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/1996544042973409715",
     "latest-version": "2026.09.02",
-    "popularity": 1354,
-    "trend": 45,
+    "popularity": 1355,
+    "trend": 46,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -14234,8 +14285,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_visual_font",
     "latest-version": "r7",
-    "popularity": 21326,
-    "trend": 1157,
+    "popularity": 21368,
+    "trend": 1128,
     "licenses": [
       {
         "type": "MIT",
@@ -14398,8 +14449,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 907,
-    "trend": 192,
+    "popularity": 909,
+    "trend": 202,
     "licenses": [
       {
         "type": "MIT",
@@ -15040,7 +15091,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 613,
-    "trend": 143,
+    "trend": 148,
     "licenses": [
       {
         "type": "MIT",
@@ -15681,7 +15732,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 1383,
-    "trend": 249,
+    "trend": 253,
     "licenses": [
       {
         "type": "MIT",
@@ -16321,8 +16372,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 614,
-    "trend": 123,
+    "popularity": 615,
+    "trend": 125,
     "licenses": [
       {
         "type": "MIT",
@@ -16959,8 +17010,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 5696,
-    "trend": 1007,
+    "popularity": 5700,
+    "trend": 1016,
     "licenses": [
       {
         "type": "MIT",
@@ -17600,7 +17651,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 933,
-    "trend": 188,
+    "trend": 193,
     "licenses": [
       {
         "type": "MIT",
@@ -18240,7 +18291,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 380,
-    "trend": 96,
+    "trend": 99,
     "licenses": [
       {
         "type": "MIT",
@@ -18883,8 +18934,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 897,
-    "trend": 183,
+    "popularity": 898,
+    "trend": 190,
     "licenses": [
       {
         "type": "MIT",
@@ -19524,8 +19575,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 1158,
-    "trend": 286,
+    "popularity": 1159,
+    "trend": 290,
     "licenses": [
       {
         "type": "MIT",
@@ -20166,7 +20217,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 684,
-    "trend": 154,
+    "trend": 159,
     "licenses": [
       {
         "type": "MIT",
@@ -21023,8 +21074,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 3306,
-    "trend": 705,
+    "popularity": 3308,
+    "trend": 723,
     "licenses": [
       {
         "type": "MIT",
@@ -21673,7 +21724,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 664,
-    "trend": 139,
+    "trend": 141,
     "licenses": [
       {
         "type": "MIT",
@@ -22313,7 +22364,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
     "popularity": 453,
-    "trend": 91,
+    "trend": 94,
     "licenses": [
       {
         "type": "MIT",
@@ -22952,8 +23003,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/ntsc-rs.anm2",
     "latest-version": "0.3.1",
-    "popularity": 6907,
-    "trend": 230,
+    "popularity": 6920,
+    "trend": 236,
     "licenses": [
       {
         "type": "MIT",
@@ -23120,7 +23171,7 @@
     "author": "3aGaM1",
     "repoURL": "https://github.com/sagami121/Aviutl2-AudioEnc",
     "latest-version": "v1.5",
-    "popularity": 1695,
+    "popularity": 1698,
     "trend": 45,
     "licenses": [
       {
@@ -23243,8 +23294,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/clipboard.aux2",
     "latest-version": "0.3.2",
-    "popularity": 5672,
-    "trend": 366,
+    "popularity": 5675,
+    "trend": 357,
     "licenses": [
       {
         "type": "MIT",
@@ -23376,8 +23427,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/vintage.auf2",
     "latest-version": "0.1.3",
-    "popularity": 2521,
-    "trend": 41,
+    "popularity": 2524,
+    "trend": 43,
     "licenses": [
       {
         "type": "MIT",
@@ -23584,7 +23635,7 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-scripts/blob/main/scripts/%E7%9B%AE%E6%A8%99%E6%8C%87%E5%AE%9A%E6%8B%A1%E5%A4%A7%E7%B8%AE%E5%B0%8F/README.md",
     "latest-version": "v1.2",
-    "popularity": 848,
+    "popularity": 849,
     "trend": 0,
     "licenses": [
       {
@@ -23697,8 +23748,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_slimming",
     "latest-version": "r5",
-    "popularity": 2702,
-    "trend": 106,
+    "popularity": 2703,
+    "trend": 104,
     "licenses": [
       {
         "type": "MIT",
@@ -23823,8 +23874,8 @@
     "author": "Garech",
     "repoURL": "https://github.com/Garech-mas/DoubleBPMGrid",
     "latest-version": "v2.10-aul2",
-    "popularity": 3541,
-    "trend": 119,
+    "popularity": 3545,
+    "trend": 118,
     "licenses": [
       {
         "type": "MIT",
@@ -23951,7 +24002,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/svg.aux2",
     "latest-version": "0.5.1",
     "popularity": 703,
-    "trend": 16,
+    "trend": 14,
     "licenses": [
       {
         "type": "MIT",
@@ -24077,8 +24128,8 @@
     "originalAuthor": "えすご",
     "repoURL": "https://apps.esugo.net/aviutl2-mp4exporter/",
     "latest-version": "v1.0.1",
-    "popularity": 24419,
-    "trend": 637,
+    "popularity": 24473,
+    "trend": 628,
     "licenses": [
       {
         "type": "不明",
@@ -24153,8 +24204,8 @@
     "author": "Book0225",
     "repoURL": "https://github.com/Book-0225/aviutl2_External_Audio_Processing",
     "latest-version": "v0.0.41",
-    "popularity": 1320,
-    "trend": 223,
+    "popularity": 1323,
+    "trend": 240,
     "licenses": [
       {
         "type": "MIT",
@@ -24501,7 +24552,7 @@
     "repoURL": "https://booth.pm/ja/items/7234918",
     "latest-version": "v1.0.0",
     "popularity": 1577,
-    "trend": 40,
+    "trend": 39,
     "licenses": [
       {
         "type": "不明",
@@ -24565,8 +24616,8 @@
     "author": "ちはユキ",
     "repoURL": "https://www.nicovideo.jp/watch/sm37066079",
     "latest-version": "v1.1",
-    "popularity": 1160,
-    "trend": 10,
+    "popularity": 1161,
+    "trend": 11,
     "licenses": [
       {
         "type": "GPLv3",
@@ -24631,8 +24682,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 1116,
-    "trend": 240,
+    "popularity": 1119,
+    "trend": 251,
     "licenses": [
       {
         "type": "MIT",
@@ -25240,8 +25291,8 @@
     "author": "うつぼかずら",
     "repoURL": "https://www.utsbox.com/?p=4050",
     "latest-version": "0.1β",
-    "popularity": 6331,
-    "trend": 240,
+    "popularity": 6352,
+    "trend": 244,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -25341,8 +25392,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_ui_dressing",
     "latest-version": "r13",
-    "popularity": 4470,
-    "trend": 592,
+    "popularity": 4476,
+    "trend": 645,
     "licenses": [
       {
         "type": "MIT",
@@ -25557,7 +25608,7 @@
     "repoURL": "https://github.com/mes51/AVIUtl2_Unmult",
     "latest-version": "v1.1.0",
     "popularity": 489,
-    "trend": 12,
+    "trend": 11,
     "licenses": [
       {
         "type": "MIT",
@@ -25780,8 +25831,8 @@
     "author": "クリーニング",
     "repoURL": "https://github.com/clean262/sam_frame_export_filter",
     "latest-version": "v0.1.3",
-    "popularity": 3319,
-    "trend": 85,
+    "popularity": 3321,
+    "trend": 80,
     "licenses": [
       {
         "type": "MIT",
@@ -25871,7 +25922,7 @@
     "repoURL": "https://github.com/cycloawaodorin/ksa",
     "latest-version": "v2.1.10",
     "popularity": 436,
-    "trend": 7,
+    "trend": 6,
     "licenses": [
       {
         "type": "MIT",
@@ -26067,7 +26118,7 @@
     "originalAuthor": "Tinted Theming",
     "repoURL": "https://github.com/sevenc-nanashi/tinted-aviutl2",
     "latest-version": "0.3.3",
-    "popularity": 616,
+    "popularity": 617,
     "trend": 13,
     "licenses": [
       {
@@ -26250,7 +26301,7 @@
     "repoURL": "https://gist.github.com/zopty/46b16b7d5f90ec772274e67015117a91",
     "latest-version": "2025-11-21",
     "popularity": 1689,
-    "trend": 37,
+    "trend": 34,
     "licenses": [
       {
         "type": "不明",
@@ -26311,8 +26362,8 @@
     "author": "クリーニング",
     "repoURL": "https://github.com/clean262/sam3_bb_gb_generator",
     "latest-version": "v0.1.0",
-    "popularity": 3115,
-    "trend": 27,
+    "popularity": 3121,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT",
@@ -26461,8 +26512,8 @@
     "author": "蒼天つむぐ",
     "repoURL": "https://x.com/soten_various/status/1951590669304336443",
     "latest-version": "r1",
-    "popularity": 2855,
-    "trend": 56,
+    "popularity": 2858,
+    "trend": 55,
     "licenses": [
       {
         "type": "GPL-3.0 license",
@@ -26523,8 +26574,8 @@
     "author": "黒猫大福",
     "repoURL": "https://github.com/rokujyushi/GCMZScripts",
     "latest-version": "0.2.0",
-    "popularity": 389,
-    "trend": 7,
+    "popularity": 390,
+    "trend": 8,
     "licenses": [
       {
         "type": "MIT",
@@ -26752,8 +26803,8 @@
     "author": "猫愛",
     "repoURL": "https://github.com/nea-c/aviutl2_script_CinemaScope",
     "latest-version": "r6",
-    "popularity": 5280,
-    "trend": 204,
+    "popularity": 5291,
+    "trend": 201,
     "licenses": [
       {
         "type": "MIT",
@@ -26868,8 +26919,8 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-GradientEditor",
     "latest-version": "v0.9.0",
-    "popularity": 5418,
-    "trend": 306,
+    "popularity": 5428,
+    "trend": 298,
     "licenses": [
       {
         "type": "MIT",
@@ -27205,8 +27256,8 @@
     "author": "KAZOON",
     "repoURL": "https://github.com/cycloawaodorin/wav_output_ks",
     "latest-version": "v0.0.5",
-    "popularity": 1366,
-    "trend": 59,
+    "popularity": 1368,
+    "trend": 57,
     "licenses": [
       {
         "type": "MIT",
@@ -27465,8 +27516,8 @@
     "author": "黒猫大福",
     "repoURL": "https://github.com/rokujyushi/Variable-Font-Plug-ins",
     "latest-version": "3.1.0",
-    "popularity": 2124,
-    "trend": 64,
+    "popularity": 2125,
+    "trend": 58,
     "licenses": [
       {
         "type": "MIT",
@@ -27689,8 +27740,8 @@
     "author": "黒猫大福",
     "repoURL": "https://github.com/rokujyushi/FontPreview",
     "latest-version": "5.0.1",
-    "popularity": 1448,
-    "trend": 91,
+    "popularity": 1451,
+    "trend": 89,
     "licenses": [
       {
         "type": "MIT",
@@ -27883,7 +27934,7 @@
     "repoURL": "https://github.com/rokujyushi/GCMZScripts",
     "latest-version": "0.2.0",
     "popularity": 367,
-    "trend": 4,
+    "trend": 3,
     "licenses": [
       {
         "type": "MIT",
@@ -27955,7 +28006,7 @@
     "repoURL": "https://github.com/nea-c/aviutl2_script_ScreenAspect",
     "latest-version": "r3",
     "popularity": 2656,
-    "trend": 90,
+    "trend": 87,
     "licenses": [
       {
         "type": "MIT",
@@ -28104,8 +28155,8 @@
     "author": "猫愛",
     "repoURL": "https://github.com/nea-c/aviutl2_script_BezierPath",
     "latest-version": "r3",
-    "popularity": 6473,
-    "trend": 221,
+    "popularity": 6486,
+    "trend": 224,
     "licenses": [
       {
         "type": "MIT",
@@ -28217,8 +28268,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/open_project_directory.aux2",
     "latest-version": "0.2.1",
-    "popularity": 741,
-    "trend": 45,
+    "popularity": 742,
+    "trend": 40,
     "licenses": [
       {
         "type": "MIT",
@@ -28337,7 +28388,7 @@
     "repoURL": "https://github.com/Victorique-Bernkastel/AviUtl2_Language",
     "latest-version": "v2.1.21a",
     "popularity": 206,
-    "trend": 16,
+    "trend": 15,
     "licenses": [
       {
         "type": "MIT",
@@ -28609,7 +28660,7 @@
     "repoURL": "https://gist.github.com/zopty/51deda495876451c1dcfb09ceb05345d",
     "latest-version": "v0.1.0",
     "popularity": 1459,
-    "trend": 23,
+    "trend": 22,
     "licenses": [
       {
         "type": "BSD-3-Clause",
@@ -28680,7 +28731,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/filter_effect_toggle.aux2",
     "latest-version": "0.2.1",
     "popularity": 392,
-    "trend": 23,
+    "trend": 24,
     "licenses": [
       {
         "type": "MIT",
@@ -28819,7 +28870,7 @@
     "repoURL": "https://github.com/koisi0319/Aviutl2-Duplicate-objects-at-equal-intervals",
     "latest-version": "v1.0.0",
     "popularity": 342,
-    "trend": 5,
+    "trend": 4,
     "licenses": [
       {
         "type": "MIT",
@@ -28895,7 +28946,7 @@
     "repoURL": "https://vramwiz.github.io/Syncroh2-site/",
     "latest-version": "v3.6.4",
     "popularity": 1225,
-    "trend": 87,
+    "trend": 109,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -29756,7 +29807,7 @@
     "author": "黒猫大福",
     "repoURL": "https://github.com/rokujyushi/Copy_alias",
     "latest-version": "2.2.0",
-    "popularity": 428,
+    "popularity": 429,
     "trend": 13,
     "licenses": [
       {
@@ -29885,8 +29936,8 @@
     "originalAuthor": "プリンカ",
     "repoURL": "https://github.com/sagami121/Aviutl2-BlockNoise",
     "latest-version": "1.0",
-    "popularity": 1813,
-    "trend": 32,
+    "popularity": 1814,
+    "trend": 31,
     "licenses": [
       {
         "type": "MIT",
@@ -29958,7 +30009,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/insert.aux2",
     "latest-version": "0.3.1",
     "popularity": 619,
-    "trend": 35,
+    "trend": 30,
     "licenses": [
       {
         "type": "MIT",
@@ -30106,8 +30157,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/quantizer.aux2",
     "latest-version": "0.3.2",
-    "popularity": 3240,
-    "trend": 233,
+    "popularity": 3247,
+    "trend": 235,
     "licenses": [
       {
         "type": "MIT",
@@ -30319,8 +30370,8 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-Hex-Tiling",
     "latest-version": "v0.2.0",
-    "popularity": 644,
-    "trend": 10,
+    "popularity": 645,
+    "trend": 12,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -30405,8 +30456,8 @@
     "author": "猫愛",
     "repoURL": "https://github.com/nea-c/aviutl2_script_LyricMotioN",
     "latest-version": "r5",
-    "popularity": 13039,
-    "trend": 460,
+    "popularity": 13066,
+    "trend": 462,
     "licenses": [
       {
         "type": "MIT",
@@ -30497,7 +30548,7 @@
     "repoURL": "https://github.com/nea-c/aviutl2_script_Loop",
     "latest-version": "r3",
     "popularity": 1462,
-    "trend": 33,
+    "trend": 30,
     "licenses": [
       {
         "type": "MIT",
@@ -30667,8 +30718,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-rs",
     "latest-version": "0.58.0",
-    "popularity": 1096,
-    "trend": 240,
+    "popularity": 1097,
+    "trend": 245,
     "licenses": [
       {
         "type": "MIT",
@@ -31181,7 +31232,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/discord_activity.aux2",
     "latest-version": "0.2.1",
     "popularity": 311,
-    "trend": 24,
+    "trend": 22,
     "licenses": [
       {
         "type": "MIT",
@@ -31404,7 +31455,7 @@
     "repoURL": "https://github.com/sevenc-nanashi/modify_group_num_layers.aux2",
     "latest-version": "0.2.2",
     "popularity": 554,
-    "trend": 32,
+    "trend": 29,
     "licenses": [
       {
         "type": "MIT",
@@ -31526,8 +31577,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/transform_specific_chars.anm2",
     "latest-version": "0.3.1",
-    "popularity": 2744,
-    "trend": 71,
+    "popularity": 2748,
+    "trend": 74,
     "licenses": [
       {
         "type": "MIT",
@@ -31642,8 +31693,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/disassembler.anm2",
     "latest-version": "0.2.0",
-    "popularity": 2991,
-    "trend": 79,
+    "popularity": 2993,
+    "trend": 81,
     "licenses": [
       {
         "type": "MIT",
@@ -31940,8 +31991,8 @@
     "author": "Pachira762",
     "repoURL": "https://github.com/Pachira762/vsr4aviutl",
     "latest-version": "v1.0.2",
-    "popularity": 1513,
-    "trend": 44,
+    "popularity": 1514,
+    "trend": 41,
     "licenses": [
       {
         "type": "MIT",
@@ -32045,8 +32096,8 @@
     "author": "nakano000",
     "repoURL": "https://www.nicovideo.jp/watch/sm45167975",
     "latest-version": "v0.1.0",
-    "popularity": 3922,
-    "trend": 124,
+    "popularity": 3936,
+    "trend": 128,
     "licenses": [
       {
         "type": "不明",
@@ -32108,7 +32159,7 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-ImageCropExport",
     "latest-version": "v0.1.0",
-    "popularity": 1396,
+    "popularity": 1397,
     "trend": 46,
     "licenses": [
       {
@@ -32265,7 +32316,7 @@
     "repoURL": "https://scrapbox.io/nanikani-shugo/CrushPNG",
     "latest-version": "2025.10.13",
     "popularity": 993,
-    "trend": 24,
+    "trend": 22,
     "licenses": [
       {
         "type": "不明",
@@ -32470,8 +32521,8 @@
     "author": "Korarei",
     "repoURL": "https://gist.github.com/korarei/d5b089a69e0c8ba5903d641d677c89e8",
     "latest-version": "v0.4.0",
-    "popularity": 1665,
-    "trend": 52,
+    "popularity": 1667,
+    "trend": 50,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -32559,7 +32610,7 @@
     "repoURL": "https://github.com/ar-ca-na/connection_line",
     "latest-version": "v1.2.0",
     "popularity": 1354,
-    "trend": 58,
+    "trend": 54,
     "licenses": [
       {
         "type": "MIT",
@@ -32653,8 +32704,8 @@
     "author": "novenove",
     "repoURL": "https://github.com/nove-nove/aviutl2-karaoke-lyric-renderer",
     "latest-version": "v1.2.0",
-    "popularity": 541,
-    "trend": 19,
+    "popularity": 544,
+    "trend": 22,
     "licenses": [
       {
         "type": "MIT",
@@ -32747,7 +32798,7 @@
     "repoURL": "https://x.com/momo_neeeko/status/2037491184260784191",
     "latest-version": "ver4.1",
     "popularity": 2032,
-    "trend": 77,
+    "trend": 74,
     "licenses": [
       {
         "type": "MIT",
@@ -32858,7 +32909,7 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/budoux.obj2",
     "latest-version": "0.2.2",
-    "popularity": 1112,
+    "popularity": 1114,
     "trend": 32,
     "licenses": [
       {
@@ -33008,7 +33059,7 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_Diffusion_K_Script",
     "latest-version": "v1.2.3",
-    "popularity": 1636,
+    "popularity": 1638,
     "trend": 47,
     "licenses": [
       {
@@ -33130,8 +33181,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_Border_S",
     "latest-version": "v1.31",
-    "popularity": 3138,
-    "trend": 141,
+    "popularity": 3141,
+    "trend": 129,
     "licenses": [
       {
         "type": "MIT",
@@ -33347,8 +33398,8 @@
     "originalAuthor": "蛇色(へびいろ)",
     "repoURL": "https://github.com/NumberZero-0621/AviUtl2-Plugin-SelectEasing",
     "latest-version": "1.1.0",
-    "popularity": 6558,
-    "trend": 348,
+    "popularity": 6581,
+    "trend": 352,
     "licenses": [
       {
         "type": "MIT-0  license",
@@ -33439,7 +33490,7 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-PointZoom",
     "latest-version": "v2.0.1",
-    "popularity": 5495,
+    "popularity": 5503,
     "trend": 219,
     "licenses": [
       {
@@ -33531,8 +33582,8 @@
     "author": "フマジメ",
     "repoURL": "https://github.com/fu-majime/AviUtl2_PolygonMorph_F",
     "latest-version": "v1.0",
-    "popularity": 1703,
-    "trend": 38,
+    "popularity": 1707,
+    "trend": 41,
     "licenses": [
       {
         "type": "MIT",
@@ -33720,7 +33771,7 @@
     "repoURL": "https://x.com/momo_neeeko/status/2040680596410941589",
     "latest-version": "v2.0",
     "popularity": 804,
-    "trend": 19,
+    "trend": 18,
     "licenses": [
       {
         "type": "MIT",
@@ -33804,8 +33855,8 @@
     "originalAuthor": "蝙蝠の目",
     "repoURL": "https://github.com/NumberZero-0621/AviUtl2-easing-quick-setup",
     "latest-version": "1.0.0",
-    "popularity": 917,
-    "trend": 29,
+    "popularity": 919,
+    "trend": 31,
     "licenses": [
       {
         "type": "MIT-0 License",
@@ -33876,8 +33927,8 @@
     "author": "ゆずりは",
     "repoURL": "https://drive.google.com/drive/u/2/folders/1p3wHfas0d7fLNMffXFM2X6bJU9fW1dWt",
     "latest-version": "v0.2",
-    "popularity": 658,
-    "trend": 25,
+    "popularity": 659,
+    "trend": 24,
     "licenses": [
       {
         "type": "不明",
@@ -33950,8 +34001,8 @@
     "author": "Fuji",
     "repoURL": "https://www.nicovideo.jp/watch/sm46156601",
     "latest-version": "v1.0.4",
-    "popularity": 1093,
-    "trend": 38,
+    "popularity": 1096,
+    "trend": 39,
     "licenses": [
       {
         "type": "MIT",
@@ -34064,8 +34115,8 @@
     "author": "Pachira762",
     "repoURL": "https://github.com/Pachira762/AnalogFuu",
     "latest-version": "v1.2.0",
-    "popularity": 4729,
-    "trend": 184,
+    "popularity": 4746,
+    "trend": 189,
     "licenses": [
       {
         "type": "MIT",
@@ -34143,7 +34194,7 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/tex.auf2",
     "latest-version": "0.2.3",
-    "popularity": 370,
+    "popularity": 369,
     "trend": 11,
     "licenses": [
       {
@@ -34283,8 +34334,8 @@
     "originalAuthor": "oov",
     "repoURL": "https://drive.google.com/drive/folders/1scs7pYc-EUqhfItoDdPXlV1DKFZ9iYQf?usp=sharing",
     "latest-version": "v0.1.2",
-    "popularity": 905,
-    "trend": 33,
+    "popularity": 909,
+    "trend": 34,
     "licenses": [
       {
         "type": "不明",
@@ -34376,7 +34427,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts",
     "latest-version": "2026.04.15",
     "popularity": 2189,
-    "trend": 57,
+    "trend": 54,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -34449,8 +34500,8 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-AdjustPivot_A",
     "latest-version": "v0.6.0",
-    "popularity": 1444,
-    "trend": 441,
+    "popularity": 1447,
+    "trend": 464,
     "licenses": [
       {
         "type": "MIT",
@@ -34587,8 +34638,8 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts",
     "latest-version": "2026.04.15",
-    "popularity": 1788,
-    "trend": 55,
+    "popularity": 1791,
+    "trend": 56,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -34793,8 +34844,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/aviutl2/aviutl2-community-translation",
     "latest-version": "0.2.0",
-    "popularity": 245,
-    "trend": 7,
+    "popularity": 246,
+    "trend": 6,
     "licenses": [
       {
         "type": "MIT",
@@ -34878,8 +34929,8 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts",
     "latest-version": "2025.08.17",
-    "popularity": 2275,
-    "trend": 79,
+    "popularity": 2277,
+    "trend": 80,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -34942,7 +34993,7 @@
     "originalAuthor": "SEED264",
     "repoURL": "https://github.com/SagyouDarui900/OpticsCompensation_s_for_AviUtl2",
     "latest-version": "v1.1",
-    "popularity": 615,
+    "popularity": 616,
     "trend": 78,
     "licenses": [
       {
@@ -35022,8 +35073,8 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts",
     "latest-version": "2025.08.01",
-    "popularity": 1932,
-    "trend": 73,
+    "popularity": 1933,
+    "trend": 70,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -35085,7 +35136,7 @@
     "repoURL": "https://tikubonn.booth.pm/items/8270797",
     "latest-version": "v2.0.2",
     "popularity": 845,
-    "trend": 26,
+    "trend": 24,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -35187,7 +35238,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts",
     "latest-version": "2025.08.17",
     "popularity": 662,
-    "trend": 7,
+    "trend": 6,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -35246,8 +35297,8 @@
     "author": "ちくぼん",
     "repoURL": "https://tikubonn.booth.pm/items/8205637",
     "latest-version": "v1.0.1",
-    "popularity": 830,
-    "trend": 20,
+    "popularity": 835,
+    "trend": 22,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -35336,8 +35387,8 @@
     "author": "アス",
     "repoURL": "https://avilityyy.blogspot.com/2026/04/likeHandWriting.html",
     "latest-version": "v1.0.0",
-    "popularity": 4721,
-    "trend": 226,
+    "popularity": 4741,
+    "trend": 236,
     "licenses": [
       {
         "type": "独自ライセンス",
@@ -35405,7 +35456,7 @@
     "repoURL": "https://tikubonn.booth.pm/items/8250336",
     "latest-version": "v3.0.0",
     "popularity": 634,
-    "trend": 25,
+    "trend": 23,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -35497,7 +35548,7 @@
     "repoURL": "https://github.com/beive60/aviutl2-alias-inserter",
     "latest-version": "v0.0.1",
     "popularity": 178,
-    "trend": 2,
+    "trend": 1,
     "licenses": [
       {
         "type": "MIT",
@@ -35585,7 +35636,7 @@
     "originalAuthor": "Beive60",
     "repoURL": "https://github.com/beive60/aviutl2-audio-rec",
     "latest-version": "v0.4.3",
-    "popularity": 230,
+    "popularity": 232,
     "trend": 27,
     "licenses": [
       {
@@ -35815,9 +35866,9 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_translations_sigma-axis/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_translations_sigma-axis",
-    "latest-version": "r66",
-    "popularity": 203,
-    "trend": 54,
+    "latest-version": "r68",
+    "popularity": 204,
+    "trend": 55,
     "licenses": [
       {
         "type": "BSD-2-Clause",
@@ -36365,6 +36416,16 @@
             "XXH3_128": "183165e9f0be087728858a14f19f93e4"
           }
         ]
+      },
+      {
+        "version": "r68",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{dataDir}/Language/English.sigma-axis.aul2",
+            "XXH3_128": "43bfaf214956815d751547700637603e"
+          }
+        ]
       }
     ]
   },
@@ -36535,8 +36596,8 @@
     "author": "アス",
     "repoURL": "https://avilityyy.blogspot.com/2025/12/twoStepsLyricmotion.html",
     "latest-version": "v1.0.0",
-    "popularity": 5431,
-    "trend": 253,
+    "popularity": 5449,
+    "trend": 256,
     "licenses": [
       {
         "type": "独自ライセンス",
@@ -36604,8 +36665,8 @@
     "author": "てるよし",
     "repoURL": "https://github.com/teruyoshii/AviUtl2_Noise_Te",
     "latest-version": "1.2",
-    "popularity": 744,
-    "trend": 21,
+    "popularity": 745,
+    "trend": 22,
     "licenses": [
       {
         "type": "MIT",
@@ -36759,8 +36820,8 @@
     "originalAuthor": "ティム",
     "repoURL": "https://github.com/sevenc-nanashi/ported_tim",
     "latest-version": "0.2.1",
-    "popularity": 6116,
-    "trend": 296,
+    "popularity": 6131,
+    "trend": 295,
     "licenses": [
       {
         "type": "MIT",
@@ -37102,7 +37163,7 @@
     "repoURL": "https://x.com/momo_neeeko/status/2041081558011093323",
     "latest-version": "ver2.0",
     "popularity": 1129,
-    "trend": 43,
+    "trend": 40,
     "licenses": [
       {
         "type": "MIT",
@@ -37183,7 +37244,7 @@
     "author": "Book0225",
     "repoURL": "https://github.com/Book-0225/aviutl2_relink",
     "latest-version": "v0.0.9",
-    "popularity": 696,
+    "popularity": 700,
     "trend": 51,
     "licenses": [
       {
@@ -37327,8 +37388,8 @@
     "originalAuthor": "Beive60",
     "repoURL": "https://github.com/beive60/aviutl2-scene-lighting",
     "latest-version": "v0.1.0",
-    "popularity": 1844,
-    "trend": 54,
+    "popularity": 1846,
+    "trend": 51,
     "licenses": [
       {
         "type": "MIT",
@@ -37401,7 +37462,7 @@
     "author": "Korarei",
     "repoURL": "https://github.com/korarei/AviUtl2_FlowType_K_Script",
     "latest-version": "v0.3.3",
-    "popularity": 6920,
+    "popularity": 6941,
     "trend": 413,
     "licenses": [
       {
@@ -37694,7 +37755,7 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Region_S",
     "latest-version": "v1.10",
-    "popularity": 2279,
+    "popularity": 2286,
     "trend": 95,
     "licenses": [
       {
@@ -37831,8 +37892,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Layback",
     "latest-version": "v1.10",
-    "popularity": 602,
-    "trend": 21,
+    "popularity": 603,
+    "trend": 19,
     "licenses": [
       {
         "type": "Unlicense",
@@ -38135,8 +38196,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/VW_Media_Input/",
     "latest-version": "v1.0.5",
-    "popularity": 2902,
-    "trend": 531,
+    "popularity": 2910,
+    "trend": 552,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -38301,7 +38362,7 @@
     "repoURL": "https://github.com/vramwiz/VW_Media_Output/",
     "latest-version": "v1.0.6",
     "popularity": 801,
-    "trend": 59,
+    "trend": 57,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -38493,8 +38554,8 @@
     "author": "なたのこ",
     "repoURL": "https://github.com/Natadecoco2539/AviUtl2-SoftAnchorBone",
     "latest-version": "v1.0",
-    "popularity": 736,
-    "trend": 31,
+    "popularity": 737,
+    "trend": 30,
     "licenses": [
       {
         "type": "MIT",
@@ -38561,7 +38622,7 @@
     "originalAuthor": "るっちょ",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-scripts/blob/main/scripts/GPU%E3%83%94%E3%82%AF%E3%82%BB%E3%83%AB%E3%82%BD%E3%83%BC%E3%83%88/README.md",
     "latest-version": "v1.3",
-    "popularity": 833,
+    "popularity": 834,
     "trend": 0,
     "licenses": [
       {
@@ -38687,8 +38748,8 @@
     "author": "あいりあなな(airiah7)",
     "repoURL": "https://github.com/airiah7/airiah7--aviutl2--plugin--picked-color-storage",
     "latest-version": "v.1.1.0",
-    "popularity": 1003,
-    "trend": 47,
+    "popularity": 1006,
+    "trend": 46,
     "licenses": [
       {
         "type": "MIT",
@@ -38778,8 +38839,8 @@
     "author": "あいりあなな(airiah7)",
     "repoURL": "https://github.com/airiah7/airiah7--aviutl2--widget--speed-preview",
     "latest-version": "v.1.1.0",
-    "popularity": 1130,
-    "trend": 69,
+    "popularity": 1134,
+    "trend": 68,
     "licenses": [
       {
         "type": "MIT",
@@ -38870,7 +38931,7 @@
     "repoURL": "https://github.com/airiah7/airiah7--aviutl2--widget--drag-and-drop-objects",
     "latest-version": "v.1.0.0",
     "popularity": 862,
-    "trend": 30,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT",
@@ -38951,7 +39012,7 @@
     "author": "saluf",
     "repoURL": "https://github.com/5qlufz-1536/AviUtl2_SumiDamari",
     "latest-version": "v1.0",
-    "popularity": 1481,
+    "popularity": 1484,
     "trend": 52,
     "licenses": [
       {
@@ -39026,8 +39087,8 @@
     "originalAuthor": "連結歯車",
     "repoURL": "https://www.nicovideo.jp/watch/sm36307237",
     "latest-version": "v2.0",
-    "popularity": 1113,
-    "trend": 43,
+    "popularity": 1115,
+    "trend": 39,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -39106,7 +39167,7 @@
     "repoURL": "https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/blob/main/%E6%AE%B5%E9%9A%8E%E3%82%B0%E3%83%A9%E3%83%87%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3.anm2",
     "latest-version": "v1.0",
     "popularity": 524,
-    "trend": 47,
+    "trend": 49,
     "licenses": [
       {
         "type": "MIT",
@@ -39173,8 +39234,8 @@
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-DepthMapFilter",
     "latest-version": "v1.1.0",
-    "popularity": 782,
-    "trend": 32,
+    "popularity": 784,
+    "trend": 34,
     "licenses": [
       {
         "type": "MIT",
@@ -39264,9 +39325,9 @@
     "description": "./md/eizo-gak.aviutl2-SourceMonitor.md",
     "author": "映像学区",
     "repoURL": "https://www.youtube.com/watch?v=2SjgBuMDvSM",
-    "latest-version": "2.0.0.2",
-    "popularity": 1169,
-    "trend": 80,
+    "latest-version": "5.0.0.2",
+    "popularity": 1172,
+    "trend": 81,
     "licenses": [
       {
         "type": "MIT",
@@ -39418,6 +39479,40 @@
             "XXH3_128": "faab180b4732e09543f762162c8ab76f"
           }
         ]
+      },
+      {
+        "version": "5.0.0.2",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avcodec-62.dll",
+            "XXH3_128": "91faec481580708bea47b0572717283d"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avformat-62.dll",
+            "XXH3_128": "fb06808159c78c5cd4b90e50c4f9ffa6"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/aviutl2-sourcemonitor-bootstrapper.aux2",
+            "XXH3_128": "2169b32ba62ed1142216952f20560c5e"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/avutil-60.dll",
+            "XXH3_128": "adcf8d3a2b1187603b9bc840b7937800"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/SourceMonitor.aux2.dll",
+            "XXH3_128": "51f4d4bf1004d258b1ef8938edf3e5da"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/swresample-6.dll",
+            "XXH3_128": "171be3615f70641b91758a8ba4bb1bbb"
+          },
+          {
+            "path": "{pluginsDir}/aviutl2-sourcemonitor/swscale-9.dll",
+            "XXH3_128": "faab180b4732e09543f762162c8ab76f"
+          }
+        ]
       }
     ]
   },
@@ -39430,8 +39525,8 @@
     "author": "Fuji",
     "repoURL": "https://github.com/Fuji07-2525/voice-drop",
     "latest-version": "v0.2.4",
-    "popularity": 927,
-    "trend": 100,
+    "popularity": 931,
+    "trend": 99,
     "licenses": [
       {
         "type": "MIT",
@@ -39569,8 +39664,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/1985646515592061158",
     "latest-version": "2026.09.02",
-    "popularity": 377,
-    "trend": 15,
+    "popularity": 379,
+    "trend": 16,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -39640,7 +39735,7 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2063788101093208349",
     "latest-version": "2026.06.16",
-    "popularity": 204,
+    "popularity": 205,
     "trend": 5,
     "licenses": [
       {
@@ -39700,8 +39795,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2003616617566204199",
     "latest-version": "2026.06.19",
-    "popularity": 274,
-    "trend": 6,
+    "popularity": 275,
+    "trend": 7,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -39761,8 +39856,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/1985646515592061158",
     "latest-version": "2026.09.02",
-    "popularity": 535,
-    "trend": 27,
+    "popularity": 537,
+    "trend": 29,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -39833,7 +39928,7 @@
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2040957660900544965",
     "latest-version": "2026.09.15",
     "popularity": 217,
-    "trend": 5,
+    "trend": 4,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -39904,7 +39999,7 @@
     "repoURL": "https://twitter.com/Rhapthorne_0/status/1990342570116034832",
     "latest-version": "2026.04.27",
     "popularity": 362,
-    "trend": 9,
+    "trend": 8,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -39966,7 +40061,7 @@
     "repoURL": "https://twitter.com/Rhapthorne_0/status/1988879507135094998",
     "latest-version": "2026.01.28",
     "popularity": 463,
-    "trend": 13,
+    "trend": 12,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -40026,8 +40121,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2045698905698914323",
     "latest-version": "2026.08.08",
-    "popularity": 417,
-    "trend": 19,
+    "popularity": 419,
+    "trend": 20,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -40097,8 +40192,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2035884231889404163",
     "latest-version": "2026.09.02",
-    "popularity": 337,
-    "trend": 11,
+    "popularity": 338,
+    "trend": 10,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -40178,7 +40273,7 @@
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2056177955601072592",
     "latest-version": "2026.09.02",
     "popularity": 288,
-    "trend": 11,
+    "trend": 10,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -40249,7 +40344,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#gamma",
     "latest-version": "2025.07.28",
     "popularity": 319,
-    "trend": 8,
+    "trend": 7,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -40365,7 +40460,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#exposure",
     "latest-version": "2025.08.16",
     "popularity": 355,
-    "trend": 9,
+    "trend": 8,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -40423,7 +40518,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#dither",
     "latest-version": "2025.08.17",
     "popularity": 348,
-    "trend": 8,
+    "trend": 7,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -40539,7 +40634,7 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#chromatic-aberration",
     "latest-version": "2025.08.03",
-    "popularity": 459,
+    "popularity": 460,
     "trend": 12,
     "licenses": [
       {
@@ -40714,7 +40809,7 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#turbulent",
     "latest-version": "2025.08.18",
-    "popularity": 382,
+    "popularity": 384,
     "trend": 11,
     "licenses": [
       {
@@ -40890,7 +40985,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#wave-warp",
     "latest-version": "2025.08.28",
     "popularity": 341,
-    "trend": 13,
+    "trend": 11,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -40947,8 +41042,8 @@
     "author": "こんにゃくねこ",
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#mosaic_c",
     "latest-version": "2026.04.16",
-    "popularity": 401,
-    "trend": 9,
+    "popularity": 403,
+    "trend": 11,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -41006,7 +41101,7 @@
     "repoURL": "https://github.com/CatWithNeko/aviutl2-scripts#alphadither_c",
     "latest-version": "2026.04.18",
     "popularity": 271,
-    "trend": 7,
+    "trend": 6,
     "licenses": [
       {
         "type": "CC0-1.0",
@@ -41174,7 +41269,7 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/import_midi_tempos.aux2",
     "latest-version": "0.3.0",
-    "popularity": 382,
+    "popularity": 383,
     "trend": 19,
     "licenses": [
       {
@@ -41267,8 +41362,8 @@
     "author": "Gohankaiju",
     "repoURL": "https://github.com/Gohankaiju/aviutl2-rich-audio-spectrum",
     "latest-version": "v1.0.0",
-    "popularity": 2084,
-    "trend": 104,
+    "popularity": 2090,
+    "trend": 103,
     "licenses": [
       {
         "type": "MIT",
@@ -41367,8 +41462,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/Aul2AudioFilter",
     "latest-version": "v1.1.3",
-    "popularity": 2041,
-    "trend": 220,
+    "popularity": 2047,
+    "trend": 298,
     "licenses": [
       {
         "type": "MIT",
@@ -41570,8 +41665,8 @@
     "author": "かろてら",
     "repoURL": "https://github.com/karoterra/aviutl2-waveform-preview",
     "latest-version": "v0.2.0",
-    "popularity": 601,
-    "trend": 48,
+    "popularity": 603,
+    "trend": 47,
     "licenses": [
       {
         "type": "MIT",
@@ -41686,8 +41781,8 @@
     "author": "UndoFish",
     "repoURL": "https://www.nicovideo.jp/watch/sm37721332",
     "latest-version": "v1.0.0",
-    "popularity": 1617,
-    "trend": 101,
+    "popularity": 1628,
+    "trend": 103,
     "licenses": [
       {
         "type": "不明",
@@ -41798,8 +41893,8 @@
     "author": "nkopikaso",
     "repoURL": "https://github.com/nkopikaso/AviUtl2-WhisperAutoSub",
     "latest-version": "v2.9.75",
-    "popularity": 1017,
-    "trend": 76,
+    "popularity": 1022,
+    "trend": 74,
     "licenses": [
       {
         "type": "MIT",
@@ -41959,7 +42054,7 @@
     "repoURL": "https://github.com/Natadecoco2539/AviUtl2-TextBackplate",
     "latest-version": "v1.0",
     "popularity": 477,
-    "trend": 18,
+    "trend": 15,
     "licenses": [
       {
         "type": "MIT",
@@ -42030,7 +42125,7 @@
     "repoURL": "https://www.nicovideo.jp/watch/sm45249838",
     "latest-version": "V2.0.0",
     "popularity": 354,
-    "trend": 16,
+    "trend": 14,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -42100,8 +42195,8 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_dialog_resizer",
     "latest-version": "r1",
-    "popularity": 381,
-    "trend": 14,
+    "popularity": 382,
+    "trend": 15,
     "licenses": [
       {
         "type": "BSL-1.0",
@@ -42256,8 +42351,8 @@
     "author": "SLDC",
     "repoURL": "https://github.com/samuelladoco/aviutl2-script-seisa",
     "latest-version": "v1.0.2",
-    "popularity": 266,
-    "trend": 16,
+    "popularity": 268,
+    "trend": 14,
     "licenses": [
       {
         "type": "MIT",
@@ -42470,7 +42565,7 @@
     "repoURL": "https://github.com/Estellellet/AviUtl2-LaTeX",
     "latest-version": "v0.2.0",
     "popularity": 243,
-    "trend": 9,
+    "trend": 8,
     "licenses": [
       {
         "type": "MIT",
@@ -42581,8 +42676,8 @@
     "author": "てるよし",
     "repoURL": "https://github.com/teruyoshii/Teruyoshi_AviUtl2_Scripts/blob/main/%E5%9B%9B%E9%9A%85%E3%81%AB%E9%85%8D%E7%BD%AE.anm2",
     "latest-version": "v1.4.1",
-    "popularity": 547,
-    "trend": 53,
+    "popularity": 548,
+    "trend": 55,
     "licenses": [
       {
         "type": "MIT",
@@ -42648,8 +42743,8 @@
     "author": "Suzuke",
     "repoURL": "https://github.com/Suzukeh/IDgen_Su",
     "latest-version": "v1.0.0",
-    "popularity": 167,
-    "trend": 2,
+    "popularity": 168,
+    "trend": 3,
     "licenses": [
       {
         "type": "MIT",
@@ -42741,8 +42836,8 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/enhanced_tracks.aux2",
     "latest-version": "0.1.9",
-    "popularity": 1253,
-    "trend": 155,
+    "popularity": 1256,
+    "trend": 226,
     "licenses": [
       {
         "type": "MIT",
@@ -43105,7 +43200,7 @@
     "repoURL": "https://tikubonn.booth.pm/items/8626637",
     "latest-version": "v1.3.0",
     "popularity": 1234,
-    "trend": 88,
+    "trend": 83,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -43259,8 +43354,8 @@
     "author": "甘井ふたば",
     "repoURL": "https://tourmaline-rock-7c0.notion.site/DTMerStarterKit-Wiki-AviUtl2-300bea655f64804d975fea11976ad85c",
     "latest-version": "Beta1.0.7",
-    "popularity": 3092,
-    "trend": 468,
+    "popularity": 3103,
+    "trend": 467,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -43582,8 +43677,8 @@
     "author": "ラプソーン",
     "repoURL": "https://x.com/Rhapthorne_0/status/2078646007345136078",
     "latest-version": "2026.09.15",
-    "popularity": 994,
-    "trend": 61,
+    "popularity": 996,
+    "trend": 62,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -43658,8 +43753,8 @@
     "author": "kanade-ak",
     "repoURL": "https://github.com/kanade-ak/kazeyureT",
     "latest-version": "v2.0",
-    "popularity": 803,
-    "trend": 51,
+    "popularity": 807,
+    "trend": 49,
     "licenses": [
       {
         "type": "MIT",
@@ -43722,7 +43817,7 @@
     "repoURL": "https://github.com/mugi995/Serifu-JunbiToSRT-for-AviUtl2",
     "latest-version": "v1.2",
     "popularity": 151,
-    "trend": 6,
+    "trend": 4,
     "licenses": [
       {
         "type": "MIT",
@@ -43791,8 +43886,8 @@
     "originalAuthor": "MaverickTse, Mr-Ojii",
     "repoURL": "https://github.com/nullruptr/MotionTracking_MK-II_Plus_for_AviUtl2",
     "latest-version": "r114_6",
-    "popularity": 3729,
-    "trend": 1104,
+    "popularity": 3753,
+    "trend": 1154,
     "licenses": [
       {
         "type": "MIT",
@@ -43921,8 +44016,8 @@
     "author": "4vando",
     "repoURL": "https://github.com/vandojapan/TypingEffect.obj2",
     "latest-version": "v0.9.15",
-    "popularity": 3799,
-    "trend": 300,
+    "popularity": 3818,
+    "trend": 305,
     "licenses": [
       {
         "type": "MIT",
@@ -44174,7 +44269,7 @@
     "author": "Nanashi.",
     "repoURL": "https://github.com/sevenc-nanashi/time_control_assistant.tra2",
     "latest-version": "0.1.1",
-    "popularity": 347,
+    "popularity": 348,
     "trend": 18,
     "licenses": [
       {
@@ -44289,7 +44384,7 @@
     "repoURL": "https://github.com/TranczMeq/aviutl2-live-mcp",
     "latest-version": "v0.1.0",
     "popularity": 124,
-    "trend": 10,
+    "trend": 9,
     "licenses": [
       {
         "type": "MIT",
@@ -44474,7 +44569,7 @@
     "repoURL": "https://github.com/vandojapan/comfont",
     "latest-version": "v0.3.3",
     "popularity": 294,
-    "trend": 27,
+    "trend": 25,
     "licenses": [
       {
         "type": "MIT",
@@ -44726,7 +44821,7 @@
     "repoURL": "https://github.com/azurite581/AviUtl2-LayerGridView",
     "latest-version": "v0.2.0",
     "popularity": 268,
-    "trend": 13,
+    "trend": 12,
     "licenses": [
       {
         "type": "MIT",
@@ -44937,7 +45032,7 @@
     "repoURL": "https://drive.google.com/drive/u/2/folders/1GhO8jXWakX3DZUptUNLVafKBb7Kmnnc0",
     "latest-version": "v0.1",
     "popularity": 101,
-    "trend": 3,
+    "trend": 2,
     "licenses": [
       {
         "type": "不明",
@@ -45001,8 +45096,8 @@
     "author": "はるくん / harukun19",
     "repoURL": "https://github.com/Hallkun19/HL_Ezing-for-aul2",
     "latest-version": "v1.2.3",
-    "popularity": 1347,
-    "trend": 162,
+    "popularity": 1353,
+    "trend": 158,
     "licenses": [
       {
         "type": "MIT",
@@ -45172,8 +45267,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_PianoRoll/",
     "latest-version": "v1.1.1",
-    "popularity": 366,
-    "trend": 27,
+    "popularity": 368,
+    "trend": 28,
     "licenses": [
       {
         "type": "MIT",
@@ -45282,8 +45377,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/Aul2MIRAI/",
     "latest-version": "v1.1.0",
-    "popularity": 218,
-    "trend": 26,
+    "popularity": 219,
+    "trend": 25,
     "licenses": [
       {
         "type": "不明",
@@ -45383,8 +45478,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Motion/",
     "latest-version": "v1.0.1",
-    "popularity": 1444,
-    "trend": 115,
+    "popularity": 1445,
+    "trend": 109,
     "licenses": [
       {
         "type": "MIT",
@@ -45470,7 +45565,7 @@
     "repoURL": "https://gist.github.com/korarei/7a8aefa23a12ea97d02cc7943e05a4dd",
     "latest-version": "r1",
     "popularity": 277,
-    "trend": 12,
+    "trend": 10,
     "licenses": [
       {
         "type": "不明",
@@ -45531,8 +45626,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/Shake_PPP",
     "latest-version": "v1.1.0",
-    "popularity": 719,
-    "trend": 33,
+    "popularity": 720,
+    "trend": 34,
     "licenses": [
       {
         "type": "不明",
@@ -45728,8 +45823,8 @@
     "author": "93",
     "repoURL": "https://www.dropbox.com/scl/fo/x4l4mepoe5w7d9mtt332g/AK3OZhpP3hjggWZPWDe_8dU/GetColor-V2r.zip?dl=0&e=1&file_subpath=%2FGetColor-V2r&rlkey=w17rfsb61pyhdbws5dfo7jqc9",
     "latest-version": "v1.0.0",
-    "popularity": 614,
-    "trend": 29,
+    "popularity": 615,
+    "trend": 28,
     "licenses": [
       {
         "type": "不明",
@@ -45896,8 +45991,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/TurnOver_PPP",
     "latest-version": "v1.0.1",
-    "popularity": 296,
-    "trend": 15,
+    "popularity": 298,
+    "trend": 14,
     "licenses": [
       {
         "type": "MIT",
@@ -45972,8 +46067,8 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/8713264",
     "latest-version": "v1.0",
-    "popularity": 411,
-    "trend": 16,
+    "popularity": 412,
+    "trend": 15,
     "licenses": [
       {
         "type": "Unlicense",
@@ -46038,8 +46133,8 @@
     "author": "はるくん / harukun19",
     "repoURL": "https://github.com/Hallkun19/HL_Blobox-for-aul2",
     "latest-version": "v1.0.2",
-    "popularity": 701,
-    "trend": 26,
+    "popularity": 702,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT",
@@ -46122,8 +46217,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_AutoBlendLight",
     "latest-version": "v1.3.3",
-    "popularity": 2640,
-    "trend": 278,
+    "popularity": 2648,
+    "trend": 272,
     "licenses": [
       {
         "type": "MIT",
@@ -46270,7 +46365,7 @@
     "repoURL": "https://github.com/RubymondJ/TextInput-AviUtl2Plugin",
     "latest-version": "v1.0.2",
     "popularity": 280,
-    "trend": 18,
+    "trend": 16,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -46353,8 +46448,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_Pixelizer",
     "latest-version": "v1.0.0",
-    "popularity": 1084,
-    "trend": 71,
+    "popularity": 1086,
+    "trend": 67,
     "licenses": [
       {
         "type": "MIT",
@@ -46452,7 +46547,7 @@
     "repoURL": "https://note.com/sikemoti/n/n7017a0e6eabf",
     "latest-version": "1.1.0",
     "popularity": 255,
-    "trend": 15,
+    "trend": 13,
     "licenses": [
       {
         "type": "MIT",
@@ -46527,8 +46622,8 @@
     "author": "しけもち",
     "repoURL": "https://note.com/sikemoti/n/n4569e629dc35",
     "latest-version": "2025.08.09",
-    "popularity": 321,
-    "trend": 25,
+    "popularity": 322,
+    "trend": 24,
     "licenses": [
       {
         "type": "不明",
@@ -46591,7 +46686,7 @@
     "repoURL": "https://note.com/sikemoti/n/n9b1843bfb32f",
     "latest-version": "2025.08.09",
     "popularity": 316,
-    "trend": 18,
+    "trend": 17,
     "licenses": [
       {
         "type": "不明",
@@ -46654,7 +46749,7 @@
     "repoURL": "https://note.com/sikemoti/n/n23f4da3cd318",
     "latest-version": "2025.09.25",
     "popularity": 168,
-    "trend": 8,
+    "trend": 6,
     "licenses": [
       {
         "type": "不明",
@@ -46834,8 +46929,8 @@
     "author": "てるよし",
     "repoURL": "https://github.com/teruyoshii/AviUtl2_Palette_History",
     "latest-version": "v1.3",
-    "popularity": 532,
-    "trend": 37,
+    "popularity": 534,
+    "trend": 35,
     "licenses": [
       {
         "type": "MIT",
@@ -46944,8 +47039,8 @@
     "author": "OverPulse",
     "repoURL": "https://www.nicovideo.jp/watch/sm45980061",
     "latest-version": "v1.1",
-    "popularity": 898,
-    "trend": 57,
+    "popularity": 900,
+    "trend": 59,
     "licenses": [
       {
         "type": "Unlicense",
@@ -47020,8 +47115,8 @@
     "author": "映像学区",
     "repoURL": "https://github.com/eizo-gak/aviutl2-Placeholder",
     "latest-version": "v1.0",
-    "popularity": 232,
-    "trend": 5,
+    "popularity": 233,
+    "trend": 6,
     "licenses": [
       {
         "type": "MIT",
@@ -47216,7 +47311,7 @@
     "repoURL": "https://twitter.com/momo_neeeko/status/2071867409636692120",
     "latest-version": "2026.06.30",
     "popularity": 272,
-    "trend": 9,
+    "trend": 8,
     "licenses": [
       {
         "type": "不明",
@@ -47282,7 +47377,7 @@
     "repoURL": "https://twitter.com/momo_neeeko/status/2044756345430417897",
     "latest-version": "2026.04.17",
     "popularity": 588,
-    "trend": 30,
+    "trend": 28,
     "licenses": [
       {
         "type": "不明",
@@ -47349,7 +47444,7 @@
     "repoURL": "https://twitter.com/momo_neeeko/status/2044756345430417897",
     "latest-version": "2026.05.11",
     "popularity": 480,
-    "trend": 38,
+    "trend": 36,
     "licenses": [
       {
         "type": "不明",
@@ -47416,7 +47511,7 @@
     "repoURL": "https://github.com/nea-c/aviutl2_script_Scatter",
     "latest-version": "r2",
     "popularity": 286,
-    "trend": 12,
+    "trend": 10,
     "licenses": [
       {
         "type": "MIT",
@@ -47487,8 +47582,8 @@
     "author": "CJF",
     "repoURL": "https://github.com/ColorJellyFish/aviutl2_cjf_pentool",
     "latest-version": "v0.2.0",
-    "popularity": 548,
-    "trend": 26,
+    "popularity": 549,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT",
@@ -47647,7 +47742,7 @@
     "repoURL": "https://github.com/Hallkun19/HL_FxWheel-for-aul2",
     "latest-version": "v1.0.1",
     "popularity": 319,
-    "trend": 28,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT",
@@ -47859,7 +47954,7 @@
     "author": "Bialis",
     "repoURL": "https://github.com/Bialis-dev/TrackingStabilizer-for-AviUtl-ExEdit2",
     "latest-version": "v1.05",
-    "popularity": 296,
+    "popularity": 297,
     "trend": 14,
     "licenses": [
       {
@@ -47940,8 +48035,8 @@
     "originalAuthor": "ToTTi",
     "repoURL": "https://github.com/SagyouDarui900/JPEGNoise_AviUtl2",
     "latest-version": "v1.2",
-    "popularity": 393,
-    "trend": 114,
+    "popularity": 394,
+    "trend": 109,
     "licenses": [
       {
         "type": "MIT",
@@ -48022,8 +48117,8 @@
     "author": "tettu0530",
     "repoURL": "https://github.com/Tettu0530/Liquid-Glass",
     "latest-version": "v3.1.2",
-    "popularity": 548,
-    "trend": 23,
+    "popularity": 549,
+    "trend": 25,
     "licenses": [
       {
         "type": "MIT",
@@ -48130,8 +48225,8 @@
     "originalAuthor": "oov",
     "repoURL": "https://github.com/natuneko722/TextBackgroundBalloonScript",
     "latest-version": "v1.3.0",
-    "popularity": 1243,
-    "trend": 161,
+    "popularity": 1245,
+    "trend": 155,
     "licenses": [
       {
         "type": "MIT",
@@ -48269,7 +48364,7 @@
     "repoURL": "https://github.com/ColorJellyFish/aviutl2_cjf_maskselector",
     "latest-version": "v0.2.0",
     "popularity": 396,
-    "trend": 27,
+    "trend": 24,
     "licenses": [
       {
         "type": "MIT",
@@ -48387,8 +48482,8 @@
     "author": "夏猫",
     "repoURL": "https://github.com/natuneko722/FrameCapturePlugin",
     "latest-version": "v1.2.0",
-    "popularity": 334,
-    "trend": 28,
+    "popularity": 337,
+    "trend": 31,
     "licenses": [
       {
         "type": "MIT",
@@ -48504,7 +48599,7 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/8755928",
     "latest-version": "v1.1",
-    "popularity": 1069,
+    "popularity": 1076,
     "trend": 84,
     "licenses": [
       {
@@ -48581,7 +48676,7 @@
     "author": "tettu0530",
     "repoURL": "https://github.com/Tettu0530/NCSAudioVisualizer",
     "latest-version": "v2.1.0",
-    "popularity": 315,
+    "popularity": 318,
     "trend": 21,
     "licenses": [
       {
@@ -48661,8 +48756,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_ReflectionOnPane",
     "latest-version": "v1.0.1",
-    "popularity": 1154,
-    "trend": 94,
+    "popularity": 1159,
+    "trend": 93,
     "licenses": [
       {
         "type": "MIT",
@@ -48765,8 +48860,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_RainOnPane",
     "latest-version": "v1.1.1",
-    "popularity": 1373,
-    "trend": 116,
+    "popularity": 1375,
+    "trend": 112,
     "licenses": [
       {
         "type": "MIT",
@@ -48870,7 +48965,7 @@
     "author": "pon",
     "repoURL": "https://x.com/pon_no_main/status/1152576408108982274",
     "latest-version": "v0.1.0",
-    "popularity": 358,
+    "popularity": 360,
     "trend": 15,
     "licenses": [
       {
@@ -48933,8 +49028,8 @@
     "author": "kanade-ak",
     "repoURL": "https://github.com/kanade-ak/TextCharEditor",
     "latest-version": "v3.5",
-    "popularity": 1464,
-    "trend": 102,
+    "popularity": 1472,
+    "trend": 107,
     "licenses": [
       {
         "type": "MIT",
@@ -49040,7 +49135,7 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/8772365",
     "latest-version": "v1.0",
-    "popularity": 1085,
+    "popularity": 1090,
     "trend": 82,
     "licenses": [
       {
@@ -49107,8 +49202,8 @@
     "author": "ちくぼん",
     "repoURL": "https://tikubonn.booth.pm/items/8775466",
     "latest-version": "v1.0.1",
-    "popularity": 585,
-    "trend": 33,
+    "popularity": 588,
+    "trend": 35,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -49211,8 +49306,8 @@
     "author": "絵に描いた虹",
     "repoURL": "https://github.com/IZUisMe/aviutl2-open-glow",
     "latest-version": "r3",
-    "popularity": 2186,
-    "trend": 226,
+    "popularity": 2194,
+    "trend": 225,
     "licenses": [
       {
         "type": "MIT",
@@ -49329,8 +49424,8 @@
     "author": "もも猫",
     "repoURL": "https://github.com/momoneeeko/LocusMotion.aux2",
     "latest-version": "beta6.1",
-    "popularity": 266,
-    "trend": 19,
+    "popularity": 267,
+    "trend": 20,
     "licenses": [
       {
         "type": "MIT",
@@ -49542,8 +49637,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/MMDAnimationStudio/",
     "latest-version": "v1.1.0",
-    "popularity": 203,
-    "trend": 14,
+    "popularity": 204,
+    "trend": 16,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -49748,8 +49843,8 @@
     "author": "yh",
     "repoURL": "https://github.com/yh2237/AviUtl2-MCP",
     "latest-version": "v0.0.7",
-    "popularity": 145,
-    "trend": 56,
+    "popularity": 148,
+    "trend": 57,
     "licenses": [
       {
         "type": "MIT",
@@ -49888,8 +49983,8 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/8795713",
     "latest-version": "v1.0",
-    "popularity": 904,
-    "trend": 74,
+    "popularity": 906,
+    "trend": 73,
     "licenses": [
       {
         "type": "Unlicense",
@@ -50054,8 +50149,8 @@
     "author": "KYU",
     "repoURL": "https://github.com/KYU49/InterpolationObject",
     "latest-version": "v1.0.0",
-    "popularity": 302,
-    "trend": 19,
+    "popularity": 304,
+    "trend": 18,
     "licenses": [
       {
         "type": "Apache-2.0",
@@ -50127,8 +50222,8 @@
     "author": "甘井ふたば",
     "repoURL": "https://tourmaline-rock-7c0.notion.site/AUL-Receptor-315bea655f6482cdb2020104ad22b068",
     "latest-version": "Beta1.0.1",
-    "popularity": 137,
-    "trend": 14,
+    "popularity": 139,
+    "trend": 15,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -50207,7 +50302,7 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_ScreenLayout/",
     "latest-version": "v1.0.8",
-    "popularity": 182,
+    "popularity": 184,
     "trend": 30,
     "licenses": [
       {
@@ -50600,23 +50695,29 @@
     "author": "TNOTawa",
     "repoURL": "https://github.com/TNOTawa/AutoZWJ",
     "latest-version": "v0.3.4",
-    "popularity": 309,
-    "trend": 108,
+    "popularity": 315,
+    "trend": 121,
     "licenses": [
       {
         "type": "MIT",
-        "isCustom": true,
+        "isCustom": false,
         "copyrights": [
           {
             "years": "2026",
             "holder": "TNOT"
           }
         ],
-        "licenseBody": "MIT License\n\nCopyright (c) 2026 TNOT\n\nThis license applies to the AutoZWJ software and software-related\ndocumentation in this repository. It does not apply to the logo artwork\nand editable logo source listed in docs/images/README.md; those materials\nare separately licensed under CC BY-NC-ND 4.0 in\nLICENSE-CC-BY-NC-ND-4.0.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+        "licenseBody": null
       }
     ],
     "tags": [
-      "音MAD"
+      "音MAD",
+      "MIDI",
+      "UTAU",
+      "BPM",
+      "音ハメ",
+      "音楽同期",
+      "オブジェクト操作"
     ],
     "dependencies": [],
     "images": [
@@ -50711,8 +50812,8 @@
     "author": "3aGaM1",
     "repoURL": "https://github.com/sagami121/Glitch_T",
     "latest-version": "v1.0",
-    "popularity": 996,
-    "trend": 95,
+    "popularity": 998,
+    "trend": 96,
     "licenses": [
       {
         "type": "MIT",
@@ -50786,8 +50887,8 @@
     "author": "3aGaM1",
     "repoURL": "https://github.com/sagami121/Aviutl2-QRCode",
     "latest-version": "v1.0.2",
-    "popularity": 234,
-    "trend": 13,
+    "popularity": 235,
+    "trend": 14,
     "licenses": [
       {
         "type": "MIT",
@@ -50878,7 +50979,7 @@
     "repoURL": "https://github.com/yu7400ki/aviutl2-stabilizer-plugin",
     "latest-version": "v0.1.0",
     "popularity": 272,
-    "trend": 19,
+    "trend": 20,
     "licenses": [
       {
         "type": "MIT",
@@ -50947,7 +51048,7 @@
     "author": "yu7400ki",
     "repoURL": "https://yu7400ki.me/aviutl2-animated-image-output/",
     "latest-version": "v2.0.0",
-    "popularity": 82,
+    "popularity": 83,
     "trend": 1,
     "licenses": [
       {
@@ -51020,7 +51121,7 @@
     "repoURL": "https://github.com/ar-ca-na/aviutl2-open-last-project",
     "latest-version": "v1.1.0",
     "popularity": 240,
-    "trend": 15,
+    "trend": 13,
     "licenses": [
       {
         "type": "MIT",
@@ -51112,8 +51213,8 @@
     "author": "arcana",
     "repoURL": "https://github.com/ar-ca-na/aviutl2-aup2-relink",
     "latest-version": "v1.1.0",
-    "popularity": 306,
-    "trend": 29,
+    "popularity": 310,
+    "trend": 33,
     "licenses": [
       {
         "type": "MIT",
@@ -51196,8 +51297,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Breath/",
     "latest-version": "v1.0.1",
-    "popularity": 223,
-    "trend": 28,
+    "popularity": 221,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT",
@@ -51281,8 +51382,8 @@
     "author": "arcana",
     "repoURL": "https://github.com/ar-ca-na/aviutl2-grunge-bg",
     "latest-version": "v1.0.0",
-    "popularity": 708,
-    "trend": 49,
+    "popularity": 713,
+    "trend": 53,
     "licenses": [
       {
         "type": "MIT",
@@ -51356,8 +51457,8 @@
     "author": "3aGaM1",
     "repoURL": "https://github.com/sagami121/GParticle",
     "latest-version": "v1.0",
-    "popularity": 482,
-    "trend": 37,
+    "popularity": 483,
+    "trend": 36,
     "licenses": [
       {
         "type": "MIT",
@@ -51427,8 +51528,8 @@
     "author": "arcana",
     "repoURL": "https://github.com/ar-ca-na/aviutl2-waveform-line",
     "latest-version": "v1.1.0",
-    "popularity": 228,
-    "trend": 8,
+    "popularity": 229,
+    "trend": 7,
     "licenses": [
       {
         "type": "MIT",
@@ -51512,8 +51613,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Lens_S",
     "latest-version": "v1.10",
-    "popularity": 463,
-    "trend": 27,
+    "popularity": 464,
+    "trend": 25,
     "licenses": [
       {
         "type": "MIT",
@@ -51651,8 +51752,8 @@
     "author": "サ行",
     "repoURL": "https://github.com/SagyouDarui900/AviUtl2_Script_SagyouDarui",
     "latest-version": "v1.0",
-    "popularity": 261,
-    "trend": 19,
+    "popularity": 262,
+    "trend": 17,
     "licenses": [
       {
         "type": "MIT",
@@ -51720,7 +51821,7 @@
     "repoURL": "https://github.com/vramwiz/MapRaku/",
     "latest-version": "v1.0.3",
     "popularity": 126,
-    "trend": 38,
+    "trend": 40,
     "licenses": [
       {
         "type": "MIT",
@@ -51824,8 +51925,8 @@
     "originalAuthor": "rikky",
     "repoURL": "https://github.com/sevenc-nanashi/extra_blend_mode.anm2",
     "latest-version": "0.1.0",
-    "popularity": 413,
-    "trend": 25,
+    "popularity": 414,
+    "trend": 24,
     "licenses": [
       {
         "type": "MIT",
@@ -51894,8 +51995,8 @@
     "originalAuthor": "Nagomiku",
     "repoURL": "https://github.com/nea-c/aviutl2_script_SpeedLine",
     "latest-version": "r3",
-    "popularity": 1056,
-    "trend": 101,
+    "popularity": 1060,
+    "trend": 100,
     "licenses": [
       {
         "type": "MIT",
@@ -51981,8 +52082,8 @@
     "originalAuthor": "ＫＥＮくん",
     "repoURL": "https://github.com/nea-c/aviutl2_script_AviUtlNoise",
     "latest-version": "r1",
-    "popularity": 156,
-    "trend": 9,
+    "popularity": 157,
+    "trend": 8,
     "licenses": [
       {
         "type": "MIT",
@@ -52149,7 +52250,7 @@
     "repoURL": "https://kurolium.booth.pm/items/8883822",
     "latest-version": "v1.0",
     "popularity": 186,
-    "trend": 15,
+    "trend": 12,
     "licenses": [
       {
         "type": "不明",
@@ -52215,8 +52316,8 @@
     "author": "猫愛",
     "repoURL": "https://github.com/nea-c/aviutl2_plugin_MorphBridge",
     "latest-version": "r4",
-    "popularity": 427,
-    "trend": 43,
+    "popularity": 429,
+    "trend": 41,
     "licenses": [
       {
         "type": "Apache-2.0",
@@ -52375,7 +52476,7 @@
     "originalAuthor": "rikky",
     "repoURL": "https://github.com/sevenc-nanashi/rikky_modoki.aux2",
     "latest-version": "0.6.1",
-    "popularity": 334,
+    "popularity": 335,
     "trend": 19,
     "licenses": [
       {
@@ -52809,8 +52910,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Lyrics/",
     "latest-version": "v1.0.1",
-    "popularity": 277,
-    "trend": 37,
+    "popularity": 279,
+    "trend": 33,
     "licenses": [
       {
         "type": "GPL-3.0-only",
@@ -52889,8 +52990,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_MVStudio/",
     "latest-version": "v1.0.1",
-    "popularity": 501,
-    "trend": 55,
+    "popularity": 504,
+    "trend": 53,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -52971,8 +53072,8 @@
     "author": "スーパーNyan",
     "repoURL": "https://github.com/supernyan74/Radial-Clipping",
     "latest-version": "v1.1",
-    "popularity": 524,
-    "trend": 57,
+    "popularity": 526,
+    "trend": 50,
     "licenses": [
       {
         "type": "MIT",
@@ -53199,8 +53300,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_SceneChangeKit_S",
     "latest-version": "v1.00",
-    "popularity": 237,
-    "trend": 28,
+    "popularity": 238,
+    "trend": 27,
     "licenses": [
       {
         "type": "Unlicense",
@@ -53311,8 +53412,8 @@
     "originalAuthor": "さつき",
     "repoURL": "https://github.com/sevenc-nanashi/ported_satsuki",
     "latest-version": "0.1.1",
-    "popularity": 1476,
-    "trend": 136,
+    "popularity": 1481,
+    "trend": 130,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -53430,7 +53531,7 @@
     "author": "ちくぼん",
     "repoURL": "https://tikubonn.booth.pm/items/8901638",
     "latest-version": "v1.1.0",
-    "popularity": 529,
+    "popularity": 531,
     "trend": 51,
     "licenses": [
       {
@@ -53722,8 +53823,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_SomethingLikeGlitch",
     "latest-version": "v1.0.2",
-    "popularity": 1575,
-    "trend": 250,
+    "popularity": 1585,
+    "trend": 243,
     "licenses": [
       {
         "type": "MIT",
@@ -53822,7 +53923,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Graph/",
     "latest-version": "v1.0.2",
     "popularity": 128,
-    "trend": 14,
+    "trend": 12,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -53912,7 +54013,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 195,
+    "popularity": 197,
     "trend": 49,
     "licenses": [
       {
@@ -54213,7 +54314,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 270,
+    "popularity": 273,
     "trend": 25,
     "licenses": [
       {
@@ -54513,7 +54614,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 122,
-    "trend": 29,
+    "trend": 26,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -54816,8 +54917,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 581,
-    "trend": 175,
+    "popularity": 589,
+    "trend": 176,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -55145,7 +55246,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 316,
+    "popularity": 320,
     "trend": 90,
     "licenses": [
       {
@@ -55446,7 +55547,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 228,
-    "trend": 63,
+    "trend": 60,
     "licenses": [
       {
         "type": "その他",
@@ -55739,7 +55840,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 80,
-    "trend": 15,
+    "trend": 14,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -56028,8 +56129,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 370,
-    "trend": 117,
+    "popularity": 372,
+    "trend": 114,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -56327,7 +56428,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 80,
-    "trend": 20,
+    "trend": 19,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -56616,8 +56717,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 195,
-    "trend": 51,
+    "popularity": 196,
+    "trend": 47,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -56907,7 +57008,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 284,
-    "trend": 32,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -57201,8 +57302,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 356,
-    "trend": 34,
+    "popularity": 360,
+    "trend": 35,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -57494,8 +57595,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 201,
-    "trend": 13,
+    "popularity": 202,
+    "trend": 12,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -57994,8 +58095,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 304,
-    "trend": 85,
+    "popularity": 305,
+    "trend": 79,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -58287,8 +58388,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 422,
-    "trend": 124,
+    "popularity": 424,
+    "trend": 121,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -58580,8 +58681,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 305,
-    "trend": 81,
+    "popularity": 306,
+    "trend": 73,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -58878,8 +58979,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 257,
-    "trend": 24,
+    "popularity": 258,
+    "trend": 21,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -59177,7 +59278,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 351,
-    "trend": 122,
+    "trend": 108,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -59507,7 +59608,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 204,
-    "trend": 15,
+    "trend": 10,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -59799,8 +59900,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_MovingMosaic_S",
     "latest-version": "v1.01",
-    "popularity": 380,
-    "trend": 39,
+    "popularity": 382,
+    "trend": 36,
     "licenses": [
       {
         "type": "Unlicense",
@@ -59909,8 +60010,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/LoudnessNormalize_H",
     "latest-version": "v2.0.3",
-    "popularity": 251,
-    "trend": 38,
+    "popularity": 252,
+    "trend": 34,
     "licenses": [
       {
         "type": "MIT",
@@ -60107,7 +60208,7 @@
     "repoURL": "https://github.com/HexBrowns/FileFinder_H",
     "latest-version": "v0.3.0",
     "popularity": 87,
-    "trend": 7,
+    "trend": 5,
     "licenses": [
       {
         "type": "MIT",
@@ -60205,7 +60306,7 @@
     "repoURL": "https://github.com/HexBrowns/svg_trace_H",
     "latest-version": "v0.3.0",
     "popularity": 106,
-    "trend": 31,
+    "trend": 28,
     "licenses": [
       {
         "type": "MIT",
@@ -60360,7 +60461,7 @@
     "repoURL": "https://github.com/HexBrowns/ColoredEchoImg_H",
     "latest-version": "v1.4.0",
     "popularity": 307,
-    "trend": 89,
+    "trend": 79,
     "licenses": [
       {
         "type": "MIT",
@@ -60497,8 +60598,8 @@
     "originalAuthor": "rikky",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 455,
-    "trend": 140,
+    "popularity": 459,
+    "trend": 132,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -60803,8 +60904,8 @@
     "author": "3aGaM1",
     "repoURL": "https://github.com/sagami121/HEIF-HEIC-Input",
     "latest-version": "v0.1.0",
-    "popularity": 243,
-    "trend": 28,
+    "popularity": 248,
+    "trend": 32,
     "licenses": [
       {
         "type": "MIT",
@@ -60873,8 +60974,8 @@
     "author": "暘 弥涼",
     "repoURL": "https://note.com/isuzu_hinode/n/n3a7d7b761b98",
     "latest-version": "v1.0",
-    "popularity": 368,
-    "trend": 37,
+    "popularity": 369,
+    "trend": 35,
     "licenses": [
       {
         "type": "MIT",
@@ -60946,8 +61047,8 @@
     "author": "もも猫",
     "repoURL": "https://x.com/momo_neeeko/status/2108488871327764937",
     "latest-version": "ver1.0",
-    "popularity": 259,
-    "trend": 32,
+    "popularity": 260,
+    "trend": 29,
     "licenses": [
       {
         "type": "MIT",
@@ -61020,7 +61121,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 88,
-    "trend": 8,
+    "trend": 5,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -61272,8 +61373,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 91,
-    "trend": 6,
+    "popularity": 92,
+    "trend": 5,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -61529,7 +61630,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 180,
-    "trend": 38,
+    "trend": 36,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -61787,7 +61888,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 165,
-    "trend": 13,
+    "trend": 11,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -62040,7 +62141,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 127,
-    "trend": 6,
+    "trend": 5,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -62298,8 +62399,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 233,
-    "trend": 37,
+    "popularity": 234,
+    "trend": 35,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -62553,8 +62654,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 185,
-    "trend": 46,
+    "popularity": 186,
+    "trend": 41,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -62808,7 +62909,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 136,
-    "trend": 5,
+    "trend": 4,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -63062,8 +63163,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 254,
-    "trend": 49,
+    "popularity": 255,
+    "trend": 46,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -63316,8 +63417,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/EditScript_H",
     "latest-version": "v0.3.0",
-    "popularity": 55,
-    "trend": 8,
+    "popularity": 56,
+    "trend": 9,
     "licenses": [
       {
         "type": "MIT",
@@ -63449,8 +63550,8 @@
     "author": "Fuji",
     "repoURL": "https://github.com/Fuji07-2525/voice-valet",
     "latest-version": "v0.1.1",
-    "popularity": 70,
-    "trend": 8,
+    "popularity": 71,
+    "trend": 9,
     "licenses": [
       {
         "type": "MIT",
@@ -63535,7 +63636,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/BackupDiff_H",
     "latest-version": "v0.4.1",
-    "popularity": 48,
+    "popularity": 49,
     "trend": 6,
     "licenses": [
       {
@@ -63643,7 +63744,7 @@
     "repoURL": "https://github.com/HexBrowns/AviUtl2Browser_H",
     "latest-version": "v0.2.1",
     "popularity": 43,
-    "trend": 13,
+    "trend": 12,
     "licenses": [
       {
         "type": "MIT",
@@ -64046,8 +64147,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/LayerSilenceCut_H",
     "latest-version": "v0.2.0",
-    "popularity": 121,
-    "trend": 19,
+    "popularity": 123,
+    "trend": 20,
     "licenses": [
       {
         "type": "MIT",
@@ -64133,8 +64234,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/TextReplace_H",
     "latest-version": "v0.3.0",
-    "popularity": 89,
-    "trend": 13,
+    "popularity": 90,
+    "trend": 12,
     "licenses": [
       {
         "type": "MIT",
@@ -64220,7 +64321,7 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_FilmPrintLUT",
     "latest-version": "v1.2.0",
-    "popularity": 130,
+    "popularity": 131,
     "trend": 14,
     "licenses": [
       {
@@ -64434,8 +64535,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/ManuscriptPanel_H",
     "latest-version": "v0.3.0",
-    "popularity": 31,
-    "trend": 6,
+    "popularity": 32,
+    "trend": 7,
     "licenses": [
       {
         "type": "MIT",
@@ -64522,8 +64623,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/ColorHistory_H",
     "latest-version": "v0.5.2",
-    "popularity": 151,
-    "trend": 18,
+    "popularity": 152,
+    "trend": 15,
     "licenses": [
       {
         "type": "MIT",
@@ -64630,8 +64731,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/CurveEditor_H",
     "latest-version": "v0.11.0",
-    "popularity": 183,
-    "trend": 24,
+    "popularity": 184,
+    "trend": 21,
     "licenses": [
       {
         "type": "MIT",
@@ -64825,7 +64926,7 @@
     "originalAuthor": "σ軸",
     "repoURL": "https://github.com/Garech-mas/AviUtl2_toggle_layers",
     "latest-version": "v2.3",
-    "popularity": 414,
+    "popularity": 418,
     "trend": 56,
     "licenses": [
       {
@@ -64929,8 +65030,8 @@
     "author": "ラプソーン",
     "repoURL": "https://twitter.com/Rhapthorne_0/status/2097230938032025798",
     "latest-version": "2026-09-08",
-    "popularity": 110,
-    "trend": 8,
+    "popularity": 111,
+    "trend": 9,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -64989,8 +65090,8 @@
     "author": "arcana",
     "repoURL": "https://github.com/ar-ca-na/aviutl2-layer-pin",
     "latest-version": "v1.1.0",
-    "popularity": 408,
-    "trend": 59,
+    "popularity": 413,
+    "trend": 63,
     "licenses": [
       {
         "type": "MIT",
@@ -65094,7 +65195,7 @@
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_timeline_object_arranger",
     "latest-version": "r4",
-    "popularity": 130,
+    "popularity": 131,
     "trend": 33,
     "licenses": [
       {
@@ -65200,7 +65301,7 @@
     "author": "JobsJoestar",
     "repoURL": "https://github.com/Joster777/Aviutl2_Plugin_RippleDelete",
     "latest-version": "v1.0",
-    "popularity": 142,
+    "popularity": 143,
     "trend": 20,
     "licenses": [
       {
@@ -65280,8 +65381,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 281,
-    "trend": 93,
+    "popularity": 282,
+    "trend": 84,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -65562,8 +65663,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/MediaCollect_H",
     "latest-version": "v0.1.0",
-    "popularity": 103,
-    "trend": 14,
+    "popularity": 106,
+    "trend": 16,
     "licenses": [
       {
         "type": "MIT",
@@ -65928,8 +66029,8 @@
     "author": "甘井ふたば",
     "repoURL": "https://tourmaline-rock-7c0.notion.site/DTMerExtensionKit-Wiki-844bea655f648287b0d48185565f8dc8",
     "latest-version": "Beta1.0.0",
-    "popularity": 263,
-    "trend": 40,
+    "popularity": 266,
+    "trend": 42,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -66044,8 +66145,8 @@
     "author": "しづなみ",
     "repoURL": "https://3dma.shidunami.com/",
     "latest-version": "v0.1.2 Public Alpha",
-    "popularity": 143,
-    "trend": 17,
+    "popularity": 144,
+    "trend": 16,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -66190,8 +66291,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_PuniCollision",
     "latest-version": "v0.7.5",
-    "popularity": 320,
-    "trend": 31,
+    "popularity": 321,
+    "trend": 29,
     "licenses": [
       {
         "type": "MIT",
@@ -66286,8 +66387,8 @@
     "author": "依神紫苑",
     "repoURL": "https://github.com/MonogoiNoobs/aviutl2-media-foundation-output-plugin",
     "latest-version": "0.2.0",
-    "popularity": 117,
-    "trend": 70,
+    "popularity": 119,
+    "trend": 72,
     "licenses": [
       {
         "type": "MIT",
@@ -66364,8 +66465,8 @@
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/VVenCguiEx",
     "latest-version": "1.00",
-    "popularity": 36,
-    "trend": 4,
+    "popularity": 37,
+    "trend": 5,
     "licenses": [
       {
         "type": "MIT",
@@ -66545,8 +66646,8 @@
     "originalAuthor": "ことぶき",
     "repoURL": "https://www.nicovideo.jp/watch/sm46966158",
     "latest-version": "v1.0",
-    "popularity": 285,
-    "trend": 53,
+    "popularity": 288,
+    "trend": 51,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -66631,8 +66732,8 @@
     "author": "nctype",
     "repoURL": "https://github.com/nctype/aviutl2_script_ParametricBG",
     "latest-version": "v1.0.0",
-    "popularity": 588,
-    "trend": 82,
+    "popularity": 592,
+    "trend": 79,
     "licenses": [
       {
         "type": "MIT",
@@ -66766,8 +66867,8 @@
     "author": "Leolla-gz",
     "repoURL": "https://github.com/Leolla-gz/TextTemplate",
     "latest-version": "v0.3.0",
-    "popularity": 307,
-    "trend": 72,
+    "popularity": 311,
+    "trend": 68,
     "licenses": [
       {
         "type": "MIT",
@@ -66863,8 +66964,8 @@
     "originalAuthor": "Aodaruma",
     "repoURL": "https://github.com/SagyouDarui900/Modulator",
     "latest-version": "v1.2",
-    "popularity": 178,
-    "trend": 106,
+    "popularity": 180,
+    "trend": 110,
     "licenses": [
       {
         "type": "MIT",
@@ -66965,8 +67066,8 @@
     "originalAuthor": "もる",
     "repoURL": "https://github.com/SagyouDarui900/BoundingBox",
     "latest-version": "v1.2",
-    "popularity": 298,
-    "trend": 175,
+    "popularity": 299,
+    "trend": 180,
     "licenses": [
       {
         "type": "MIT",
@@ -67064,8 +67165,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_RhythmShooter/",
     "latest-version": "v1.2.0",
-    "popularity": 58,
-    "trend": 11,
+    "popularity": 59,
+    "trend": 10,
     "licenses": [
       {
         "type": "MIT",
@@ -67288,8 +67389,8 @@
     "author": "もも猫",
     "repoURL": "https://x.com/momo_neeeko/status/2119343395441446942?a=Gfob3LjJHh2fuAzmSDQ&s=20",
     "latest-version": "ver1.0",
-    "popularity": 241,
-    "trend": 41,
+    "popularity": 243,
+    "trend": 36,
     "licenses": [
       {
         "type": "MIT",
@@ -67361,8 +67462,8 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/9126126",
     "latest-version": "v1.0",
-    "popularity": 187,
-    "trend": 35,
+    "popularity": 188,
+    "trend": 34,
     "licenses": [
       {
         "type": "Unlicense",
@@ -67429,7 +67530,7 @@
     "repoURL": "https://github.com/SagyouDarui900/kaimetsu.anm2",
     "latest-version": "v1.0",
     "popularity": 125,
-    "trend": 11,
+    "trend": 8,
     "licenses": [
       {
         "type": "MIT",
@@ -67500,8 +67601,8 @@
     "author": "蛸之酢物",
     "repoURL": "https://takonosunomono0101.wixsite.com/utau/office-style-richtext",
     "latest-version": "v1.1.0",
-    "popularity": 81,
-    "trend": 16,
+    "popularity": 82,
+    "trend": 15,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -67581,7 +67682,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_MINE/",
     "latest-version": "v1.0.1",
     "popularity": 201,
-    "trend": 46,
+    "trend": 40,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -67667,8 +67768,8 @@
     "originalAuthor": "gometh",
     "repoURL": "https://github.com/sevenc-nanashi/aviutl2-scripts/tree/main/scripts/%E8%87%AA%E6%BC%94%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88",
     "latest-version": "v1.2",
-    "popularity": 293,
-    "trend": 53,
+    "popularity": 295,
+    "trend": 49,
     "licenses": [
       {
         "type": "MIT",
@@ -67793,8 +67894,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_InlineScene_S",
     "latest-version": "v1.20",
-    "popularity": 158,
-    "trend": 107,
+    "popularity": 159,
+    "trend": 111,
     "licenses": [
       {
         "type": "MIT",
@@ -67922,8 +68023,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_AquaFX/",
     "latest-version": "v1.0.3",
-    "popularity": 129,
-    "trend": 31,
+    "popularity": 130,
+    "trend": 30,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -68028,7 +68129,7 @@
     "repoURL": "https://github.com/hebiiro/al2_timeline_object_lister",
     "latest-version": "r2",
     "popularity": 51,
-    "trend": 13,
+    "trend": 12,
     "licenses": [
       {
         "type": "BSL-1.0",
@@ -68249,9 +68350,9 @@
     "description": "https://raw.githubusercontent.com/hebiiro/al2_auto_ducker/refs/heads/master/README.md",
     "author": "蛇色(へびいろ)",
     "repoURL": "https://github.com/hebiiro/al2_auto_ducker",
-    "latest-version": "r1",
-    "popularity": 56,
-    "trend": 15,
+    "latest-version": "r2",
+    "popularity": 55,
+    "trend": 23,
     "licenses": [
       {
         "type": "BSL-1.0",
@@ -68300,6 +68401,10 @@
         },
         {
           "action": "delete",
+          "path": "{pluginsDir}/al2/al2_auto_ducker.aux2"
+        },
+        {
+          "action": "delete",
           "path": "{pluginsDir}/al2/al2_auto_ducker"
         }
       ]
@@ -68314,6 +68419,16 @@
             "XXH3_128": "c120e895f5a746d82edf0073f23ceaa2"
           }
         ]
+      },
+      {
+        "version": "r2",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/al2/al2_auto_ducker.aux2",
+            "XXH3_128": "04877c88d4ab306fc6fb31b507e782ba"
+          }
+        ]
       }
     ]
   },
@@ -68326,8 +68441,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_ParticleFX/",
     "latest-version": "v1.0.1",
-    "popularity": 203,
-    "trend": 60,
+    "popularity": 210,
+    "trend": 62,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -68413,7 +68528,7 @@
     "repoURL": "https://github.com/p-cyclase/SRTrack",
     "latest-version": "v0.2.3",
     "popularity": 25,
-    "trend": 18,
+    "trend": 15,
     "licenses": [
       {
         "type": "MIT",
@@ -68588,8 +68703,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_WeatherFX/",
     "latest-version": "v1.0.1",
-    "popularity": 131,
-    "trend": 31,
+    "popularity": 132,
+    "trend": 26,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -68673,8 +68788,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_AutoWriting/",
     "latest-version": "v1.0.2",
-    "popularity": 242,
-    "trend": 111,
+    "popularity": 244,
+    "trend": 108,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -68768,8 +68883,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Typewriter/",
     "latest-version": "v1.0.1",
-    "popularity": 223,
-    "trend": 72,
+    "popularity": 227,
+    "trend": 69,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -68854,8 +68969,8 @@
     "author": "AlbireoGT",
     "repoURL": "https://aviutl2-image-drop-assist.pages.dev/",
     "latest-version": "0.2.0",
-    "popularity": 59,
-    "trend": 17,
+    "popularity": 60,
+    "trend": 18,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -68927,8 +69042,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Morphing/",
     "latest-version": "v1.0.0",
-    "popularity": 175,
-    "trend": 52,
+    "popularity": 176,
+    "trend": 46,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -69002,8 +69117,8 @@
     "author": "Fuji",
     "repoURL": "https://github.com/Fuji07-2525/text-endroll",
     "latest-version": "v0.1.0",
-    "popularity": 310,
-    "trend": 83,
+    "popularity": 315,
+    "trend": 81,
     "licenses": [
       {
         "type": "MIT",
@@ -69076,8 +69191,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_DrawMarker/",
     "latest-version": "v1.0.0",
-    "popularity": 125,
-    "trend": 38,
+    "popularity": 126,
+    "trend": 36,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -69312,7 +69427,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_CarView/",
     "latest-version": "v1.0.0",
     "popularity": 39,
-    "trend": 8,
+    "trend": 6,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -69385,7 +69500,7 @@
     "author": "手羽先工房",
     "repoURL": "https://github.com/tebasaki-bsg/AviUtl2PuppetDeformation",
     "latest-version": "v1.1.0",
-    "popularity": 363,
+    "popularity": 370,
     "trend": 260,
     "licenses": [
       {
@@ -69491,7 +69606,7 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/9227034",
     "latest-version": "v1.0",
-    "popularity": 47,
+    "popularity": 48,
     "trend": 8,
     "licenses": [
       {
@@ -69557,7 +69672,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_PhotoShot/",
     "latest-version": "v1.0.2",
     "popularity": 37,
-    "trend": 19,
+    "trend": 16,
     "licenses": [
       {
         "type": "GPL-3.0-only",
@@ -69646,7 +69761,7 @@
     "repoURL": "https://roku14live.booth.pm/items/8906486",
     "latest-version": "0.1.0",
     "popularity": 77,
-    "trend": 44,
+    "trend": 43,
     "licenses": [
       {
         "type": "MIT",
@@ -69764,7 +69879,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_TV/",
     "latest-version": "v1.0.3",
     "popularity": 37,
-    "trend": 12,
+    "trend": 10,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -69883,7 +69998,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Book/",
     "latest-version": "v1.0.0",
     "popularity": 69,
-    "trend": 27,
+    "trend": 23,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -69958,7 +70073,7 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_FireFX/",
     "latest-version": "v1.0.1",
-    "popularity": 102,
+    "popularity": 103,
     "trend": 79,
     "licenses": [
       {
@@ -70042,8 +70157,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_SteamFX/",
     "latest-version": "v1.0.0",
-    "popularity": 113,
-    "trend": 41,
+    "popularity": 115,
+    "trend": 37,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70117,7 +70232,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Clock/",
     "latest-version": "v1.0.0",
     "popularity": 75,
-    "trend": 25,
+    "trend": 22,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70192,7 +70307,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_PhoneFX/",
     "latest-version": "v1.0.1",
     "popularity": 110,
-    "trend": 38,
+    "trend": 34,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70279,7 +70394,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_PaperBreak/",
     "latest-version": "v1.0.0",
     "popularity": 117,
-    "trend": 41,
+    "trend": 36,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70354,7 +70469,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_PaperOpen/",
     "latest-version": "v1.0.0",
     "popularity": 55,
-    "trend": 18,
+    "trend": 15,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70428,8 +70543,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_GiftOpen/",
     "latest-version": "v1.0.1",
-    "popularity": 28,
-    "trend": 12,
+    "popularity": 29,
+    "trend": 9,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70514,7 +70629,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Elevator/",
     "latest-version": "v1.0.1",
     "popularity": 27,
-    "trend": 8,
+    "trend": 6,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70598,7 +70713,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Sanpai/",
     "latest-version": "v1.0.1",
     "popularity": 27,
-    "trend": 10,
+    "trend": 7,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70686,7 +70801,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Meter/",
     "latest-version": "v1.0.0",
     "popularity": 42,
-    "trend": 12,
+    "trend": 11,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70872,7 +70987,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_TravelTrain/",
     "latest-version": "v1.0.0",
     "popularity": 29,
-    "trend": 6,
+    "trend": 4,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -70947,7 +71062,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Headline/",
     "latest-version": "v1.0.2",
     "popularity": 47,
-    "trend": 31,
+    "trend": 24,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -71042,7 +71157,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_CoinInsert/",
     "latest-version": "v1.0.0",
     "popularity": 24,
-    "trend": 3,
+    "trend": 2,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -71116,7 +71231,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Calendar/",
     "latest-version": "v1.0.0",
     "popularity": 54,
-    "trend": 17,
+    "trend": 14,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -71190,7 +71305,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_SignalLight/",
     "latest-version": "v1.0.2",
     "popularity": 27,
-    "trend": 8,
+    "trend": 4,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -71285,7 +71400,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_StandFan/",
     "latest-version": "v1.0.0",
     "popularity": 26,
-    "trend": 5,
+    "trend": 4,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -71361,7 +71476,7 @@
     "repoURL": "https://github.com/osakanamaki/renban-matome",
     "latest-version": "v0.4.0",
     "popularity": 69,
-    "trend": 29,
+    "trend": 25,
     "licenses": [
       {
         "type": "MIT",
@@ -71562,8 +71677,8 @@
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_Dither_S",
     "latest-version": "v1.10",
-    "popularity": 258,
-    "trend": 84,
+    "popularity": 259,
+    "trend": 74,
     "licenses": [
       {
         "type": "MIT",
@@ -71718,8 +71833,8 @@
     "author": "まつたけ",
     "repoURL": "https://github.com/MTTK03/aviutl2-expression-split",
     "latest-version": "v0.4.0",
-    "popularity": 46,
-    "trend": 32,
+    "popularity": 47,
+    "trend": 34,
     "licenses": [
       {
         "type": "MIT",
@@ -71804,8 +71919,8 @@
     "author": "甘井ふたば",
     "repoURL": "https://bitl.to/6D4a",
     "latest-version": "Beta1.0.1",
-    "popularity": 72,
-    "trend": 27,
+    "popularity": 73,
+    "trend": 26,
     "licenses": [
       {
         "type": "カスタムライセンス",
@@ -71897,8 +72012,8 @@
     "author": "D部位",
     "repoURL": "https://github.com/dvyozakura/aviutl2-afreco-rec",
     "latest-version": "v1.2.0",
-    "popularity": 95,
-    "trend": 35,
+    "popularity": 97,
+    "trend": 36,
     "licenses": [
       {
         "type": "MIT",
@@ -72055,9 +72170,9 @@
     "description": "https://raw.githubusercontent.com/zeironjjjogo/Miangamic/main/README.md",
     "author": "zeironjj_jogo",
     "repoURL": "https://github.com/zeironjjjogo/Miangamic",
-    "latest-version": "v0.1.0-alpha",
-    "popularity": 57,
-    "trend": 43,
+    "latest-version": "v0.1.1-beta",
+    "popularity": 58,
+    "trend": 46,
     "licenses": [
       {
         "type": "MIT",
@@ -72151,6 +72266,16 @@
             "XXH3_128": "95e21b6db3c35b15659fd04c8e99cb16"
           }
         ]
+      },
+      {
+        "version": "v0.1.1-beta",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{pluginsDir}/Miangamic/Miangamic.aux2",
+            "XXH3_128": "7ede4971b3c7b5e12264e6bf70dc500d"
+          }
+        ]
       }
     ]
   },
@@ -72163,8 +72288,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_MentalFX/",
     "latest-version": "v1.0.1",
-    "popularity": 77,
-    "trend": 41,
+    "popularity": 78,
+    "trend": 33,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72248,7 +72373,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_WalkScene/",
     "latest-version": "v1.0.0",
     "popularity": 46,
-    "trend": 28,
+    "trend": 27,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72321,8 +72446,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Illumination/",
     "latest-version": "v1.0.1",
-    "popularity": 44,
-    "trend": 23,
+    "popularity": 45,
+    "trend": 20,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72406,7 +72531,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Escalator/",
     "latest-version": "v1.1.0",
     "popularity": 30,
-    "trend": 14,
+    "trend": 12,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72491,7 +72616,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Hand/",
     "latest-version": "v1.0.0",
     "popularity": 28,
-    "trend": 11,
+    "trend": 10,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72567,7 +72692,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_SwitchPanel/",
     "latest-version": "v1.0.0",
     "popularity": 25,
-    "trend": 8,
+    "trend": 7,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72641,8 +72766,8 @@
     "author": "手羽先工房",
     "repoURL": "https://github.com/tebasaki-bsg/AviUtl2AreaCut",
     "latest-version": "v1.0.0",
-    "popularity": 89,
-    "trend": 33,
+    "popularity": 91,
+    "trend": 29,
     "licenses": [
       {
         "type": "MIT",
@@ -72719,8 +72844,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/PaletteForge_H",
     "latest-version": "v0.3.7",
-    "popularity": 32,
-    "trend": 19,
+    "popularity": 33,
+    "trend": 17,
     "licenses": [
       {
         "type": "MIT",
@@ -72797,8 +72922,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_LiveChat/",
     "latest-version": "v1.0.1",
-    "popularity": 49,
-    "trend": 40,
+    "popularity": 50,
+    "trend": 32,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72883,7 +73008,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Ranking/",
     "latest-version": "v1.0.1",
     "popularity": 36,
-    "trend": 28,
+    "trend": 22,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -72967,7 +73092,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_WarningLight/",
     "latest-version": "v1.0.0",
     "popularity": 19,
-    "trend": 13,
+    "trend": 9,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73041,7 +73166,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_InsideOpen/",
     "latest-version": "v1.0.0",
     "popularity": 22,
-    "trend": 18,
+    "trend": 14,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73115,7 +73240,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Ride/",
     "latest-version": "v1.0.1",
     "popularity": 15,
-    "trend": 15,
+    "trend": 14,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73287,7 +73412,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_Headwear/",
     "latest-version": "v1.0.1",
     "popularity": 14,
-    "trend": 14,
+    "trend": 13,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73372,7 +73497,7 @@
     "repoURL": "https://github.com/vramwiz/SYNC_KeyMouse/",
     "latest-version": "v1.0.0",
     "popularity": 17,
-    "trend": 13,
+    "trend": 12,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73447,8 +73572,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_StepScene/",
     "latest-version": "v1.0.1",
-    "popularity": 23,
-    "trend": 18,
+    "popularity": 24,
+    "trend": 17,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73532,8 +73657,8 @@
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_ElevatorFX/",
     "latest-version": "v1.0.0",
-    "popularity": 20,
-    "trend": 15,
+    "popularity": 21,
+    "trend": 14,
     "licenses": [
       {
         "type": "GPL-3.0",
@@ -73607,8 +73732,8 @@
     "author": "mininium",
     "repoURL": "https://github.com/iamthe000/AviUtl2AliasManager",
     "latest-version": "v1.0.1",
-    "popularity": 38,
-    "trend": 42,
+    "popularity": 39,
+    "trend": 43,
     "licenses": [
       {
         "type": "MIT",
@@ -73697,7 +73822,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 48,
-    "trend": 33,
+    "trend": 30,
     "licenses": [
       {
         "type": "その他",
@@ -73770,7 +73895,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 41,
-    "trend": 29,
+    "trend": 28,
     "licenses": [
       {
         "type": "その他",
@@ -73842,8 +73967,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 87,
-    "trend": 64,
+    "popularity": 88,
+    "trend": 61,
     "licenses": [
       {
         "type": "その他",
@@ -73989,7 +74114,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 61,
-    "trend": 34,
+    "trend": 31,
     "licenses": [
       {
         "type": "その他",
@@ -74062,7 +74187,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 48,
-    "trend": 29,
+    "trend": 27,
     "licenses": [
       {
         "type": "その他",
@@ -74153,7 +74278,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 44,
-    "trend": 29,
+    "trend": 26,
     "licenses": [
       {
         "type": "その他",
@@ -74226,7 +74351,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 67,
-    "trend": 47,
+    "trend": 44,
     "licenses": [
       {
         "type": "その他",
@@ -74299,7 +74424,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 51,
-    "trend": 29,
+    "trend": 26,
     "licenses": [
       {
         "type": "その他",
@@ -74371,8 +74496,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 80,
-    "trend": 52,
+    "popularity": 82,
+    "trend": 48,
     "licenses": [
       {
         "type": "その他",
@@ -74445,7 +74570,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 49,
-    "trend": 33,
+    "trend": 31,
     "licenses": [
       {
         "type": "その他",
@@ -74527,7 +74652,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 49,
-    "trend": 31,
+    "trend": 30,
     "licenses": [
       {
         "type": "その他",
@@ -74600,7 +74725,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 39,
-    "trend": 27,
+    "trend": 26,
     "licenses": [
       {
         "type": "その他",
@@ -74687,7 +74812,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 33,
-    "trend": 22,
+    "trend": 20,
     "licenses": [
       {
         "type": "その他",
@@ -74765,7 +74890,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 30,
-    "trend": 19,
+    "trend": 17,
     "licenses": [
       {
         "type": "その他",
@@ -74842,8 +74967,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 87,
-    "trend": 58,
+    "popularity": 89,
+    "trend": 55,
     "licenses": [
       {
         "type": "その他",
@@ -74916,7 +75041,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 58,
-    "trend": 37,
+    "trend": 35,
     "licenses": [
       {
         "type": "その他",
@@ -74989,7 +75114,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 48,
-    "trend": 29,
+    "trend": 28,
     "licenses": [
       {
         "type": "その他",
@@ -75062,7 +75187,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 36,
-    "trend": 23,
+    "trend": 22,
     "licenses": [
       {
         "type": "その他",
@@ -75135,7 +75260,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 39,
-    "trend": 25,
+    "trend": 24,
     "licenses": [
       {
         "type": "その他",
@@ -75216,7 +75341,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 42,
+    "popularity": 43,
     "trend": 28,
     "licenses": [
       {
@@ -75295,7 +75420,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 44,
-    "trend": 28,
+    "trend": 26,
     "licenses": [
       {
         "type": "その他",
@@ -75367,8 +75492,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 55,
-    "trend": 39,
+    "popularity": 56,
+    "trend": 38,
     "licenses": [
       {
         "type": "その他",
@@ -75446,7 +75571,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 88,
-    "trend": 53,
+    "trend": 51,
     "licenses": [
       {
         "type": "その他",
@@ -75518,8 +75643,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 88,
-    "trend": 65,
+    "popularity": 89,
+    "trend": 61,
     "licenses": [
       {
         "type": "その他",
@@ -75592,8 +75717,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 121,
-    "trend": 84,
+    "popularity": 124,
+    "trend": 82,
     "licenses": [
       {
         "type": "その他",
@@ -75684,7 +75809,7 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 120,
+    "popularity": 123,
     "trend": 87,
     "licenses": [
       {
@@ -75757,8 +75882,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 69,
-    "trend": 44,
+    "popularity": 70,
+    "trend": 43,
     "licenses": [
       {
         "type": "その他",
@@ -75844,8 +75969,8 @@
     "author": "HexBrowns",
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
-    "popularity": 65,
-    "trend": 45,
+    "popularity": 68,
+    "trend": 44,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -75918,7 +76043,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 47,
-    "trend": 29,
+    "trend": 27,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -75991,7 +76116,7 @@
     "repoURL": "https://github.com/HexBrowns/HexScript",
     "latest-version": "v1.18.0",
     "popularity": 56,
-    "trend": 39,
+    "trend": 33,
     "licenses": [
       {
         "type": "MIT No Attribution",
@@ -76064,8 +76189,8 @@
     "author": "サ行",
     "repoURL": "https://github.com/SagyouDarui900/ChromaticAberration_sd.anm2",
     "latest-version": "v1.1",
-    "popularity": 154,
-    "trend": 148,
+    "popularity": 158,
+    "trend": 128,
     "licenses": [
       {
         "type": "MIT",
@@ -76136,8 +76261,8 @@
     "author": "サ行",
     "repoURL": "https://github.com/SagyouDarui900/glow_sd.anm2",
     "latest-version": "v1.1",
-    "popularity": 119,
-    "trend": 116,
+    "popularity": 122,
+    "trend": 100,
     "licenses": [
       {
         "type": "MIT",
@@ -76410,8 +76535,8 @@
     "author": "ACeS",
     "repoURL": "https://github.com/ACeS-Manager/TypeS_Studio",
     "latest-version": "v1.0.0",
-    "popularity": 2,
-    "trend": 2,
+    "popularity": 7,
+    "trend": 7,
     "licenses": [
       {
         "type": "MIT",
@@ -76503,8 +76628,8 @@
     "author": "依神紫苑",
     "repoURL": "https://github.com/MonogoiNoobs/WinRTOutput",
     "latest-version": "0.1.0",
-    "popularity": 3,
-    "trend": 4,
+    "popularity": 5,
+    "trend": 7,
     "licenses": [
       {
         "type": "MIT",
@@ -76567,8 +76692,8 @@
     "author": "OverPulse",
     "repoURL": "https://overpulse.booth.pm/items/9450613",
     "latest-version": "v1.1",
-    "popularity": 21,
-    "trend": 23,
+    "popularity": 48,
+    "trend": 50,
     "licenses": [
       {
         "type": "Unlicense",
@@ -76648,8 +76773,8 @@
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/WarpTebureHosei",
     "latest-version": "v1.2",
-    "popularity": 20,
-    "trend": 20,
+    "popularity": 37,
+    "trend": 38,
     "licenses": [
       {
         "type": "MIT",
@@ -76757,8 +76882,8 @@
     "author": "endy",
     "repoURL": "https://rookerylabs.net/aviutl2/",
     "latest-version": "v1.0.1",
-    "popularity": 24,
-    "trend": 24,
+    "popularity": 49,
+    "trend": 50,
     "licenses": [
       {
         "type": "MIT",
@@ -77005,6 +77130,201 @@
           {
             "path": "{scriptsDir}/endy_MAD/歌詞ワード_endy.anm2",
             "XXH3_128": "46278cfe4e4aa7bfd9a5206fbaca18ea"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "endy.kuzushi",
+    "name": "endy 崩しパック",
+    "type": "スクリプト",
+    "summary": "グリッチ・VHS・ピクセルソートなど、映像を崩すエフェクト集",
+    "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-kuzushi.md",
+    "author": "endy",
+    "repoURL": "https://rookerylabs.net/aviutl2/",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "endy (rookerylabs)"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "エフェクト",
+      "加工",
+      "グリッチ",
+      "ノイズ",
+      "色収差",
+      "モザイク",
+      "ピクセルソート"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/endy.kuzushi_thumbnail.png",
+        "infoImg": [
+          "./image/endy.kuzushi_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "rookerylabs-lab",
+          "repo": "endy-aviutl2",
+          "pattern": "^endy-kuzushi-.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/README_endy_崩しパック.txt",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/RGBグロー_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/VHS_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/グリッチ_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/ピクセルソート_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/フラッシュ_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/モザイク_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/レンズ歪み_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/階調荒らし_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/砕け散る_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/色収差_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/波_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/endy_崩し/方向ブラー_endy.anm2",
+          "to": "{scriptsDir}/endy_崩し"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/README_endy_崩しパック.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/RGBグロー_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/VHS_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/ピクセルソート_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/フラッシュ_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/モザイク_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/レンズ歪み_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/階調荒らし_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/砕け散る_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/色収差_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/波_endy.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/endy_崩し/方向ブラー_endy.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2",
+            "XXH3_128": "8ae2fa7b894aa1146a1dae6f11ca30fb"
+          },
+          {
+            "path": "{scriptsDir}/endy_崩し/VHS_endy.anm2",
+            "XXH3_128": "4a9789391b73b322bce1f6625d096075"
           }
         ]
       }
