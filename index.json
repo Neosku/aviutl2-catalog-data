@@ -77143,7 +77143,7 @@
     "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-kuzushi.md",
     "author": "endy",
     "repoURL": "https://rookerylabs.net/aviutl2/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 2,
     "trend": 2,
     "licenses": [
@@ -77317,6 +77317,20 @@
       {
         "version": "v1.0.0",
         "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2",
+            "XXH3_128": "8ae2fa7b894aa1146a1dae6f11ca30fb"
+          },
+          {
+            "path": "{scriptsDir}/endy_崩し/VHS_endy.anm2",
+            "XXH3_128": "4a9789391b73b322bce1f6625d096075"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-25",
         "file": [
           {
             "path": "{scriptsDir}/endy_崩し/グリッチ_endy.anm2",
@@ -77744,7 +77758,7 @@
     "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-tsunagi.md",
     "author": "endy",
     "repoURL": "https://rookerylabs.net/aviutl2/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -77916,6 +77930,20 @@
             "XXH3_128": "e2b927b86ab57caf4601ee193f0f41a1"
           }
         ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_音のつなぎ/endy_Rewind.auf2",
+            "XXH3_128": "2f0cdf4084f0494f583714ff163de857"
+          },
+          {
+            "path": "{pluginsDir}/endy_音のつなぎ/endy_DJMix.auf2",
+            "XXH3_128": "e2b927b86ab57caf4601ee193f0f41a1"
+          }
+        ]
       }
     ]
   },
@@ -77927,7 +77955,7 @@
     "description": "https://raw.githubusercontent.com/rookerylabs-lab/endy-aviutl2/main/docs/catalog/endy-otozukuri.md",
     "author": "endy",
     "repoURL": "https://rookerylabs.net/aviutl2/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -78044,6 +78072,20 @@
       {
         "version": "v1.0.0",
         "release_date": "2026-12-18",
+        "file": [
+          {
+            "path": "{pluginsDir}/endy_音づくり/endy_Equalizer.auf2",
+            "XXH3_128": "1001df3bd109044882b0b23c371759cb"
+          },
+          {
+            "path": "{pluginsDir}/endy_音づくり/endy_Radio.auf2",
+            "XXH3_128": "3b623d7914c125a5a4d7006b8ecbcc5a"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-25",
         "file": [
           {
             "path": "{pluginsDir}/endy_音づくり/endy_Equalizer.auf2",
