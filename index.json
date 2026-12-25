@@ -78056,5 +78056,97 @@
         ]
       }
     ]
+  },
+  {
+    "id": "10ri3N.ColorGrading",
+    "name": "カラーグレーディング",
+    "type": "汎用プラグイン",
+    "summary": "ホイールやカーブ、ノードで動画の色を細かく調整できる専用画面",
+    "description": "https://raw.githubusercontent.com/10ri3N/ColorGrading/main/README.md",
+    "author": "10ri3N",
+    "repoURL": "https://github.com/10ri3N/ColorGrading",
+    "latest-version": "v1.7",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "10ri3N"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "色調整",
+      "エフェクト",
+      "UI"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/10ri3N.ColorGrading_thumbnail.png",
+        "infoImg": [
+          "./image/10ri3N.ColorGrading_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "10ri3N",
+          "repo": "ColorGrading",
+          "pattern": "^ColorGrading.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin",
+          "to": "{pluginsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/ColorGradePanel.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/カラーグレーディング.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.7",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{pluginsDir}/ColorGradePanel.aux2",
+            "XXH3_128": "b6f0d52c015f3d250653779d6c45a113"
+          },
+          {
+            "path": "{scriptsDir}/カラーグレーディング.anm2",
+            "XXH3_128": "0168af6611e8b347a2ee5bcc83b5c499"
+          }
+        ]
+      }
+    ]
   }
 ]
