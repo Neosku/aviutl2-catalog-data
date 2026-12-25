@@ -6932,6 +6932,11 @@
         },
         {
           "action": "copy",
+          "from": "{tmp}/Script/Basic_S/CHANGELOG.md",
+          "to": "{scriptsDir}/Basic_S"
+        },
+        {
+          "action": "copy",
           "from": "{tmp}/Script/Basic_S/LICENSE",
           "to": "{scriptsDir}/Basic_S"
         },
@@ -6962,6 +6967,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/Basic_S.lua"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Basic_S/CHANGELOG.md"
         },
         {
           "action": "delete",
