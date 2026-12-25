@@ -8564,5 +8564,181 @@
         }
       ]
     }
+  },
+  {
+    "id": "endy.kuzushi",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-kuzushi-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/endy_崩し/グリッチ_endy.anm2",
+            "Script/endy_崩し/VHS_endy.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/endy_崩し/グリッチ_endy.anm2",
+            "{scriptsDir}/endy_崩し/VHS_endy.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "endy.gamen",
+    "latest-version": "v1.0.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-gamen-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/endy_画面づくり/万華鏡_endy.anm2",
+            "Script/endy_画面づくり/無限ズーム_endy.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/endy_画面づくり/万華鏡_endy.anm2",
+            "{scriptsDir}/endy_画面づくり/無限ズーム_endy.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "endy.emo",
+    "latest-version": "v1.0.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-emo-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/endy_質感エモ/フィルムグラデ_endy.anm2",
+            "Script/endy_質感エモ/結露ガラス_endy.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/endy_質感エモ/フィルムグラデ_endy.anm2",
+            "{scriptsDir}/endy_質感エモ/結露ガラス_endy.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "endy.tsunagi",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-tsunagi-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/endy_音のつなぎ/endy_Rewind.auf2",
+            "Plugin/endy_音のつなぎ/endy_DJMix.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/endy_音のつなぎ/endy_Rewind.auf2",
+            "{pluginsDir}/endy_音のつなぎ/endy_DJMix.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "endy.otozukuri",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "rookerylabs-lab/endy-aviutl2",
+      "regex": "^endy-otozukuri-.*\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/endy_音づくり/endy_Equalizer.auf2",
+            "Plugin/endy_音づくり/endy_Radio.auf2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/endy_音づくり/endy_Equalizer.auf2",
+            "{pluginsDir}/endy_音づくり/endy_Radio.auf2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "10ri3N.ColorGrading",
+    "latest-version": "v1.7",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "10ri3N/ColorGrading",
+      "regex": "^ColorGrading.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/ColorGradePanel.aux2",
+            "Script/カラーグレーディング.anm2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/ColorGradePanel.aux2",
+            "{scriptsDir}/カラーグレーディング.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "10ri3N.TrackingTool",
+    "latest-version": "v1.4",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "10ri3N/TrackingTool",
+      "regex": "^TrackingTool.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/Tracking/@トラッキング.anm2",
+            "Script/Tracking/trk_core.lua",
+            "Script/Tracking/trk_host.lua"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/Tracking/@トラッキング.anm2",
+            "{scriptsDir}/Tracking/trk_core.lua",
+            "{scriptsDir}/Tracking/trk_host.lua"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Suzuke.AnisotropicKuwahara_Su",
+    "latest-version": "v1.0.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "Suzukeh/AnisotropicKuwahara_Su",
+      "regex": "^AnisotropicKuwahara_Su-v.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/油絵_Su.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/AnisotropicKuwahara_Su/油絵_Su.anm2"
+          ]
+        }
+      ]
+    }
   }
 ]
