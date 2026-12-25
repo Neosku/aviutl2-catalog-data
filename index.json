@@ -2639,7 +2639,7 @@
     "description": "./md/rigaya.QSVEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/QSVEnc",
-    "latest-version": "8.40",
+    "latest-version": "8.41",
     "popularity": 1002,
     "trend": 205,
     "licenses": [
@@ -3143,6 +3143,16 @@
           {
             "path": "{pluginsDir}/QSVEnc.auo2",
             "XXH3_128": "3d87020839a9dee978a55072d4e08ffd"
+          }
+        ]
+      },
+      {
+        "version": "8.41",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{pluginsDir}/QSVEnc.auo2",
+            "XXH3_128": "3d47cf18df6727b22b70775c3861ca13"
           }
         ]
       }
