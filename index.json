@@ -77099,5 +77099,93 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Suzuke.AnisotropicKuwahara_Su",
+    "name": "油絵_Su",
+    "type": "スクリプト",
+    "summary": "輪郭に沿った筆致の油絵加工(Anisotropic Kuwahara)",
+    "description": "https://raw.githubusercontent.com/Suzukeh/AnisotropicKuwahara_Su/main/README.md",
+    "author": "Suzuke",
+    "repoURL": "https://github.com/Suzukeh/AnisotropicKuwahara_Su",
+    "latest-version": "v1.0.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Suzuke"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "絵画",
+      "加工"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Suzuke.AnisotropicKuwahara_Su_thumbnail.png",
+        "infoImg": [
+          "./image/Suzuke.AnisotropicKuwahara_Su_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Suzukeh",
+          "repo": "AnisotropicKuwahara_Su",
+          "pattern": "^AnisotropicKuwahara_Su-v.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/油絵_Su.anm2",
+          "to": "{scriptsDir}/AnisotropicKuwahara_Su"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/AnisotropicKuwahara_Su/油絵_Su.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-21",
+        "file": [
+          {
+            "path": "{scriptsDir}/AnisotropicKuwahara_Su/油絵_Su.anm2",
+            "XXH3_128": "62ca2d09edd8806b31f7baeef92c1680"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-21",
+        "file": [
+          {
+            "path": "{scriptsDir}/AnisotropicKuwahara_Su/油絵_Su.anm2",
+            "XXH3_128": "3aee9b84180f7d3ed70d6433e209ad88"
+          }
+        ]
+      }
+    ]
   }
 ]
