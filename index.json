@@ -78148,5 +78148,89 @@
         ]
       }
     ]
+  },
+  {
+    "id": "10ri3N.TrackingTool",
+    "name": "トラッキングツール",
+    "type": "スクリプト",
+    "summary": "動画の中の点を追いかけて、文字や画像を追従させるスクリプト",
+    "description": "https://raw.githubusercontent.com/10ri3N/TrackingTool/main/README.md",
+    "author": "10ri3N",
+    "repoURL": "https://github.com/10ri3N/TrackingTool",
+    "latest-version": "v1.4",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "10ri3N"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "トラッキング",
+      "便利ツール",
+      "手ブレ補正"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/10ri3N.TrackingTool_thumbnail.gif"
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "10ri3N",
+          "repo": "TrackingTool",
+          "pattern": "^TrackingTool.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script",
+          "to": "{scriptsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/Tracking"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.4",
+        "release_date": "2026-12-24",
+        "file": [
+          {
+            "path": "{scriptsDir}/Tracking/@トラッキング.anm2",
+            "XXH3_128": "11da6f8ef7513c5f042f39a9a15ab5b9"
+          },
+          {
+            "path": "{scriptsDir}/Tracking/trk_core.lua",
+            "XXH3_128": "541da091fdfb6ca0b12c845c1ecc7b5a"
+          },
+          {
+            "path": "{scriptsDir}/Tracking/trk_host.lua",
+            "XXH3_128": "81f425d81a8070ee64dd6320f2ede29e"
+          }
+        ]
+      }
+    ]
   }
 ]
