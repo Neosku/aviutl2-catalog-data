@@ -78117,7 +78117,7 @@
     "description": "https://raw.githubusercontent.com/10ri3N/ColorGrading/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/ColorGrading",
-    "latest-version": "v1.7",
+    "latest-version": "v1.8",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -78198,6 +78198,20 @@
             "XXH3_128": "0168af6611e8b347a2ee5bcc83b5c499"
           }
         ]
+      },
+      {
+        "version": "v1.8",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{pluginsDir}/ColorGradePanel.aux2",
+            "XXH3_128": "6f8509bee2588c0ae8f99ce943f032f8"
+          },
+          {
+            "path": "{scriptsDir}/カラーグレーディング.anm2",
+            "XXH3_128": "d7cd9f46a1ea9fe245709c2330dd8c05"
+          }
+        ]
       }
     ]
   },
@@ -78209,7 +78223,7 @@
     "description": "https://raw.githubusercontent.com/10ri3N/TrackingTool/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/TrackingTool",
-    "latest-version": "v1.4",
+    "latest-version": "v1.4.1",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -78280,6 +78294,24 @@
           {
             "path": "{scriptsDir}/Tracking/trk_host.lua",
             "XXH3_128": "81f425d81a8070ee64dd6320f2ede29e"
+          }
+        ]
+      },
+      {
+        "version": "v1.4.1",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/Tracking/@トラッキング.anm2",
+            "XXH3_128": "a2f18fe98bcea625c3ea8810ca082956"
+          },
+          {
+            "path": "{scriptsDir}/Tracking/trk_core.lua",
+            "XXH3_128": "541da091fdfb6ca0b12c845c1ecc7b5a"
+          },
+          {
+            "path": "{scriptsDir}/Tracking/trk_host.lua",
+            "XXH3_128": "12c46f4d52594ed394a0242d568bc17e"
           }
         ]
       }
