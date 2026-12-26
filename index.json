@@ -38215,7 +38215,7 @@
     "description": "./md/VRAMWIZ.VW_Media_Input.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/VW_Media_Input/",
-    "latest-version": "v1.0.5",
+    "latest-version": "v1.0.6",
     "popularity": 2929,
     "trend": 593,
     "licenses": [
@@ -38367,6 +38367,16 @@
           {
             "path": "{pluginsDir}/VW_Media_Input/VW_Media_Input.aui2",
             "XXH3_128": "b1e60d07d8347c511ea7345c96c24f9d"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.6",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{pluginsDir}/VW_Media_Input/VW_Media_Input.aui2",
+            "XXH3_128": "44d064714a8bea81f31824aaef69d789"
           }
         ]
       }
