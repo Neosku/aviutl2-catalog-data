@@ -7,7 +7,7 @@
     "description": "./md/Kenkun.AviUtlExEdit2.md",
     "author": "ＫＥＮくん",
     "repoURL": "https://spring-fragrance.mints.ne.jp/aviutl/",
-    "latest-version": "v2.1.23",
+    "latest-version": "v2.1.24",
     "popularity": 47578,
     "trend": 5409,
     "licenses": [
@@ -30,7 +30,7 @@
     ],
     "installer": {
       "source": {
-        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.23_setup.exe"
+        "direct": "https://spring-fragrance.mints.ne.jp/aviutl/AviUtl2_v2.1.24_setup.exe"
       },
       "install": [
         {
@@ -1087,6 +1087,16 @@
           {
             "path": "{appDir}/aviutl2.exe",
             "XXH3_128": "98157b7dadcc788d29abaa2147e2fa0c"
+          }
+        ]
+      },
+      {
+        "version": "v2.1.24",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{appDir}/aviutl2.exe",
+            "XXH3_128": "1846669aab2130e87c1bfd80f1cf1719"
           }
         ]
       }
@@ -78388,8 +78398,8 @@
       }
     ],
     "tags": [
-      "シャドウ",
-      "トゥーンレンダリング",
+      "影",
+      "ライティング",
       "セルシェーディング"
     ],
     "dependencies": [],
