@@ -78404,5 +78404,102 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nctype.CelShadow",
+    "name": "CelShadow",
+    "type": "スクリプト",
+    "summary": "立ち絵にアニメ風シャドウをつけるスクリプト",
+    "description": "https://raw.githubusercontent.com/nctype/aviutl2_script_CelShadow/refs/heads/main/README.md",
+    "author": "nctype",
+    "repoURL": "https://github.com/nctype/aviutl2_script_CelShadow",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "nctype"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "影",
+      "ライティング",
+      "セルシェーディング"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/nctype.CelShadow_thumbnail.gif",
+        "infoImg": [
+          "./image/nctype.CelShadow_1.gif"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "nctype",
+          "repo": "aviutl2_script_CelShadow",
+          "pattern": "^CelShadow_v\\d+\\.\\d+\\.\\d+\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/CelShadow.anm2",
+          "to": "{scriptsDir}"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Language/English.CelShadow.aul2",
+          "to": "{dataDir}/Language"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Language/简体中文.CelShadow.aul2",
+          "to": "{dataDir}/Language"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/CelShadow.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Language/English.CelShadow.aul2"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/Language/简体中文.CelShadow.aul2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-25",
+        "file": [
+          {
+            "path": "{scriptsDir}/CelShadow.anm2",
+            "XXH3_128": "c6b3daaff59d56899ffb15816cfadbbe"
+          }
+        ]
+      }
+    ]
   }
 ]
