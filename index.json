@@ -1835,7 +1835,7 @@
     "description": "./md/rigaya.x265guiEx.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/x265guiEx",
-    "latest-version": "5.12",
+    "latest-version": "5.13",
     "popularity": 8240,
     "trend": 341,
     "licenses": [
@@ -2055,6 +2055,16 @@
           {
             "path": "{pluginsDir}/x265guiEx.auo2",
             "XXH3_128": "e9875d9dcda3cc91f3384f656b4fd250"
+          }
+        ]
+      },
+      {
+        "version": "5.13",
+        "release_date": "2026-12-27",
+        "file": [
+          {
+            "path": "{pluginsDir}/x265guiEx.auo2",
+            "XXH3_128": "40a3ac053ee1f952397e7fcce6f47241"
           }
         ]
       }
@@ -69151,7 +69161,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Morphing/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Morphing/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 183,
     "trend": 47,
     "licenses": [
@@ -69213,6 +69223,16 @@
           {
             "path": "{pluginsDir}/SYNC_Morphing/SYNC_Morphing.auf2",
             "XXH3_128": "ef7ac8d9c276da522582ce6ceb29dbe4"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-27",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Morphing/SYNC_Morphing.auf2",
+            "XXH3_128": "c4f3b9d8e92dd4f6e70afaaff47b479d"
           }
         ]
       }
