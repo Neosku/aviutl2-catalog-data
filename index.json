@@ -78621,5 +78621,76 @@
         ]
       }
     ]
+  },
+  {
+    "id": "kotobukipopp.TimeBasedEasingFor2",
+    "name": "時間指定イージングFor2",
+    "type": "スクリプト",
+    "summary": "動きにかける時間を直接指定できるトラックバータイプのスクリプトです。",
+    "description": "./md/kotobukipopp.TimeBasedEasingFor2.md",
+    "author": "ことぶき",
+    "repoURL": "https://www.nicovideo.jp/watch/sm47187223",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "不明",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": ""
+      }
+    ],
+    "niconiCommonsId": "sm47187223",
+    "tags": [
+      "トラックバー"
+    ],
+    "dependencies": [],
+    "images": [],
+    "installer": {
+      "source": {
+        "direct": "https://github.com/kotobukiPoPP/Aviutl2-Easing-For2/raw/refs/heads/main/%E6%99%82%E9%96%93%E6%8C%87%E5%AE%9A%E3%82%A4%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0For2.au2pkg.zip"
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/時間指定イージングFor2/@時間指定イージングFor2.tra2",
+          "to": "{scriptsDir}/ことぶき"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/時間指定イージングFor2/EasingList.lua",
+          "to": "{scriptsDir}/ことぶき"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ことぶき/@時間指定イージングFor2.tra2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ことぶき/EasingList.lua"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2026-12-20",
+        "file": [
+          {
+            "path": "{scriptsDir}/ことぶき/@時間指定イージングFor2.tra2",
+            "XXH3_128": "f5e9fae3f3debf937e16a204a74414bd"
+          }
+        ]
+      }
+    ]
   }
 ]

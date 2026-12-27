@@ -1,0 +1,1 @@
+[ニコニコ動画](https://www.nicovideo.jp/watch/sm47187223)を参照してください。
