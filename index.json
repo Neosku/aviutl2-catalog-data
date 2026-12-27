@@ -3383,7 +3383,7 @@
     "description": "./md/rigaya.VCEEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/VCEEnc",
-    "latest-version": "9.25",
+    "latest-version": "9.26",
     "popularity": 886,
     "trend": 200,
     "licenses": [
@@ -3731,6 +3731,16 @@
           {
             "path": "{pluginsDir}/VCEEnc.auo2",
             "XXH3_128": "7e8844ce902b035a0da094b2156cc1db"
+          }
+        ]
+      },
+      {
+        "version": "9.26",
+        "release_date": "2026-12-27",
+        "file": [
+          {
+            "path": "{pluginsDir}/VCEEnc.auo2",
+            "XXH3_128": "e9e0f25c619e6e9fe0fc34e32097b820"
           }
         ]
       }
