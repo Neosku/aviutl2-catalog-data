@@ -78843,5 +78843,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "teruyoshii.TextPath_Te",
+    "name": "TextPath_Te",
+    "type": "汎用プラグイン",
+    "summary": "筆画分解や描き進みアニメーションなどが作れる汎用プラグイン",
+    "description": "https://raw.githubusercontent.com/teruyoshii/AviUtl2_TextPath_Te/refs/heads/main/README.md",
+    "author": "てるよし",
+    "repoURL": "https://github.com/teruyoshii/AviUtl2_TextPath_Te",
+    "latest-version": "v1.3",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "MIT License\n\nCopyright (c) 2026 teruyoshi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n--------------------------------------------------------------------------------\nTextPath_TeStrokes.txt is not covered by the license above.\nSee KanjiVG_LICENSE.txt.\n\nThis software uses the AviUtl ExEdit2 Plugin SDK (MIT License),\nCopyright (c) 2025 Kenkun."
+      }
+    ],
+    "tags": [
+      "パーツ分解",
+      "文字"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/teruyoshii.TextPath_Te_thumbnail.webp",
+        "infoImg": [
+          "./image/teruyoshii.TextPath_Te_1.webp"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "teruyoshii",
+          "repo": "AviUtl2_TextPath_Te",
+          "pattern": "^TextPath_Te.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/KanjiVG_LICENSE.txt",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/LICENSE",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/README.md",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/TextPath_Te.aux2",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/TextPath_TeStrokes.txt",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/TextPath_Te/輪郭パス.anm2",
+          "to": "{scriptsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/TextPath_Te/輪郭パス展開.obj2",
+          "to": "{scriptsDir}/TextPath_Te"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/KanjiVG_LICENSE.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/LICENSE"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/README.md"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/TextPath_Te.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/TextPath_TeStrokes.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/TextPath_Te/輪郭パス.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/TextPath_Te/輪郭パス展開.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.3",
+        "release_date": "2026-11-19",
+        "file": [
+          {
+            "path": "{scriptsDir}/TextPath_Te/輪郭パス.anm2",
+            "XXH3_128": "6ccd37a3b6a2d46f6ee4048f6b670c1c"
+          }
+        ]
+      }
+    ]
   }
 ]
