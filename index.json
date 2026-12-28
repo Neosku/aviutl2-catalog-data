@@ -78955,6 +78955,10 @@
         {
           "action": "delete",
           "path": "{scriptsDir}/TextPath_Te/輪郭パス展開.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/TextPath_Te.ini"
         }
       ]
     },
