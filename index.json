@@ -78286,7 +78286,7 @@
     "description": "https://raw.githubusercontent.com/10ri3N/ColorGrading/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/ColorGrading",
-    "latest-version": "v1.8",
+    "latest-version": "v1.9",
     "popularity": 38,
     "trend": 41,
     "licenses": [
@@ -78379,6 +78379,20 @@
           {
             "path": "{scriptsDir}/カラーグレーディング.anm2",
             "XXH3_128": "d7cd9f46a1ea9fe245709c2330dd8c05"
+          }
+        ]
+      },
+      {
+        "version": "v1.9",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/ColorGradePanel.aux2",
+            "XXH3_128": "d1ab4470e94aeff22402ca2a00ebd868"
+          },
+          {
+            "path": "{scriptsDir}/カラーグレーディング.anm2",
+            "XXH3_128": "538b12517de93ca0342afb00fb1e21fa"
           }
         ]
       }
