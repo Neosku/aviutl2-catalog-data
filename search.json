@@ -663,7 +663,7 @@
   },
   {
     "id": "sigma-axis.GroundShadow2_S",
-    "latest-version": "v1.40",
+    "latest-version": "v1.42",
     "checkType": {
       "type": "GitHub",
       "repo": "sigma-axis/aviutl2_script_GroundShadow2_S",
@@ -6779,7 +6779,7 @@
   },
   {
     "id": "VRAMWIZ.SYNC_DrawMarker",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "checkType": {
       "type": "GitHub",
       "repo": "vramwiz/SYNC_DrawMarker",
@@ -7201,7 +7201,7 @@
   },
   {
     "id": "VRAMWIZ.SYNC_Calendar",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "checkType": {
       "type": "GitHub",
       "repo": "vramwiz/SYNC_Calendar",
@@ -8677,7 +8677,7 @@
   },
   {
     "id": "10ri3N.ColorGrading",
-    "latest-version": "v1.8",
+    "latest-version": "v1.9",
     "checkType": {
       "type": "GitHub",
       "repo": "10ri3N/ColorGrading",
@@ -8736,6 +8736,92 @@
           ],
           "recordPaths": [
             "{scriptsDir}/AnisotropicKuwahara_Su/油絵_Su.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "nctype.CelShadow",
+    "latest-version": "v1.0.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "nctype/aviutl2_script_CelShadow",
+      "regex": "^CelShadow_v\\d+\\.\\d+\\.\\d+\\.au2pkg\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/CelShadow.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/CelShadow.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Suzuke.LensFlare_Su",
+    "latest-version": "v1.1.0",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "Suzukeh/LensFlare_Su",
+      "regex": "^LensFlare_Su-v.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/LensFlare_Su.anm2",
+            "Script/LensFlareObj_Su.obj2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/LensFlare_Su/LensFlare_Su.anm2",
+            "{scriptsDir}/LensFlare_Su/LensFlareObj_Su.obj2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "teruyoshii.TextPath_Te",
+    "latest-version": "v1.3",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "teruyoshii/AviUtl2_TextPath_Te",
+      "regex": "^TextPath_Te.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Script/TextPath_Te/輪郭パス.anm2"
+          ],
+          "recordPaths": [
+            "{scriptsDir}/TextPath_Te/輪郭パス.anm2"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "Suzuke.SettingPanel_Su",
+    "latest-version": "v0.1.1",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "Suzukeh/SettingPanel_Su",
+      "regex": "^SettingPanel_Su-v.*\\.zip$",
+      "hash-calc": [
+        {
+          "extract": "zip",
+          "paths": [
+            "Plugin/SettingPanel_Su/SettingPanel_Su.aux2",
+            "Script/Suzuke/SettingPanelObj_Su.obj2",
+            "Script/Suzuke/SettingPanel_Su.anm2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2",
+            "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2",
+            "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2"
           ]
         }
       ]

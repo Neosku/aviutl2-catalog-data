@@ -9312,7 +9312,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_GroundShadow2_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S",
-    "latest-version": "v1.40",
+    "latest-version": "v1.42",
     "popularity": 3536,
     "trend": 129,
     "licenses": [
@@ -9515,6 +9515,26 @@
           {
             "path": "{scriptsDir}/GroundShadow2_S.anm2",
             "XXH3_128": "032abe16e9db7c23e4940761cac64ce5"
+          }
+        ]
+      },
+      {
+        "version": "v1.41",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/GroundShadow2_S.anm2",
+            "XXH3_128": "2855bf96d91513165f59751c25a9fa0f"
+          }
+        ]
+      },
+      {
+        "version": "v1.42",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/GroundShadow2_S.anm2",
+            "XXH3_128": "2392da9f0c43d038490f1f45f914e81a"
           }
         ]
       }
@@ -12229,7 +12249,8 @@
     ],
     "tags": [
       "色調整",
-      "エフェクト"
+      "エフェクト",
+      "LUT"
     ],
     "dependencies": [],
     "images": [
@@ -24642,15 +24663,23 @@
           "action": "extract"
         },
         {
+          "action": "delete",
+          "path": "{scriptsDir}/二値化.anm2"
+        },
+        {
           "action": "copy",
           "from": "{tmp}/二値化_250728/二値化.anm2",
-          "to": "{scriptsDir}"
+          "to": "{scriptsDir}/ngw"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
           "path": "{scriptsDir}/二値化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ngw/二値化.anm2"
         }
       ]
     },
@@ -24660,7 +24689,7 @@
         "release_date": "2025-07-28",
         "file": [
           {
-            "path": "{scriptsDir}/二値化.anm2",
+            "path": "{scriptsDir}/ngw/二値化.anm2",
             "XXH3_128": "3adb21afee23fba9132f3bd2f53fba41"
           }
         ]
@@ -69320,7 +69349,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_DrawMarker/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_DrawMarker/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 133,
     "trend": 37,
     "licenses": [
@@ -69382,6 +69411,16 @@
           {
             "path": "{pluginsDir}/SYNC_DrawMarker/SYNC_DrawMarker.aux2",
             "XXH3_128": "b9820aeb63e4cd7e76e418fa4446f640"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_DrawMarker/SYNC_DrawMarker.aux2",
+            "XXH3_128": "c911096ab18469a020c853a9046e5074"
           }
         ]
       }
@@ -71359,7 +71398,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Calendar/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Calendar/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 55,
     "trend": 11,
     "licenses": [
@@ -71420,6 +71459,16 @@
           {
             "path": "{pluginsDir}/SYNC_Calendar/SYNC_Calendar.auf2",
             "XXH3_128": "c5d0f11cd4df2bc79cc612f8e4fb124c"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Calendar/SYNC_Calendar.auf2",
+            "XXH3_128": "b6e8b23a427651ba583ddcad78eb9d1f"
           }
         ]
       }
@@ -78237,7 +78286,7 @@
     "description": "https://raw.githubusercontent.com/10ri3N/ColorGrading/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/ColorGrading",
-    "latest-version": "v1.8",
+    "latest-version": "v1.9",
     "popularity": 38,
     "trend": 41,
     "licenses": [
@@ -78330,6 +78379,20 @@
           {
             "path": "{scriptsDir}/カラーグレーディング.anm2",
             "XXH3_128": "d7cd9f46a1ea9fe245709c2330dd8c05"
+          }
+        ]
+      },
+      {
+        "version": "v1.9",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/ColorGradePanel.aux2",
+            "XXH3_128": "d1ab4470e94aeff22402ca2a00ebd868"
+          },
+          {
+            "path": "{scriptsDir}/カラーグレーディング.anm2",
+            "XXH3_128": "538b12517de93ca0342afb00fb1e21fa"
           }
         ]
       }
@@ -78617,6 +78680,416 @@
           {
             "path": "{scriptsDir}/CelShadow.anm2",
             "XXH3_128": "c6b3daaff59d56899ffb15816cfadbbe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Suzuke.LensFlare_Su",
+    "name": "LensFlare_Su",
+    "type": "スクリプト",
+    "summary": "ちょっと機能が増えたレンズフレア",
+    "description": "https://raw.githubusercontent.com/Suzukeh/LensFlare_Su/main/README.md",
+    "author": "Suzuke",
+    "repoURL": "https://github.com/Suzukeh/LensFlare_Su",
+    "latest-version": "v1.1.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Suzuke"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "レンズフレア",
+      "レンズ"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Suzuke.LensFlare_Su_thumbnail.png",
+        "infoImg": [
+          "./image/Suzuke.LensFlare_Su_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Suzukeh",
+          "repo": "LensFlare_Su",
+          "pattern": "^LensFlare_Su-v.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/LensFlare_Su.anm2",
+          "to": "{scriptsDir}/LensFlare_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/LensFlareObj_Su.obj2",
+          "to": "{scriptsDir}/LensFlare_Su"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/LensFlare_Su/LensFlare_Su.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/LensFlare_Su/LensFlareObj_Su.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.1.0",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/LensFlare_Su/LensFlare_Su.anm2",
+            "XXH3_128": "89c26845c9222a39b0c90ab6acfd377b"
+          },
+          {
+            "path": "{scriptsDir}/LensFlare_Su/LensFlareObj_Su.obj2",
+            "XXH3_128": "815a7fff764077cb6c48cefbcadaac96"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ngw.delayani",
+    "name": "DelayAni",
+    "type": "スクリプト",
+    "summary": "Delay個別の簡易的な代替",
+    "description": "./md/ngw.delayani.md",
+    "author": "ngw",
+    "repoURL": "https://booth.pm/ja/items/7234904",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "不明",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": ""
+      }
+    ],
+    "tags": [
+      "ディレイ"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/ngw.delayani_thumbnail.png",
+        "infoImg": [
+          "./image/ngw.delayani_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "booth": "https://booth.pm/downloadables/7255416"
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/DelayAni_250728/DelayAni.anm2",
+          "to": "{scriptsDir}/ngw"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ngw/DelayAni.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2025-07-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/ngw/DelayAni.anm2",
+            "XXH3_128": "77c0265cb6a0e32362cb7d73d4199ac7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "teruyoshii.TextPath_Te",
+    "name": "TextPath_Te",
+    "type": "汎用プラグイン",
+    "summary": "筆画分解や描き進みアニメーションなどが作れる汎用プラグイン",
+    "description": "https://raw.githubusercontent.com/teruyoshii/AviUtl2_TextPath_Te/refs/heads/main/README.md",
+    "author": "てるよし",
+    "repoURL": "https://github.com/teruyoshii/AviUtl2_TextPath_Te",
+    "latest-version": "v1.3",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": "MIT License\n\nCopyright (c) 2026 teruyoshi\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n--------------------------------------------------------------------------------\nTextPath_TeStrokes.txt is not covered by the license above.\nSee KanjiVG_LICENSE.txt.\n\nThis software uses the AviUtl ExEdit2 Plugin SDK (MIT License),\nCopyright (c) 2025 Kenkun."
+      }
+    ],
+    "tags": [
+      "パーツ分解",
+      "文字"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/teruyoshii.TextPath_Te_thumbnail.webp",
+        "infoImg": [
+          "./image/teruyoshii.TextPath_Te_1.webp"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "teruyoshii",
+          "repo": "AviUtl2_TextPath_Te",
+          "pattern": "^TextPath_Te.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/KanjiVG_LICENSE.txt",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/LICENSE",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/README.md",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/TextPath_Te.aux2",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/TextPath_Te/TextPath_TeStrokes.txt",
+          "to": "{pluginsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/TextPath_Te/輪郭パス.anm2",
+          "to": "{scriptsDir}/TextPath_Te"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/TextPath_Te/輪郭パス展開.obj2",
+          "to": "{scriptsDir}/TextPath_Te"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/KanjiVG_LICENSE.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/LICENSE"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/README.md"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/TextPath_Te.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/TextPath_Te/TextPath_TeStrokes.txt"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/TextPath_Te/輪郭パス.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/TextPath_Te/輪郭パス展開.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{dataDir}/TextPath_Te.ini"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.3",
+        "release_date": "2026-11-19",
+        "file": [
+          {
+            "path": "{scriptsDir}/TextPath_Te/輪郭パス.anm2",
+            "XXH3_128": "6ccd37a3b6a2d46f6ee4048f6b670c1c"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Suzuke.SettingPanel_Su",
+    "name": "SettingPanel_Su",
+    "type": "スクリプト",
+    "summary": "オブジェクトの基本設定とフィルタ効果の値をUI風に描画",
+    "description": "https://raw.githubusercontent.com/Suzukeh/SettingPanel_Su/main/README.md",
+    "author": "Suzuke",
+    "repoURL": "https://github.com/Suzukeh/SettingPanel_Su",
+    "latest-version": "v0.1.1",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Suzuke"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "UI"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "infoImg": [
+          "./image/Suzuke.SettingPanel_Su_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Suzukeh",
+          "repo": "SettingPanel_Su",
+          "pattern": "^SettingPanel_Su-v.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/SettingPanel_Su/SettingPanel_Su.aux2",
+          "to": "{pluginsDir}/SettingPanel_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Suzuke/SettingPanelObj_Su.obj2",
+          "to": "{scriptsDir}/SettingPanel_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Suzuke/SettingPanel_Su.anm2",
+          "to": "{scriptsDir}/SettingPanel_Su"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.1.0",
+        "release_date": "2026-12-27",
+        "file": [
+          {
+            "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2",
+            "XXH3_128": "53a7186e46f778dcae6d41800f463fdc"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2",
+            "XXH3_128": "10702136abe3f2e0fd4da54fc3ced29c"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2",
+            "XXH3_128": "d192042cdd5989df8c100f8e199b25cc"
+          }
+        ]
+      },
+      {
+        "version": "v0.1.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2",
+            "XXH3_128": "f1cf0915cbc3c634c32dfcc9835c219b"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2",
+            "XXH3_128": "e1827eda1e19fefd0f0a4985041a9bfe"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2",
+            "XXH3_128": "086112760757a02f26d47a1f6dadde86"
           }
         ]
       }
