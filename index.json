@@ -78974,5 +78974,107 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Suzuke.SettingPanel_Su",
+    "name": "SettingPanel_Su",
+    "type": "スクリプト",
+    "summary": "オブジェクトの基本設定とフィルタ効果の値をUI風に描画",
+    "description": "https://raw.githubusercontent.com/Suzukeh/SettingPanel_Su/main/README.md",
+    "author": "Suzuke",
+    "repoURL": "https://github.com/Suzukeh/SettingPanel_Su",
+    "latest-version": "v0.1.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Suzuke"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "UI"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "infoImg": [
+          "./image/Suzuke.SettingPanel_Su_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Suzukeh",
+          "repo": "SettingPanel_Su",
+          "pattern": "^SettingPanel_Su-v.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Plugin/SettingPanel_Su/SettingPanel_Su.aux2",
+          "to": "{pluginsDir}/SettingPanel_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Suzuke/SettingPanelObj_Su.obj2",
+          "to": "{scriptsDir}/SettingPanel_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/Suzuke/SettingPanel_Su.anm2",
+          "to": "{scriptsDir}/SettingPanel_Su"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v0.1.0",
+        "release_date": "2026-12-27",
+        "file": [
+          {
+            "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2",
+            "XXH3_128": "53a7186e46f778dcae6d41800f463fdc"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2",
+            "XXH3_128": "10702136abe3f2e0fd4da54fc3ced29c"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2",
+            "XXH3_128": "d192042cdd5989df8c100f8e199b25cc"
+          }
+        ]
+      }
+    ]
   }
 ]
