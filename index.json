@@ -79108,10 +79108,15 @@
     "trend": 0,
     "licenses": [
       {
-        "type": "不明",
-        "isCustom": true,
-        "copyrights": [],
-        "licenseBody": ""
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "ことぶき"
+          }
+        ],
+        "licenseBody": null
       }
     ],
     "niconiCommonsId": "sm47187223",
