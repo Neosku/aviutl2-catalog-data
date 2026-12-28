@@ -79170,5 +79170,71 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Ruby.PitchFix",
+    "name": "倍速ピッチ補正 (PitchFix)",
+    "type": "フィルタプラグイン",
+    "summary": "AviUtl2用リアルタイム音声ピッチ補正フィルタ（WSOLA方式）",
+    "description": "./md/Ruby.PitchFix.md",
+    "author": "Ruby",
+    "repoURL": "https://drive.google.com/drive/folders/1tJWN5txuM7hf8MHFNIRI3_1c2Ro0vDlg",
+    "latest-version": "v1.0.6",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Ruby"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "音声",
+      "加工"
+    ],
+    "dependencies": [],
+    "images": [],
+    "installer": {
+      "source": {
+        "GoogleDrive": {
+          "id": "1YKCUU8fNa97UMz7lxJLeeBPVdOWRpr4T"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/aviutl2_pitch_fix.auf2",
+          "to": "{pluginsDir}"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{pluginsDir}/aviutl2_pitch_fix.auf2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.6",
+        "release_date": "2026-12-29",
+        "file": [
+          {
+            "path": "{pluginsDir}/aviutl2_pitch_fix.auf2",
+            "XXH3_128": "137f060b8aa080720c962588ea68922c"
+          }
+        ]
+      }
+    ]
   }
 ]
