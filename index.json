@@ -78983,7 +78983,7 @@
     "description": "https://raw.githubusercontent.com/Suzukeh/SettingPanel_Su/main/README.md",
     "author": "Suzuke",
     "repoURL": "https://github.com/Suzukeh/SettingPanel_Su",
-    "latest-version": "v0.1.0",
+    "latest-version": "v0.1.1",
     "popularity": 0,
     "trend": 0,
     "licenses": [
@@ -79072,6 +79072,24 @@
           {
             "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2",
             "XXH3_128": "d192042cdd5989df8c100f8e199b25cc"
+          }
+        ]
+      },
+      {
+        "version": "v0.1.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SettingPanel_Su/SettingPanel_Su.aux2",
+            "XXH3_128": "f1cf0915cbc3c634c32dfcc9835c219b"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanelObj_Su.obj2",
+            "XXH3_128": "e1827eda1e19fefd0f0a4985041a9bfe"
+          },
+          {
+            "path": "{scriptsDir}/SettingPanel_Su/SettingPanel_Su.anm2",
+            "XXH3_128": "086112760757a02f26d47a1f6dadde86"
           }
         ]
       }
