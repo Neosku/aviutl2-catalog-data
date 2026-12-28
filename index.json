@@ -9302,7 +9302,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_script_GroundShadow2_S/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S",
-    "latest-version": "v1.40",
+    "latest-version": "v1.42",
     "popularity": 3525,
     "trend": 131,
     "licenses": [
@@ -9505,6 +9505,26 @@
           {
             "path": "{scriptsDir}/GroundShadow2_S.anm2",
             "XXH3_128": "032abe16e9db7c23e4940761cac64ce5"
+          }
+        ]
+      },
+      {
+        "version": "v1.41",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/GroundShadow2_S.anm2",
+            "XXH3_128": "2855bf96d91513165f59751c25a9fa0f"
+          }
+        ]
+      },
+      {
+        "version": "v1.42",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/GroundShadow2_S.anm2",
+            "XXH3_128": "2392da9f0c43d038490f1f45f914e81a"
           }
         ]
       }
@@ -12219,7 +12239,8 @@
     ],
     "tags": [
       "色調整",
-      "エフェクト"
+      "エフェクト",
+      "LUT"
     ],
     "dependencies": [],
     "images": [
@@ -24632,15 +24653,23 @@
           "action": "extract"
         },
         {
+          "action": "delete",
+          "path": "{scriptsDir}/二値化.anm2"
+        },
+        {
           "action": "copy",
           "from": "{tmp}/二値化_250728/二値化.anm2",
-          "to": "{scriptsDir}"
+          "to": "{scriptsDir}/ngw"
         }
       ],
       "uninstall": [
         {
           "action": "delete",
           "path": "{scriptsDir}/二値化.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ngw/二値化.anm2"
         }
       ]
     },
@@ -24650,7 +24679,7 @@
         "release_date": "2025-07-28",
         "file": [
           {
-            "path": "{scriptsDir}/二値化.anm2",
+            "path": "{scriptsDir}/ngw/二値化.anm2",
             "XXH3_128": "3adb21afee23fba9132f3bd2f53fba41"
           }
         ]
@@ -69300,7 +69329,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_DrawMarker/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_DrawMarker/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 134,
     "trend": 40,
     "licenses": [
@@ -69362,6 +69391,16 @@
           {
             "path": "{pluginsDir}/SYNC_DrawMarker/SYNC_DrawMarker.aux2",
             "XXH3_128": "b9820aeb63e4cd7e76e418fa4446f640"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_DrawMarker/SYNC_DrawMarker.aux2",
+            "XXH3_128": "c911096ab18469a020c853a9046e5074"
           }
         ]
       }
@@ -71339,7 +71378,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_Calendar/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_Calendar/",
-    "latest-version": "v1.0.0",
+    "latest-version": "v1.0.1",
     "popularity": 55,
     "trend": 13,
     "licenses": [
@@ -71400,6 +71439,16 @@
           {
             "path": "{pluginsDir}/SYNC_Calendar/SYNC_Calendar.auf2",
             "XXH3_128": "c5d0f11cd4df2bc79cc612f8e4fb124c"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.1",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_Calendar/SYNC_Calendar.auf2",
+            "XXH3_128": "b6e8b23a427651ba583ddcad78eb9d1f"
           }
         ]
       }
@@ -78217,9 +78266,9 @@
     "description": "https://raw.githubusercontent.com/10ri3N/ColorGrading/main/README.md",
     "author": "10ri3N",
     "repoURL": "https://github.com/10ri3N/ColorGrading",
-    "latest-version": "v1.8",
-    "popularity": 18,
-    "trend": 20,
+    "latest-version": "v1.9",
+    "popularity": 38,
+    "trend": 41,
     "licenses": [
       {
         "type": "MIT",
@@ -78310,6 +78359,20 @@
           {
             "path": "{scriptsDir}/カラーグレーディング.anm2",
             "XXH3_128": "d7cd9f46a1ea9fe245709c2330dd8c05"
+          }
+        ]
+      },
+      {
+        "version": "v1.9",
+        "release_date": "2026-12-28",
+        "file": [
+          {
+            "path": "{pluginsDir}/ColorGradePanel.aux2",
+            "XXH3_128": "d1ab4470e94aeff22402ca2a00ebd868"
+          },
+          {
+            "path": "{scriptsDir}/カラーグレーディング.anm2",
+            "XXH3_128": "538b12517de93ca0342afb00fb1e21fa"
           }
         ]
       }
@@ -78597,6 +78660,165 @@
           {
             "path": "{scriptsDir}/CelShadow.anm2",
             "XXH3_128": "c6b3daaff59d56899ffb15816cfadbbe"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Suzuke.LensFlare_Su",
+    "name": "LensFlare_Su",
+    "type": "スクリプト",
+    "summary": "ちょっと機能が増えたレンズフレア",
+    "description": "https://raw.githubusercontent.com/Suzukeh/LensFlare_Su/main/README.md",
+    "author": "Suzuke",
+    "repoURL": "https://github.com/Suzukeh/LensFlare_Su",
+    "latest-version": "v1.1.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Suzuke"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "レンズフレア",
+      "レンズ"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Suzuke.LensFlare_Su_thumbnail.png",
+        "infoImg": [
+          "./image/Suzuke.LensFlare_Su_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "Suzukeh",
+          "repo": "LensFlare_Su",
+          "pattern": "^LensFlare_Su-v.*\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/LensFlare_Su.anm2",
+          "to": "{scriptsDir}/LensFlare_Su"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/LensFlareObj_Su.obj2",
+          "to": "{scriptsDir}/LensFlare_Su"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/LensFlare_Su/LensFlare_Su.anm2"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/LensFlare_Su/LensFlareObj_Su.obj2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.1.0",
+        "release_date": "2026-12-26",
+        "file": [
+          {
+            "path": "{scriptsDir}/LensFlare_Su/LensFlare_Su.anm2",
+            "XXH3_128": "89c26845c9222a39b0c90ab6acfd377b"
+          },
+          {
+            "path": "{scriptsDir}/LensFlare_Su/LensFlareObj_Su.obj2",
+            "XXH3_128": "815a7fff764077cb6c48cefbcadaac96"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ngw.delayani",
+    "name": "DelayAni",
+    "type": "スクリプト",
+    "summary": "Delay個別の簡易的な代替",
+    "description": "./md/ngw.delayani.md",
+    "author": "ngw",
+    "repoURL": "https://booth.pm/ja/items/7234904",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "不明",
+        "isCustom": true,
+        "copyrights": [],
+        "licenseBody": ""
+      }
+    ],
+    "tags": [
+      "ディレイ"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/ngw.delayani_thumbnail.png",
+        "infoImg": [
+          "./image/ngw.delayani_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "booth": "https://booth.pm/downloadables/7255416"
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/DelayAni_250728/DelayAni.anm2",
+          "to": "{scriptsDir}/ngw"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ngw/DelayAni.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2025-07-28",
+        "file": [
+          {
+            "path": "{scriptsDir}/ngw/DelayAni.anm2",
+            "XXH3_128": "77c0265cb6a0e32362cb7d73d4199ac7"
           }
         ]
       }
