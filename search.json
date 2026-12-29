@@ -8826,5 +8826,24 @@
         }
       ]
     }
+  },
+  {
+    "id": "kinako1623.DirectPreview",
+    "latest-version": "v0.17.5-beta",
+    "checkType": {
+      "type": "GitHub",
+      "repo": "kinako1623/DirectPreview",
+      "regex": "^DirectPreview\\.aux2$",
+      "hash-calc": [
+        {
+          "paths": [
+            "DirectPreview.aux2"
+          ],
+          "recordPaths": [
+            "{pluginsDir}/DirectPreview.aux2"
+          ]
+        }
+      ]
+    }
   }
 ]
