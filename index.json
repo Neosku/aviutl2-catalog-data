@@ -39225,7 +39225,7 @@
     "author": "Garech",
     "originalAuthor": "連結歯車",
     "repoURL": "https://www.nicovideo.jp/watch/sm36307237",
-    "latest-version": "v2.0",
+    "latest-version": "v2.1",
     "popularity": 1132,
     "trend": 39,
     "licenses": [
@@ -39291,6 +39291,16 @@
           {
             "path": "{scriptsDir}/日付と時刻.obj2",
             "XXH3_128": "bf8fa34c86d479bbc01cd41a60c8068b"
+          }
+        ]
+      },
+      {
+        "version": "v2.1",
+        "release_date": "2026-12-29",
+        "file": [
+          {
+            "path": "{scriptsDir}/日付と時刻.obj2",
+            "XXH3_128": "68e37feb4bb948a5f8c5547a129ca3af"
           }
         ]
       }
