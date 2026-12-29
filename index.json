@@ -27007,7 +27007,7 @@
     "description": "https://raw.githubusercontent.com/azurite581/AviUtl2-GradientEditor/main/README.md",
     "author": "azurite",
     "repoURL": "https://github.com/azurite581/AviUtl2-GradientEditor",
-    "latest-version": "v0.9.0",
+    "latest-version": "v0.10.0",
     "popularity": 5510,
     "trend": 308,
     "licenses": [
@@ -27331,6 +27331,16 @@
           {
             "path": "{pluginsDir}/GradientEditor.aux2",
             "XXH3_128": "9342796b942f29815e74039f6e379d7d"
+          }
+        ]
+      },
+      {
+        "version": "v0.10.0",
+        "release_date": "2026-12-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/GradientEditor.aux2",
+            "XXH3_128": "da5401b762961bb766d53270e9906bf5"
           }
         ]
       }
