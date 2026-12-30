@@ -2669,7 +2669,7 @@
     "description": "./md/rigaya.QSVEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/QSVEnc",
-    "latest-version": "8.41",
+    "latest-version": "8.42",
     "popularity": 1016,
     "trend": 186,
     "licenses": [
@@ -3185,6 +3185,16 @@
             "XXH3_128": "3d47cf18df6727b22b70775c3861ca13"
           }
         ]
+      },
+      {
+        "version": "8.42",
+        "release_date": "2026-12-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/QSVEnc.auo2",
+            "XXH3_128": "b4b160df8c2d43c425b8d91d271fbd17"
+          }
+        ]
       }
     ]
   },
@@ -3393,7 +3403,7 @@
     "description": "./md/rigaya.VCEEnc.md",
     "author": "rigaya",
     "repoURL": "https://github.com/rigaya/VCEEnc",
-    "latest-version": "9.26",
+    "latest-version": "9.27",
     "popularity": 894,
     "trend": 164,
     "licenses": [
@@ -3751,6 +3761,16 @@
           {
             "path": "{pluginsDir}/VCEEnc.auo2",
             "XXH3_128": "e9e0f25c619e6e9fe0fc34e32097b820"
+          }
+        ]
+      },
+      {
+        "version": "9.27",
+        "release_date": "2026-12-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/VCEEnc.auo2",
+            "XXH3_128": "6a780ee695419c11c9efc70583ded227"
           }
         ]
       }
@@ -65084,7 +65104,7 @@
     "author": "Garech",
     "originalAuthor": "σ軸",
     "repoURL": "https://github.com/Garech-mas/AviUtl2_toggle_layers",
-    "latest-version": "v2.3",
+    "latest-version": "v2.4",
     "popularity": 434,
     "trend": 61,
     "licenses": [
@@ -65175,6 +65195,16 @@
           {
             "path": "{pluginsDir}/toggle_layers/toggle_layers.aux2",
             "XXH3_128": "e0b5f3faac8bb0ad6911c75d28375c64"
+          }
+        ]
+      },
+      {
+        "version": "v2.4",
+        "release_date": "2026-12-30",
+        "file": [
+          {
+            "path": "{pluginsDir}/toggle_layers/toggle_layers.aux2",
+            "XXH3_128": "b2d21948c8995c6e5d730022308952c8"
           }
         ]
       }
