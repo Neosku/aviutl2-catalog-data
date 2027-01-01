@@ -79279,7 +79279,7 @@
     "description": "https://raw.githubusercontent.com/kinako1623/DirectPreview/main/README.md",
     "author": "きなこもちぃ",
     "repoURL": "https://github.com/kinako1623/DirectPreview",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.2",
     "popularity": 73,
     "trend": 80,
     "licenses": [
@@ -79366,6 +79366,16 @@
           {
             "path": "{pluginsDir}/DirectPreview.aux2",
             "XXH3_128": "c2b528f2d7f98bcf4afe46fa2f3a7d12"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2027-01-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/DirectPreview.aux2",
+            "XXH3_128": "272fab79f86772fda50e2e5bb119d987"
           }
         ]
       }
