@@ -12428,7 +12428,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_tl_walkaround2/refs/heads/master/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_tl_walkaround2",
-    "latest-version": "v2.40",
+    "latest-version": "v2.41",
     "popularity": 1800,
     "trend": 94,
     "licenses": [
@@ -12752,6 +12752,16 @@
           {
             "path": "{pluginsDir}/tl_walkaround2.aux2",
             "XXH3_128": "154828711b1d5f023730d1fd1eaa804b"
+          }
+        ]
+      },
+      {
+        "version": "v2.41",
+        "release_date": "2027-01-01",
+        "file": [
+          {
+            "path": "{pluginsDir}/tl_walkaround2.aux2",
+            "XXH3_128": "fb82bb5496295aced35e15bf494afdab"
           }
         ]
       }
@@ -36045,7 +36055,7 @@
     "description": "https://raw.githubusercontent.com/sigma-axis/aviutl2_translations_sigma-axis/refs/heads/main/README.md",
     "author": "σ軸",
     "repoURL": "https://github.com/sigma-axis/aviutl2_translations_sigma-axis",
-    "latest-version": "r69",
+    "latest-version": "r70",
     "popularity": 209,
     "trend": 66,
     "licenses": [
@@ -36613,6 +36623,16 @@
           {
             "path": "{dataDir}/Language/English.sigma-axis.aul2",
             "XXH3_128": "cb3a42d6f629b741d6f2c0eadf22ff1d"
+          }
+        ]
+      },
+      {
+        "version": "r70",
+        "release_date": "2027-01-01",
+        "file": [
+          {
+            "path": "{dataDir}/Language/English.sigma-axis.aul2",
+            "XXH3_128": "6d6d8dc382800eb935e46d14421f19e6"
           }
         ]
       }
