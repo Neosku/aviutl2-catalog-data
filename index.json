@@ -79476,5 +79476,101 @@
         ]
       }
     ]
+  },
+  {
+    "id": "Gipnoza.ToneMappingGlow",
+    "name": "トーンマッピンググロー",
+    "type": "スクリプト",
+    "summary": "AviUtl2用のグローシェーダーです。",
+    "description": "https://raw.githubusercontent.com/RokkakuTechClub-AMBULANCE/TonemappingGlow/main/README.md",
+    "author": "Gipnoza a.k.a. Q9#",
+    "repoURL": "https://github.com/RokkakuTechClub-AMBULANCE/ToneMappingGlow",
+    "latest-version": "v1.0.0",
+    "popularity": 0,
+    "trend": 0,
+    "licenses": [
+      {
+        "type": "MIT",
+        "isCustom": false,
+        "copyrights": [
+          {
+            "years": "2026",
+            "holder": "Q9#"
+          }
+        ],
+        "licenseBody": null
+      }
+    ],
+    "tags": [
+      "グロー",
+      "HDR"
+    ],
+    "dependencies": [],
+    "images": [
+      {
+        "thumbnail": "./image/Gipnoza.ToneMappingGlow_thumbnail.gif",
+        "infoImg": [
+          "./image/Gipnoza.ToneMappingGlow_1.png"
+        ]
+      }
+    ],
+    "installer": {
+      "source": {
+        "github": {
+          "owner": "RokkakuTechClub-AMBULANCE",
+          "repo": "ToneMappingGlow",
+          "pattern": "^ToneMappingGlow-v.*\\.au2pkg\\.zip$"
+        }
+      },
+      "install": [
+        {
+          "action": "download"
+        },
+        {
+          "action": "extract"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/ToneMappingGlow/LICENSE",
+          "to": "{scriptsDir}/ToneMappingGlow"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/ToneMappingGlow/README.md",
+          "to": "{scriptsDir}/ToneMappingGlow"
+        },
+        {
+          "action": "copy",
+          "from": "{tmp}/Script/ToneMappingGlow/トーンマッピンググロー.anm2",
+          "to": "{scriptsDir}/ToneMappingGlow"
+        }
+      ],
+      "uninstall": [
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ToneMappingGlow/LICENSE"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ToneMappingGlow/README.md"
+        },
+        {
+          "action": "delete",
+          "path": "{scriptsDir}/ToneMappingGlow/トーンマッピンググロー.anm2"
+        }
+      ]
+    },
+    "version": [
+      {
+        "version": "v1.0.0",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{scriptsDir}/ToneMappingGlow/トーンマッピンググロー.anm2",
+            "XXH3_128": "a9af7cb51b99f91c1c72008005e343b4"
+          }
+        ]
+      }
+    ]
   }
 ]
