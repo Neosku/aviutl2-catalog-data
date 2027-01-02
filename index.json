@@ -50564,7 +50564,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_ScreenLayout/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_ScreenLayout/",
-    "latest-version": "v1.0.8",
+    "latest-version": "v1.0.9",
     "popularity": 189,
     "trend": 32,
     "licenses": [
@@ -50710,6 +50710,16 @@
           {
             "path": "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.aux2",
             "XXH3_128": "7d96b70e75e46f49189f11bd3473784c"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.9",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_ScreenLayout/SYNC_ScreenLayout_Filter.aux2",
+            "XXH3_128": "a32e8c83b6f3613283619690ed8ba3c5"
           }
         ]
       }
@@ -72175,7 +72185,7 @@
     "description": "https://raw.githubusercontent.com/MTTK03/aviutl2-expression-split/main/README.md",
     "author": "まつたけ",
     "repoURL": "https://github.com/MTTK03/aviutl2-expression-split",
-    "latest-version": "v0.4.0",
+    "latest-version": "v0.4.1",
     "popularity": 55,
     "trend": 29,
     "licenses": [
@@ -72248,6 +72258,16 @@
           {
             "path": "{pluginsDir}/expression_split.aux2",
             "XXH3_128": "cd0eadd0d668856fa80102344d14eaee"
+          }
+        ]
+      },
+      {
+        "version": "v0.4.1",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/expression_split.aux2",
+            "XXH3_128": "70ada04a2061f25875a777d1e5e1ec92"
           }
         ]
       }
