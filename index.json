@@ -29123,7 +29123,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/Syncroh2-site/refs/heads/main/docs/index.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://vramwiz.github.io/Syncroh2-site/",
-    "latest-version": "v3.6.7",
+    "latest-version": "v3.6.8",
     "popularity": 1246,
     "trend": 186,
     "licenses": [
@@ -30002,6 +30002,16 @@
           {
             "path": "{pluginsDir}/Syncroh2/Syncroh2_Extension2.aux2",
             "XXH3_128": "ca5e1c4b55649ff7246229f293511aa3"
+          }
+        ]
+      },
+      {
+        "version": "v3.6.8",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/Syncroh2/Syncroh2_Extension2.aux2",
+            "XXH3_128": "375f412a80e842f2569e4e71aa42daf4"
           }
         ]
       }
