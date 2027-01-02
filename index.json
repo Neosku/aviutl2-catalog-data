@@ -50091,7 +50091,7 @@
     "description": "https://raw.githubusercontent.com/yh2237/AviUtl2-MCP/refs/heads/main/docs/CATALOG.md",
     "author": "yh",
     "repoURL": "https://github.com/yh2237/AviUtl2-MCP",
-    "latest-version": "v0.0.7",
+    "latest-version": "v0.0.8",
     "popularity": 168,
     "trend": 40,
     "licenses": [
@@ -50218,6 +50218,20 @@
           {
             "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp.exe",
             "XXH3_128": "60b7f7369252b5b036e88f7827098362"
+          }
+        ]
+      },
+      {
+        "version": "v0.0.8",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp-bridge.aux2",
+            "XXH3_128": "15960edfe2a5bdec52fd7547f47260f8"
+          },
+          {
+            "path": "{pluginsDir}/AviUtl2-MCP/aviutl2-mcp.exe",
+            "XXH3_128": "3db2803c96e92e3ccd6799225ff6d774"
           }
         ]
       }
