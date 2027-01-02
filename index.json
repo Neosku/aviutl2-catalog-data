@@ -70628,7 +70628,7 @@
     "description": "https://raw.githubusercontent.com/vramwiz/SYNC_PhoneFX/refs/heads/main/README.md",
     "author": "VRAMの魔術師",
     "repoURL": "https://github.com/vramwiz/SYNC_PhoneFX/",
-    "latest-version": "v1.0.1",
+    "latest-version": "v1.0.2",
     "popularity": 123,
     "trend": 32,
     "licenses": [
@@ -70702,6 +70702,16 @@
           {
             "path": "{pluginsDir}/SYNC_PhoneFX/SYNC_PhoneFX.auf2",
             "XXH3_128": "cfc55969d0c255fc8fcd301867071758"
+          }
+        ]
+      },
+      {
+        "version": "v1.0.2",
+        "release_date": "2027-01-02",
+        "file": [
+          {
+            "path": "{pluginsDir}/SYNC_PhoneFX/SYNC_PhoneFX.auf2",
+            "XXH3_128": "40f3ae88b264e05f649e244942c5f70d"
           }
         ]
       }
